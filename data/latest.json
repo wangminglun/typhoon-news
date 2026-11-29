@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T15:12:00+08:00",
+  "generated_at": "2026-11-29T16:12:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，近期警報紀錄為10月薔琵（Champi）颱風。",
+  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報，近期警報紀錄為10月薔琵颱風。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。全球目前並無活躍颱風，台中亦無因颱風而發布的停班停課或風雨特報；近期天氣主要受東北季風影響。"
+    "text": "目前無直接影響。未有任何活躍颱風或熱帶系統影響台灣，台中市目前沒有因颱風而發布的停班停課或風雨特報。"
   },
   "quick_links": [
     {
@@ -22,76 +22,64 @@
     }
   ],
   "headline": {
-    "title": "西太平洋暫無活躍颱風　創紀錄颱風季後台灣迎平靜初冬",
-    "dek": "在打破21世紀紀錄的2026年颱風季趨於沉寂之後，截至11月29日，西太平洋及台灣周邊海域均無活躍颱風，中央氣象署也未發布任何海上或陸上颱風警報；台灣當前天氣主要受東北季風影響，距離上一個直撲全台的颱風「Champi」已超過一個月。"
+    "title": "西太平洋暫無颱風　創紀錄的2026年颱風季趨於平靜",
+    "dek": "本月生成的第32個颱風「查帕卡」已減弱消散，中央氣象署目前未發布任何海上或陸上颱風警報。"
   },
   "headline_body": [
-    "根據現有公開報導的綜合研判，截至2026年11月29日，全球、尤其是西太平洋與台灣周邊海域，並無任何活躍的颱風或熱帶氣旋。這是繼今年創下21世紀以來最活躍紀錄的颱風季之後，西太平洋大氣條件趨於平靜的最新跡象。",
-    "今年的颱風季堪稱歷史性的一年。颱風「Cempaka」於11月上旬生成後，成為本年度第32個獲命名的颱風，超越2013年創下的31個颱風紀錄，寫下21世紀以來最活躍颱風季的新頁。氣象觀察網站Watchers.news與美軍聯合颱風警報中心（JTWC）的通報顯示，「Cempaka」在逼近日本南方海域後逐漸減弱並轉向，並未對台灣或菲律賓構成直接威脅；菲律賓大氣地理天文服務管理局（PAGASA）曾短暫將其納入該國責任海域並命名為「Samuel」，但同樣評估對菲律賓本土天氣影響有限。此後，中太平洋的熱帶風暴「Pena」於11月9日在夏威夷以南減弱消散，此後再無新系統生成或獲得確認。",
-    "台灣今年與颱風最直接的一次交鋒，是10月下旬侵襲東北部的颱風「Champi」。根據中央氣象署當時發布的陸上颱風警報，以及後續美聯社、半島電視台與印度全國廣播電台（All India Radio）的報導，「Champi」造成1人死亡、逾500人受傷，並導致航班取消與大規模停電，農業損失估計達新台幣1.93億元，是台灣今年受衝擊最重的一次颱風事件。",
-    "進入11月中下旬後，台灣的天氣敘事已由颱風轉為例行性的東北季風冷鋒，伴隨氣溫下降及今年入冬以來首波山區降雪，與熱帶系統並無關聯。",
-    "值得說明的是，本篇關於「目前無颱風警報」的判斷，是基於對近期大量公開報導持續未出現任何海上或陸上颱風警報消息的綜合推論，而非直接讀取中央氣象署即時警報頁面所得——由於技術限制，無法在發稿前直接連線查核官方頁面。PAGASA氣候專家此前亦表示，年底前菲律賓責任海域仍有一至兩個熱帶氣旋生成或進入的可能，但截至最近可查證的報導，尚無相關系統成形。整體而言，現有證據指向的結論是：在經歷史上最活躍颱風季之後，西太平洋與台灣目前正處於一段少見的平靜期。"
+    "在經歷史上最活躍的一個颱風季之後，西太平洋海域目前進入一段罕見的平靜期。根據中央氣象署的警報紀錄，截至11月29日，台灣沿岸及海上均未發布任何颱風警報，這也意味著台中市目前沒有因颱風而停班停課的理由。",
+    "這波平靜，源於本月稍早颱風「查帕卡」（Cempaka）的消散。中國氣象局（CMA）表示，查帕卡於11月7日生成，成為2026年太平洋颱風季第32個被命名的風暴，創下自1994年以來最高的年度颱風數紀錄，使今年成為21世紀以來最活躍的一季，超越2013年31個颱風的舊紀錄。該機構並指出，僅9月1日至11月9日間就有九個颱風生成，其中六個達到超級颱風強度，但均未在中國登陸。",
+    "查帕卡本身並未對任何陸地造成直接威脅。日本氣象企業Weathernews的追蹤顯示，查帕卡11月9日上午9時（日本時間）位於北緯23.7度、東經135.2度海域，中心氣壓960百帕，最大風速估計達每小時148公里，隨後轉向東北，11日掠過父島以南海域。美國氣象網站Weather Underground的路徑紀錄則顯示，風暴在9日至10日間一度接近二級颶風強度，11日減弱為一級，最終在14日前後於公開海域減弱為熱帶低氣壓並消散，全程未直接衝擊台灣、日本或菲律賓。",
+    "台灣最近一次遭颱風直接衝擊，是10月下旬的颱風薔琵。據半島電視台（Al Jazeera）報導，薔琵以強風豪雨襲台，造成一人死亡、超過600人受傷，中央氣象署因此發布的海上與陸上颱風警報，已於10月24日至25日相繼解除。",
+    "展望未來，菲律賓大氣地理天文服務管理局（PAGASA）在月中研判，11月其責任海域內仍有一至兩個熱帶氣旋形成或進入的機率，年底前甚至可能再出現最多四個熱帶氣旋，但該機構同時坦言，年底前也可能不會再有颱風生成。截至目前的搜尋結果，尚無任何新系統獲得證實，太平洋盆地看來將維持平靜，直至12月初。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風Champi襲台東北部 造成1死逾500傷",
-      "dek": "颱風Champi於10月下旬襲擊台灣東北部，導致1人死亡、超過500人受傷，並擾亂航班與電力供應。",
-      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "中國氣象局：2026年颱風數創本世紀紀錄",
+      "dek": "官方統計顯示，查帕卡的生成使今年成為1994年以來最活躍的颱風季，9月至11月初已有九個颱風、六個達超級颱風強度生成。",
+      "url": "https://www.cma.gov.cn/en/forecast/news/202611/t20261111_8137544.html"
     },
     {
       "rank": 2,
-      "title": "強颱Champi來襲前 台灣發布陸上颱風警報",
-      "dek": "中央氣象署在颱風Champi逼近之際發布陸上颱風警報，提醒民眾戒備強風豪雨。",
-      "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
-    },
-    {
-      "rank": 3,
-      "title": "Champi重創台灣 農損估達新台幣1.93億元",
-      "dek": "後續報導指出，颱風Champi造成的死傷人數持續攀升，且農業損失估計達新台幣1.93億元。",
-      "url": "https://newsonair.gov.in/typhoon-champi-kills-one-injures-over-500-in-taiwan-disrupts-flights-and-power-supply/"
-    },
-    {
-      "rank": 4,
-      "title": "颱風Cempaka成今年第32個颱風 創21世紀紀錄",
-      "dek": "颱風Cempaka於11月初生成，成為2026年第32個獲命名颱風，打破2013年31個颱風的21世紀紀錄。",
+      "title": "查帕卡生成 成為2026年第32個颱風",
+      "dek": "美國氣象網站The Watchers報導，這是本世紀以來颱風數量最多的一年，較2013年31個的舊紀錄多出一個。",
       "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
+      "rank": 3,
+      "title": "查帕卡轉向東北 掠過日本南方海域後趨弱",
+      "dek": "日本氣象企業Weathernews追蹤顯示，風暴9日逼近父島周邊海域、強度一度接近高峰，隨後持續減弱。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
+    },
+    {
+      "rank": 4,
+      "title": "追蹤紀錄：查帕卡已於公開海域減弱消散",
+      "dek": "Weather Underground的路徑圖顯示，風暴11日降為一級颶風強度後持續減弱，未再對任何陸地構成威脅。",
+      "url": "https://www.wunderground.com/hurricane/western-pacific/2026/typhoon-cempaka"
+    },
+    {
       "rank": 5,
-      "title": "美軍聯合颱風警報中心發布颱風Cempaka動態通報",
-      "dek": "JTWC通報顯示颱風Cempaka朝日本南方海域移動，對台灣與菲律賓均無直接威脅。",
-      "url": "https://www.defconlevel.com/alert/2026-11-09-joint-typhoon-warning-center-typhoon-cempaka"
-    },
-    {
-      "rank": 6,
-      "title": "Cempaka短暫進入菲律賓責任海域 PAGASA更名「Samuel」",
-      "dek": "菲律賓氣象機關PAGASA將一度進入該國責任海域的颱風Cempaka命名為「Samuel」，但評估對菲律賓本土影響輕微。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1008791/typhoon-cempaka-enters-par-now-called-samuel-pagasa/story"
-    },
-    {
-      "rank": 7,
-      "title": "PAGASA：年底前菲律賓仍可能再迎颱風",
-      "dek": "菲律賓氣象機關氣候專家表示，今年底前仍有可能出現至少一個侵襲菲律賓的颱風，但也可能不會發生。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
-    },
-    {
-      "rank": 8,
-      "title": "PAGASA預測11月菲律賓責任海域將有1至2個熱帶氣旋",
-      "dek": "在強勢厄爾尼諾現象影響下，PAGASA月度展望預估11月將有1至2個熱帶氣旋生成或進入菲律賓責任海域。",
+      "title": "菲律賓氣象署：11月責任海域或再有1至2個熱帶氣旋",
+      "dek": "PAGASA的月度展望預估年底前責任海域內仍可能形成新系統，但尚未確認任何風暴生成。",
       "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
     },
     {
-      "rank": 9,
-      "title": "熱帶風暴Pena在夏威夷以南減弱消散",
-      "dek": "中太平洋熱帶風暴Pena在夏威夷以南海域減弱，除強烈信風外未對陸地構成直接威脅。",
-      "url": "https://www.staradvertiser.com/2026/11/09/breaking-news/tropical-storm-pena-weakens-far-south-of-hawaii/"
+      "rank": 6,
+      "title": "PAGASA：年底前菲律賓海域可能再迎一個颱風",
+      "dek": "菲律賓氣象機構表示不排除有新系統達到颱風甚至超級颱風強度，但也可能全年不再有颱風出現。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
-      "rank": 10,
-      "title": "日本8月遭10個颱風侵襲 60年來首見",
-      "dek": "回顧報導指出，今年8月單月有10個颱風襲擊日本，為60年來首次，凸顯2026年颱風季異常活躍的程度。",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/30/ten-typhoons-hit-japan-in-august-alone-first-in-60-years"
+      "rank": 7,
+      "title": "PAGASA：年底前最多或有4個熱帶氣旋進入菲律賓海域",
+      "dek": "較早的季節展望估計，截至年底菲律賓責任海域內可能再出現最多四個熱帶氣旋。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+    },
+    {
+      "rank": 8,
+      "title": "颱風薔琵重創台灣 造成一人死亡、數百人受傷",
+      "dek": "半島電視台報導，薔琵以強風豪雨襲台，促使中央氣象署發布海陸颱風警報，並於風暴遠離後10月下旬解除。",
+      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     }
   ]
 }
