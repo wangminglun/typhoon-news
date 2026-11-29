@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T12:12:00+08:00",
+  "generated_at": "2026-11-29T13:11:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，近期警報紀錄為10月璨樹颱風（Champi）襲台期間所發布。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。台中地區近日天氣主要受東北季風與冷氣團南下影響，氣溫轉涼、偏乾，並非颱風相關風雨；目前沒有任何颱風或熱帶氣旋系統對台中構成風雨威脅，無需考慮停班停課等因應措施。"
+    "text": "台中目前未受任何颱風系統直接影響，近日天氣主要受東北季風及南下冷空氣影響，氣溫轉涼、空氣偏乾，與熱帶氣旋無關，暫無須採取停班停課等應變措施。"
   },
   "quick_links": [
     {
@@ -22,76 +22,78 @@
     }
   ],
   "headline": {
-    "title": "全球暫無活躍颱風　但西太平洋今年颱風季已創下三十二個命名風暴的歷史紀錄",
-    "dek": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，台中亦未受任何風暴直接影響；今年西太平洋颱風季以三十二個命名風暴刷新近三十年來紀錄，但自上月底以來已轉趨平靜。"
+    "title": "西太平洋颱風季創紀錄落幕　台灣暫無颱風警戒",
+    "dek": "今年西太平洋颱風季以32個颱風創本世紀紀錄，中央氣象署目前未發布任何颱風警報，菲律賓氣象機構則提醒年底前仍可能有新系統生成。"
   },
   "headline_body": [
-    "截至今日（十一月二十九日），全球各大洋域均無任何活躍的熱帶氣旋，台灣中央氣象署亦未對本島海域或陸地發布任何颱風警報。台中地區目前未受任何風暴系統直接影響，近日天氣主要受東北季風與大陸冷氣團南下所主導，呈現轉涼、偏乾的型態。",
-    "這段相對平靜的時期，出現在西太平洋歷經史上數一數二活躍的颱風季之後。根據氣象觀測機構Watchers.news報導，今年第三十二號颱風Cempaka於十一月七日生成，使本年度命名風暴總數達到三十二個，超越二○一三年的三十一個，為一九九四年以來最多的一年，顯示在強烈厄爾尼諾現象影響下，今年西太平洋颱風活動異常旺盛。",
-    "根據日本氣象新聞網站Weathernews報導，Cempaka在日本南方海域轉向東行，強度隨之減弱，預計於十一月十四日前後減弱為熱帶性低氣壓，日本氣象廳評估該系統對台灣已無進一步威脅。菲律賓大氣地理天文服務署（PAGASA）的報導顯示，Cempaka於十一月九日上午進入菲律賓責任海域，獲當地命名為Samuel，是今年進入該海域的第十九個熱帶氣旋，也是入秋以來首個。據Inquirer.net報導，該系統在進入責任海域前已先在海域外增強為颱風等級。此後，該風暴持續減弱，約於十一月十一日至十四日間完全消散，未對台灣構成任何威脅。",
-    "台灣今年入秋以來，唯一直接造成影響的風暴為十月下旬的颱風璨樹（Champi）。據《星報》（馬來西亞版，引自美聯社）報導，中央氣象署於十月二十二日發布陸上颱風警報，範圍涵蓋台灣本島及澎湖、馬祖。半島電視台（Al Jazeera）報導指出，璨樹登陸後造成一人死亡、數百人受傷（後續統計上修至約六百三十四人），並伴隨強風豪雨及大規模班機取消。",
-    "展望未來，根據菲律賓Tribune.net.ph報導，PAGASA表示在年底前仍可能有一個熱帶氣旋（預定命名Tomas）形成或進入責任海域，強度甚至可能達到颱風或超級颱風等級，但截至目前尚未生成。GMA Network另兩篇報導則引述PAGASA十一月分析，指在強烈厄爾尼諾持續影響下，十一月間責任海域內可能出現一至兩個熱帶氣旋，登陸風險集中於比科爾、東維薩亞斯及卡拉加地區；而在今年底前，全海域累計恐再有至多四個熱帶氣旋形成。"
+    "台灣中央氣象署截至11月29日尚未發布任何海上或陸上颱風警報，顯示影響台灣的熱帶氣旋威脅目前暫歇。這與全球熱帶氣旋活動近期普遍趨緩的態勢相呼應，凸顯今年颱風季已進入尾聲階段。",
+    "然而，2026年西太平洋颱風季仍以不平凡的方式收尾。根據Watchers.news報導，11月7日生成的颱風Cempaka成為該年度第32個命名颱風，超越2013年的31個，創下本世紀以來最高紀錄，報導將此與今年發展中的厄爾尼諾現象及西太平洋副熱帶高壓位置變化聯繫在一起。",
+    "台灣今年最近一次受颱風直接衝擊，是10月下旬的颱風薔琵（Champi）。根據半島電視台報導，薔琵造成1人死亡、逾350人受傷（其後續報導傷者人數上修至500至600人），學校、機關與股市因而停班停課，並有逾600架班機取消，是目前為止台灣今年受創最重的一次颱風災情。",
+    "至於Cempaka本身，根據Weathernews引述日本氣象廳預報，該颱風在轉向東北偏東行進後加速東移，於11月10日前後達到強度高峰，中心氣壓約960百帕、近中心最大風速約每小時148公里，隨後開始轉化為溫帶氣旋，各模式皆未顯示其會直撲台灣或日本本島。根據《詢問者報》（Inquirer.net）報導，Cempaka在進入菲律賓責任海域（PAR）前已增強為颱風，菲律賓大氣地理天文服務署（PAGASA）將其命名為「Samuel」，是今年11月首個進入該海域的熱帶氣旋。",
+    "展望未來，PAGASA對年底前的情勢仍保持警覺。根據Tribune.net.ph報導，PAGASA氣候學家索利斯（Ana Liza Solis）表示，年底前至少還會有一個系統進入責任海域，不排除達到颱風甚至超級颱風強度，下一個獲命名的系統將稱為「Tomas」。根據GMA Network兩篇報導，PAGASA的11月展望原預估會有1至2個熱帶氣旋，而其更廣泛的季節展望則指出，在強烈厄爾尼諾預計於年底達到高峰並持續至2027年第一季的背景下，年底前最多可能再有4個熱帶氣旋進入或形成於責任海域內。",
+    "其他海域的熱帶氣旋活動同樣轉趨平靜。根據《Down To Earth》與《巴林新聞》報導，氣旋風暴Akvan本月中旬在孟加拉灣形成後，印度氣象局一度調降其登陸強度預測，該系統於11月20日前後在印度奧里薩邦附近登陸後迅速減弱。根據FOX Weather氣象分析師諾克羅斯（Bryan Norcross）的分析，2026年大西洋颶風季在最後階段活動偏弱，隨季節於11月30日結束，美國國家颶風中心並未觀測到大西洋、東太平洋或中太平洋有任何活躍熱帶氣旋。",
+    "整體而言，儘管今年西太平洋颱風季以歷史性數字收官，當前台灣及周邊海域暫無颱風威脅，近期天氣變化主要仍由季節性天氣系統主導。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風Cempaka轉向東行　日本南方海域減弱消散",
-      "dek": "根據日本氣象新聞網站Weathernews報導，本季第三十二號颱風Cempaka在日本南方轉向東行後迅速減弱，預計於十一月十四日前後降為熱帶性低氣壓，對台灣已無威脅。",
-      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
-    },
-    {
-      "rank": 2,
-      "title": "Cempaka成今年第三十二個颱風　創下本世紀最多紀錄",
-      "dek": "根據氣象觀測網站Watchers.news報導，Cempaka於十一月七日生成，使西太平洋今年颱風季累計命名風暴達三十二個，超越二○一三年紀錄，為一九九四年以來最活躍的一季。",
+      "title": "颱風Cempaka創本世紀最多颱風紀錄",
+      "dek": "根據Watchers.news報導，Cempaka於11月7日生成，成為今年第32個颱風，超越2013年紀錄。",
       "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
+      "rank": 2,
+      "title": "颱風薔琵重創台灣　一死逾350傷",
+      "dek": "根據半島電視台報導，薔琵10月下旬襲台造成1人死亡、逾350人受傷，逾600航班取消。",
+      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+    },
+    {
       "rank": 3,
-      "title": "颱風Cempaka進入菲律賓責任海域　當地更名Samuel",
-      "dek": "根據菲律賓GMA Network報導，颱風Cempaka十一月九日上午進入菲律賓大氣地理天文服務署責任海域，獲當地命名為Samuel，為今年第十九個進入該海域的熱帶氣旋。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1008791/typhoon-cempaka-enters-par-now-called-samuel-pagasa/story"
+      "title": "Cempaka轉向東移　未直撲台日",
+      "dek": "根據Weathernews引述日本氣象廳預報，Cempaka將加速東移後轉為溫帶氣旋，模式未顯示登陸台灣或日本。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
       "rank": 4,
-      "title": "Cempaka在進入菲律賓海域前已增強為颱風等級",
-      "dek": "根據菲律賓Inquirer.net報導，Cempaka在尚未進入菲律賓責任海域、仍位於海域外時即已增強至颱風強度，隨後才以Samuel之名進入當地責任海域。",
+      "title": "Cempaka進入PAR　菲律賓命名Samuel",
+      "dek": "根據《詢問者報》報導，Cempaka增強為颱風後進入菲律賓責任海域，PAGASA命名為Samuel。",
       "url": "https://newsinfo.inquirer.net/2338055/cempaka-intensifies-into-typhoon-outside-par"
     },
     {
       "rank": 5,
-      "title": "PAGASA：年底前責任海域內仍可能再生成一個颱風",
-      "dek": "根據菲律賓Tribune.net.ph報導，菲律賓大氣地理天文服務署表示，在今年結束前責任海域內仍可能形成另一個熱帶氣旋，預定命名Tomas，強度甚至可能達颱風或超級颱風等級，但目前尚未生成。",
+      "title": "PAGASA：年底前仍可能再有颱風",
+      "dek": "根據Tribune.net.ph報導，PAGASA氣候學家表示年底前至少還有一個系統可能進入責任海域，下個名稱為Tomas。",
       "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 6,
-      "title": "PAGASA預估十一月責任海域內將有一至兩個熱帶氣旋",
-      "dek": "根據菲律賓GMA Network報導，菲律賓大氣地理天文服務署月度展望指出，十一月間責任海域內預計形成或進入一至兩個熱帶氣旋，登陸風險集中於比科爾、東維薩亞斯及卡拉加地區。",
+      "title": "PAGASA：11月估有1至2個熱帶氣旋",
+      "dek": "根據GMA Network報導，PAGASA月度展望預估11月將有1至2個熱帶氣旋進入或形成於責任海域。",
       "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
     },
     {
       "rank": 7,
-      "title": "PAGASA：年底前責任海域內最多可能再有四個熱帶氣旋",
-      "dek": "根據菲律賓GMA Network報導，菲律賓大氣地理天文服務署延伸展望顯示，在強烈厄爾尼諾現象持續至二○二七年第一季的背景下，今年底前責任海域內仍可能再出現多達四個熱帶氣旋。",
+      "title": "PAGASA：年底前最多再增4系統",
+      "dek": "根據GMA Network報導，在強烈厄爾尼諾背景下，PAGASA預估年底前責任海域內最多再有4個熱帶氣旋。",
       "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
     },
     {
       "rank": 8,
-      "title": "熱帶風暴增強為颱風Cempaka　中央氣象署：週六台灣晴到多雲",
-      "dek": "根據《中央社》英文新聞網Focus Taiwan報導，中央氣象署證實台灣東側原熱帶風暴已增強為颱風Cempaka，但路徑持續偏離台灣，南向菲律賓海及日本南方海域移動，對台灣無直接威脅。",
-      "url": "https://focustaiwan.tw/society/202511080005"
+      "title": "氣旋Akvan逼近印度　強度預測不定",
+      "dek": "根據《Down To Earth》報導，氣旋Akvan逼近印度東岸之際，各氣象模式分歧，印度氣象局調降其登陸強度預測。",
+      "url": "https://www.downtoearth.org.in/climate-change/cyclone-akvans-track-and-intensity-remain-uncertain-as-weather-models-diverge"
     },
     {
       "rank": 9,
-      "title": "強颱璨樹逼近　台灣發布陸上颱風警報",
-      "dek": "根據馬來西亞《星報》引述美聯社報導，中央氣象署在颱風璨樹（Champi）逼近前發布陸上颱風警報，範圍涵蓋台灣本島及澎湖、馬祖，預警強風豪雨即將來襲。",
-      "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
+      "title": "氣旋Akvan登陸印度奧里薩邦後減弱",
+      "dek": "根據《巴林新聞》報導，印度氣象局發布強風警告後，Akvan在奧里薩邦附近登陸並迅速減弱。",
+      "url": "https://www.newsofbahrain.com/en/article/cyclone-akvan-bears-down-on-indias-eastern-coast"
     },
     {
       "rank": 10,
-      "title": "颱風璨樹登陸台灣　造成一人死亡、數百人受傷",
-      "dek": "根據半島電視台報導，颱風璨樹（Champi）十月下旬登陸台灣，造成一人死亡、約三百五十人受傷（後續統計上修至約六百三十四人），並引發強風豪雨及大規模航班取消，為本季最近一次直接襲台的颱風。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "大西洋颶風季平靜收尾　無新系統",
+      "dek": "根據FOX Weather分析師諾克羅斯報導，2026年大西洋颶風季末段活動偏弱，於11月30日結束前無新系統發展。",
+      "url": "https://www.foxweather.com/weather-news/bryan-norcross-hurricane-analysis-november-8-2026"
     }
   ]
 }
