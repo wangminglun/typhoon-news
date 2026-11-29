@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T06:13:00+08:00",
+  "generated_at": "2026-11-30T07:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，近期警報紀錄為10月薔琵颱風（已於10月24日解除）。",
+  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，西太平洋颱風季已創紀錄產生32個命名風暴後告終，台灣近期天氣轉受東北季風影響。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。截至發稿，並無任何活躍颱風系統對台中造成風雨影響，亦無因颱風而發布的停班停課公告。"
+    "text": "目前無直接影響。現階段並無任何活躍熱帶氣旋系統對台中造成風雨影響，近期天氣主要受東北季風與大陸冷氣團影響，氣象署亦未因颱風發布停班停課公告。"
   },
   "quick_links": [
     {
@@ -22,76 +22,79 @@
     }
   ],
   "headline": {
-    "title": "目前無活躍颱風　台灣暫無颱風警報　氣象署：秋季風暴後進入平靜期",
-    "dek": "繼創紀錄的2026年太平洋颱風季後，台灣目前未受任何活躍颱風系統威脅，中央氣象署亦未發布任何海上或陸上颱風警報。"
+    "title": "西太平洋颱風季創紀錄落幕　台灣暫無風暴威脅轉受東北季風籠罩",
+    "dek": "中央氣象署目前未發布任何颱風警報，南半球颶風「哈維爾」增強至五級後已迅速減弱，菲律賓氣象機構則表示今年底前仍可能再有風暴生成。"
   },
   "headline_body": [
-    "截至11月29日，西太平洋及南海海域並無任何新生熱帶低氣壓或颱風胚胎獲得確認，台灣中央氣象署（CWA）也未發布任何海上或陸上颱風警報。對於剛經歷一個異常活躍秋季的台灣而言，這是一段罕見的平靜期。",
-    "今年太平洋颱風季堪稱21世紀以來最活躍的一年。根據Watchers.news的報導，颱風燕子花（Cempaka）於11月7日在西北太平洋生成，成為本季第32個命名颱風，一舉超越2013年創下的31個紀錄，氣象學者將此歸因於正在發展中的厄爾尼諾現象。不過燕子花最終在日本以南海域轉向東行，依據Weathernews的預報更新，其強度曾增強至約80節，隨後逐漸減弱，於11月12日降為強烈熱帶風暴，約14日降為熱帶低氣壓，全程未對台灣或菲律賓構成威脅。",
-    "台灣今年最後一次直接受颱風衝擊，是10月下旬的颱風薔琵（Champi）。據半島電視台（Al Jazeera）與馬來西亞《星報》報導，中央氣象署於10月21日夜間發布海上警報，22日發布陸上警報，薔琵隨後逼近台灣本島，全台16縣市停班停課，根據印度News On Air的報導，相關航班取消逾千班次。中央社（CNA）報導指出，氣象署於10月24日解除海上警報，降雨自25日清晨起逐漸趨緩。Watchers.news後續報導指出，台灣中央災害應變中心最終統計顯示，薔琵在10月22日至24日造成1人死亡、634人受傷。",
-    "展望未來，菲律賓大氣地理天文服務署（PAGASA）依據GMA News報導的11月展望，預期本月菲律賓責任區內至多僅會有一至兩個熱帶氣旋形成或進入，歷史上此類系統多影響比科爾、東維薩亞斯及卡拉加等地區。AccuWeather的季末報告則指出，受厄爾尼諾現象驅動，東太平洋至中太平洋的颶風季（至11月30日結束）同樣名列史上最極端之列。",
-    "總體而言，儘管今年颱風季活動頻繁且打破紀錄，但截至目前並無跡象顯示台灣在短期內將再度面臨颱風威脅，居民可持續關注氣象署後續發布的任何新警報。"
+    "截至11月29日，西太平洋及台灣周邊海域並無活躍的熱帶氣旋，台灣也已連續多週未受颱風直接威脅，當前天氣型態轉由東北季風主導。",
+    "今年是有紀錄以來西太平洋颱風數量最多的一年，共產生32個獲命名的風暴，超越2013年創下的31個舊紀錄；本季最後一個系統「劍魚」已於11月中旬減弱消散，未對台灣構成威脅，為這波歷史性颱風季畫下句點。",
+    "根據Watchers.news報導，劍魚於11月7日在西北太平洋生成，成為本季第32個獲命名的熱帶氣旋，刷新2013年的紀錄，成為本世紀最活躍的一個颱風季；該系統隨後在日本以南海域轉向東北，並未對陸地構成威脅。",
+    "日本「天氣新聞」（Weathernews）報導，劍魚一度逼近沖之鳥島西北方約405公里處，日本氣象廳預測其強度將在11月10日前後達到80節（約每小時148公里）、中心氣壓約960毫巴的高峰，隨後逐漸減弱；美國聯合颱風警報中心於11月11日發布最後一份警報，正式結束其熱帶氣旋階段。Focus Taiwan引述中央氣象署的說法則指出，劍魚當時距離鵝鑾鼻東方約1,690公里，對台灣沒有威脅。",
+    "中央氣象署另表示，本季最強的一波東北季風已於11月上旬報到，北部及宜蘭低溫降幅一度達攝氏10度；隨後冷空氣再度增強，11月19日起台灣高山3,500公尺以上地區出現降雪機會，平地低溫也降至約攝氏11度，顯示目前主導台灣天氣的是季節性的東北季風與大陸冷氣團，而非任何熱帶氣旋系統。",
+    "在此之前，10月下旬侵襲台灣的颱風「璨樹」造成的災損仍在復原中。據Watchers.news及《沙地公報》報導，璨樹一度增強為超級颱風，最大風速接近每小時300公里，造成至少1人死亡、傷者最多達634人，全台一度逾14.6萬戶停電，農業損失估計在1.93億至4.89億元新台幣之間。",
+    "全球範圍內，南半球近期最受關注的系統是熱帶氣旋「哈維爾」。據Watchers.news及Natureworldnews.com報導，哈維爾11月中旬在庫克群島北部海域增強至五級強度，陣風達每小時315公里；斐濟氣象局表示該系統並未直接威脅斐濟、薩摩亞或紐西蘭。根據Defconlevel.com彙整的警報資料，哈維爾原預估將於11月18日至19日間迅速減弱至三級，此後已無進一步觀測資料，顯示該系統可能已經消散。",
+    "菲律賓氣象機構PAGASA氣候學家索利斯11月10日向《論壇報》表示，今年底前菲律賓責任區內仍可能再出現一個熱帶氣旋，但也不排除今年不再有新風暴生成。在此之前，台灣這波少見的風平浪靜期，預料仍將由東北季風與季節性降溫主導。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風薔琵襲台 造成1死數百人受傷",
-      "dek": "半島電視台報導，薔琵逼近台灣期間中央氣象署發布陸上颱風警報，強風豪雨重創全台，造成至少1人死亡、約350人受傷。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
-    },
-    {
-      "rank": 2,
-      "title": "強颱薔琵逼近 台灣發布陸上警報",
-      "dek": "馬來西亞《星報》報導，中央氣象署在薔琵來襲前發布陸上颱風警報，預估將帶來強風豪雨，各地展開疏散與停班停課準備。",
-      "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
-    },
-    {
-      "rank": 3,
-      "title": "薔琵逼近 台灣全島停擺",
-      "dek": "印度News On Air引述外電報導，隨著薔琵接近，台灣多地學校、公司及交通運輸停止運作，相關航班取消逾千班次。",
-      "url": "https://newsonair.gov.in/taiwan-grinds-to-halt-as-typhoon-champi-nears/"
-    },
-    {
-      "rank": 4,
-      "title": "薔琵過後 台灣災後統計1死634傷",
-      "dek": "Watchers.news追蹤報導指出，中央災害應變中心最終簡報顯示，薔琵於10月22日至24日期間在台灣造成1人死亡、634人受傷。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
-    },
-    {
-      "rank": 5,
-      "title": "颱風薔琵海警解除 降雨漸緩",
-      "dek": "中央社報導，中央氣象署解除薔琵海上颱風警報，隨著暴風遠離台灣，降雨自25日清晨起逐步趨緩。",
-      "url": "https://cna.com.tw/news/ahel/202610240199.aspx"
-    },
-    {
-      "rank": 6,
-      "title": "颱風燕子花生成 創本世紀颱風數量紀錄",
-      "dek": "Watchers.news報導，燕子花於11月7日在西北太平洋生成，成為2026年第32個颱風，超越2013年創下的31個紀錄。",
+      "title": "劍魚成本季第32颱 刷新紀錄",
+      "dek": "Watchers.news報導，颱風劍魚11月7日生成，成為2026年西太平洋第32個命名風暴，超越2013年31個的舊紀錄。",
       "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
-      "rank": 7,
-      "title": "燕子花轉向東行 於日本南方海域減弱",
-      "dek": "日本Weathernews預報指出，燕子花增強至約80節後於日本南方海域轉向東行，預計11月12日降為強烈熱帶風暴，14日左右降為熱帶低氣壓，未威脅台灣及菲律賓。",
+      "rank": 2,
+      "title": "劍魚轉向日本南方海域減弱",
+      "dek": "日本Weathernews報導，劍魚預估11月10日前後達最強80節，JTWC已於11月11日發布最後警報結束其熱帶氣旋階段。",
       "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
+      "rank": 3,
+      "title": "氣象署：劍魚對台灣無威脅",
+      "dek": "據Focus Taiwan報導，中央氣象署表示劍魚路徑偏離台灣，距鵝鑾鼻東方約1,690公里，不構成威脅。",
+      "url": "https://focustaiwan.tw/society/202611100005"
+    },
+    {
+      "rank": 4,
+      "title": "今秋最強東北季風報到",
+      "dek": "《台北時報》引述中央氣象署報導，本季最強東北季風將使北部及宜蘭氣溫驟降最多攝氏10度。",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/10/2003867492"
+    },
+    {
+      "rank": 5,
+      "title": "冷空氣增強 高山可能降雪",
+      "dek": "Focus Taiwan報導，中央氣象署表示11月19日起台灣3,500公尺以上高山有降雪機會，平地低溫探至約攝氏11度。",
+      "url": "https://focustaiwan.tw/society/202611190005"
+    },
+    {
+      "rank": 6,
+      "title": "璨樹重創台灣 復原工作持續",
+      "dek": "Watchers.news報導，10月下旬颱風璨樹造成1人死亡、最多634人受傷，農損估約1.93至4.89億元新台幣，各地仍在復原。",
+      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+    },
+    {
+      "rank": 7,
+      "title": "璨樹一度增強為超級颱風",
+      "dek": "《沙地公報》報導，璨樹一度以接近每小時300公里風速增強為超級颱風，造成全台逾14.6萬戶停電、1人死亡。",
+      "url": "https://saudigazette.com.sa/article/665684/world/typhoon-champi-cuts-power-to-146000-taiwan-households-leaves-one-dead"
+    },
+    {
       "rank": 8,
-      "title": "燕子花增強為颱風 路徑在菲律賓責任區外",
-      "dek": "菲律賓《問詢者報》報導，菲律賓大氣地理天文服務署指出燕子花（後進入責任區時稱Samuel）在責任區外增強為颱風，為2026年創紀錄風季再添一例。",
-      "url": "https://newsinfo.inquirer.net/2338055/cempaka-intensifies-into-typhoon-outside-par"
+      "title": "南半球颶風哈維爾增強至五級",
+      "dek": "Watchers.news及Natureworldnews.com報導，哈維爾11月中旬在庫克群島北部增強至五級，斐濟氣象局稱對斐濟、薩摩亞及紐西蘭無直接威脅。",
+      "url": "https://watchers.news/2026/11/16/tropical-cyclone-xavier-northern-cook-islands-manihiki-rakahanga-november-2026/"
     },
     {
       "rank": 9,
-      "title": "PAGASA預估11月菲律賓責任區僅1至2個熱帶氣旋",
-      "dek": "菲律賓GMA News報導，大氣地理天文服務署預測11月進入或形成於責任區內的熱帶氣旋僅一至兩個，歷史上多影響比科爾、東維薩亞斯及卡拉加地區。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
+      "title": "哈維爾預估迅速減弱至三級",
+      "dek": "據Defconlevel.com彙整斐濟氣象局RSMC Nadi警報，哈維爾預計於11月19日前由五級減弱至三級，此後未再有觀測資料。",
+      "url": "https://www.defconlevel.com/alert/2026-11-15-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
       "rank": 10,
-      "title": "太平洋颶風季打破紀錄後畫下句點",
-      "dek": "AccuWeather報導，受厄爾尼諾現象驅動，東太平洋至中太平洋颶風季（至11月30日結束）成為史上最極端的季節之一。",
-      "url": "https://www.accuweather.com/en/hurricane/pacific-hurricane-activity-ends-after-record-shattering-season-thanks-to-el-ni%C3%B1o/1958499"
+      "title": "PAGASA：年底前仍可能有風暴",
+      "dek": "菲律賓《論壇報》報導，PAGASA氣候學家索利斯表示今年底前菲律賓責任區可能再有一個熱帶氣旋，但也可能不再出現。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     }
   ]
 }
