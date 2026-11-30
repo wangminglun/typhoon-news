@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T00:12:00+08:00",
+  "generated_at": "2026-12-01T01:11:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未對任何地區發布海上或陸上颱風警報。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。台中地區目前並無任何颱風海上或陸上警報，近期天氣主要受東北季風影響，氣溫下降，無颱風相關停班停課措施。"
+    "text": "目前無任何活躍颱風直接影響台中。近期台灣天氣主要受東北季風南下影響，氣溫轉涼，但與颱風無關，台中亦無停班停課情形。"
   },
   "quick_links": [
     {
@@ -22,75 +22,77 @@
     }
   ],
   "headline": {
-    "title": "西太平洋現無活躍颱風　台灣轉受東北季風影響",
-    "dek": "中央氣象署目前未發布任何颱風海上或陸上警報，創紀錄的2026年颱風季隨颱風燦巴減弱而趨於平靜，焦點轉向近期南下的東北季風冷空氣。"
+    "title": "創紀錄颱風季畫下休止符　氣象署：目前無颱風警報生效",
+    "dek": "今年西北太平洋共生成三十二個颱風、創下本世紀紀錄，但隨著最後一個颱風「樺加沙」（國際命名Cempaka）轉向出海、未登陸即消散，目前整個海域已無活躍颱風，台灣也未發布任何颱風警報。"
   },
   "headline_body": [
-    "截至11月30日，西太平洋海域及台灣周邊並無任何活躍的颱風或熱帶氣旋，中央氣象署目前亦未對台灣發布海上或陸上颱風警報。本季最後一個活躍系統——颱風燦巴（Cempaka）——已於11月中旬減弱為熱帶性低氣壓並轉化為溫帶氣旋，此後西太平洋再無新颱風生成；中央氣象署上一次發布的颱風警報，是10月下旬因應颱風薔琵（Champi）過境所發布，迄今未再更新。",
-    "這段平靜期，為歷史性的2026年颱風季畫下階段性的句點。據Watchers.news報導，燦巴於11月7日生成，成為本季第32個颱風，超越2013年的31個紀錄，使2026年成為21世紀以來最活躍的颱風季，也是繼1994年後首度有颱風季達到32個颱風。日本氣象廳指出，燦巴隨後轉向東北，強度於11月10日前後達到巔峰後逐漸減弱，並於11日左右掠過小笠原群島南方海域。新華社報導，中國國家氣候中心將今年颱風數量激增歸因於持續發展的超強厄爾尼諾現象，使副熱帶高壓較常年偏北；僅9月1日至11月9日便有九個秋季颱風生成，其中六個達超級颱風強度，但均未登陸中國大陸。",
-    "對台灣而言，本季衝擊最深的風暴是10月下旬的颱風薔琵。據半島電視台報導，薔琵雖未直接登陸，僅掠過台灣東北部海域，仍造成一人在小琉球海域被海浪捲走喪生，逾350人受傷，北部與中部多地停班停課、班機取消。《雅加達郵報》與Watchers.news後續報導指出，官方統計傷者人數最終攀升至616至634人，全台累計約9000件災情通報，農業損失約新台幣1.93億元。《沙烏地公報》並援引安納杜魯通訊社報導，薔琵的強風場造成全台逾14.6萬戶（部分報導稱達28.8萬戶）停電。",
-    "太平洋另一端也出現罕見的晚季活動。據《福斯天氣》報導，熱帶風暴佩娜於11月6日在夏威夷以南海域生成，是中太平洋自1982年以來首個11月出現的熱帶風暴；Nature World News報導，佩娜隨後減弱，未如預期增強為颶風，中太平洋颶風中心未對沿岸發布任何警戒。隨著西太平洋轉趨平靜，台灣的天氣關注焦點已轉向東北季風南下帶來的降溫與冷氣團，菲律賓氣象署PAGASA則預估11月僅再有一至兩個熱帶氣旋可能生成或進入其責任區。"
+    "今年的西北太平洋颱風季，在生成創紀錄的三十二個颱風之後，於年底前悄然沉寂下來。中央氣象署目前並未對台灣發布任何海上或陸上颱風警報，而過去一週籲民眾加強戒備的，只是一股尋常的東北季風冷氣團，與熱帶系統全然無關。",
+    "這個安靜的局面，是在一場打破紀錄的颱風季之後出現的。根據氣象觀測網站Watchers.news及日本氣象廳相關資料，十一月七日生成的颱風「樺加沙」是今年第三十二個被命名的颱風，超越二〇一三年的三十一個，成為自一九九四年以來最活躍的一年，也是本世紀以來颱風數量最多的一年。",
+    "樺加沙在菲律賓大氣地球物理與天文服務署（PAGASA）的轄區內曾被賦予當地名稱「Samuel」，但該署多次強調，這個系統始終未對菲律賓造成直接威脅。菲律賓媒體《Inquirer》報導，樺加沙增強為颱風時仍在菲律賓責任區之外，位置約在台灣鵝鑾鼻以東一千六百九十公里處；而據《GMA Network》報導，該颱風於十一月九日至十日間轉向東北，朝日本方向移動後便離開責任區，最終依氣象專業網站Weathernews的路徑預報，於南鳥島以南海域減弱為熱帶性低氣壓，未對台灣或任何陸地造成直接衝擊。",
+    "菲律賓《Rappler》報導指出，PAGASA預測未來約兩週內，該責任區不太可能有新的熱帶氣旋生成或進入，此一研判目前仍未被推翻。不過《每日論壇報》引述PAGASA氣候學家的說法，不排除今年底前仍有一個颱風或超級颱風穿越菲律賓的可能性，該署已預留下一個颱風的當地命名「Tomas」，但也坦言今年內可能不會再有颱風生成。",
+    "對台灣而言，上一個造成實際衝擊的颱風，是十月下旬掠過東北部的「韓羅莎」（Al Jazeera報導中譯為Champi），該颱風造成一人死亡、逾六百人受傷，農損達台幣一億九千三百餘萬元，是今年影響台灣最嚴重的颱風。目前台中及全台各地均無因颱風而停班停課的情形。",
+    "與此同時，颱風帶來的影響仍未全部平息。北馬里亞納群島總督已於十一月二十八日將緊急狀態令延長三十天，當地媒體《Marianas Variety》報導，該地區仍在從四月的超級颱風「欣拉庫」（Sinlaku）與七月的超級颱風「巴偉」（Bavi）中復原，羅塔島上仍有許多居民因房屋受損而無法返家。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風燦巴成為2026年第32個颱風　創本世紀最活躍颱風季紀錄",
-      "dek": "燦巴於11月7日在西太平洋生成，超越2013年31個颱風的紀錄，成為1994年以來首度達到32個颱風的年份。",
-      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
+      "title": "北馬里亞納群島延長緊急狀態　颱風重建工作持續進行",
+      "dek": "北馬里亞納群島總督將緊急狀態令再延長三十天，當地仍在從今年四月的超級颱風「欣拉庫」及七月的「巴偉」中復原，羅塔島多名居民至今無法返家。",
+      "url": "https://mvariety.com/news/local/governor-extends-state-of-emergency-as-typhoon-recovery-continues/article_b7186d76-58c4-4434-a207-a971999ddb37.html"
     },
     {
       "rank": 2,
-      "title": "颱風燦巴轉向東北　於日本以南海域逐漸減弱",
-      "dek": "日本氣象廳預測燦巴強度將於11月10日前後達到80節巔峰後持續減弱，並在11日左右掠過小笠原群島南方。",
-      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
+      "title": "颱風樺加沙生成　創本世紀年度颱風數量新高",
+      "dek": "十一月七日生成的颱風樺加沙，是今年第三十二個被命名的颱風，超越二〇一三年紀錄，成為一九九四年以來最活躍的一年。",
+      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
       "rank": 3,
-      "title": "中國氣象當局證實2026年颱風生成數創紀錄　與超強厄爾尼諾有關",
-      "dek": "新華社報導，中國國家氣候中心指出，9月1日至11月9日間已生成九個秋季颱風，其中六個達超級颱風強度，但無一登陸中國大陸。",
-      "url": "https://www.news.cn/20261109/2fece13cac0847a7aac8995b3b65f0dd/c.html"
+      "title": "樺加沙在菲律賓責任區外增強為颱風",
+      "dek": "菲律賓氣象署表示，樺加沙增強為颱風時位置仍在該國責任區外，約在台灣鵝鑾鼻以東一千六百九十公里處。",
+      "url": "https://newsinfo.inquirer.net/2338055/cempaka-intensifies-into-typhoon-outside-par"
     },
     {
       "rank": 4,
-      "title": "菲律賓氣象署預測11月僅再有一至兩個熱帶氣旋進入其責任區",
-      "dek": "據GMA Network報導，受強厄爾尼諾影響，菲律賓氣象署PAGASA預估11月降雨量將低於正常值。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
+      "title": "颱風樺加沙進入菲律賓責任區　當地命名為Samuel",
+      "dek": "PAGASA宣布樺加沙於十一月九日上午進入菲律賓大氣責任區並賦予當地名稱「Samuel」，同時表示預料不會直接影響菲律賓天候。",
+      "url": "https://newsinfo.inquirer.net/2338301/typhoon-samuel-enters-par-not-expected-to-affect-philippines/amp"
     },
     {
       "rank": 5,
-      "title": "颱風薔琵掠過台灣　造成1死、逾350人受傷",
-      "dek": "半島電視台報導，薔琵雖未直接登陸，仍造成一名男子在小琉球海域被海浪捲走喪生，北部與中部多地停班停課。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "颱風Samuel已離開菲律賓責任區　PAGASA證實無直接威脅",
+      "dek": "菲律賓氣象署表示，該颱風已轉向日本方向並離開責任區，對菲律賓未構成直接威脅。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1008861/typhoon-samuel-exits-par-pagasa/story/"
     },
     {
       "rank": 6,
-      "title": "颱風薔琵災後復原持續　死傷人數定案",
-      "dek": "Watchers.news報導，台灣中央災害應變中心統計顯示傷者人數攀升至逾600人，全台累計約9000件災情通報，以路樹傾倒及電線倒塌居多。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "Samuel颱風遠離後　菲律賓近期可望維持無颱風狀態",
+      "dek": "PAGASA預測未來約兩週內，責任區內不太可能有新的熱帶氣旋生成或進入，目前亦無其他系統受到監測。",
+      "url": "https://www.rappler.com/philippines/weather/typhoon-samuel-northeast-monsoon-update-pagasa-forecast-november-10-2026-8am/"
     },
     {
       "rank": 7,
-      "title": "颱風薔琵掠台　1死、逾500人受傷",
-      "dek": "《雅加達郵報》報導，台灣中央災害應變中心當時統計傷者527人，後續官方數字升至616至634人，農業損失約新台幣1.93億元。",
-      "url": "https://thejakartapost.com/world/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
+      "title": "PAGASA：不排除今年底前再有一個颱風　下個命名將為Tomas",
+      "dek": "菲律賓氣象署氣候學家表示，年底前仍可能有一個颱風或超級颱風穿越菲律賓，下一個進入責任區的系統將命名為「Tomas」，但也不排除今年不再有颱風生成。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 8,
-      "title": "颱風薔琵導致台灣逾14.6萬戶停電",
-      "dek": "《沙烏地公報》援引安納杜魯通訊社報導，儘管風暴中心始終未登陸，其風場仍造成全台逾14.6萬戶（部分報導稱達28.8萬戶）停電。",
-      "url": "https://saudigazette.com.sa/article/665684/world/typhoon-champi-cuts-power-to-146000-taiwan-households-leaves-one-dead"
+      "title": "颱風樺加沙轉向東行　掠過日本南方海域",
+      "dek": "依日本氣象廳與聯合颱風警報中心資料，樺加沙預計轉向東北並掠過小笠原群島南方，隨後減弱為熱帶性低氣壓。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
       "rank": 9,
-      "title": "熱帶風暴佩娜生成　為中太平洋自1982年以來首個11月熱帶風暴",
-      "dek": "《福斯天氣》報導，佩娜於11月6日在夏威夷以南海域生成，氣象學者將此異常晚季生成歸因於持續增強的厄爾尼諾現象。",
-      "url": "https://www.foxweather.com/weather-news/late-season-tropical-storm-pena-pacific-super-el-nino"
+      "title": "颱風韓羅莎襄擊台灣　造成一人死亡、數百人受傷",
+      "dek": "今年強度最強的颱風韓羅莎十月下旬掠過台灣東北部，造成一人死亡、逾六百人受傷，是本季唯一直接衝擊台灣的颱風。",
+      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
       "rank": 10,
-      "title": "熱帶風暴佩娜減弱　掠過夏威夷南方未構成威脅",
-      "dek": "Nature World News報導，佩娜未如預期增強為颱風，中太平洋颶風中心未發布任何沿岸警戒或警告。",
-      "url": "https://www.natureworldnews.com/articles/73782/20261110/tropical-storm-pena-loses-its-hurricane-forecast-it-passes-far-south-hawaii.htm"
+      "title": "東北季風南下　台灣低溫探攝氏十一度　與颱風無關",
+      "dek": "中央氣象署預報指出，受東北季風影響，部分平地低溫將降至約攝氏十一度，此為例行冬季天氣，並非颱風所致。",
+      "url": "https://focustaiwan.tw/society/202611190005"
     }
   ]
 }
