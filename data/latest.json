@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T11:12:00+08:00",
+  "generated_at": "2026-11-30T12:11:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，近期警報紀錄為10月薔琵颱風，已於10月24日解除。",
+  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報；上一次警報紀錄為十月下旬颱風強比，解除後至今未再發布新警報。",
   "region_watch": {
     "region": "台中",
-    "text": "目前並無任何熱帶氣旋直接或間接影響，近期天氣主要受東北季風與鋒面南下主導，與颱風活動無關，民眾可照常安排戶外活動與交通規劃。"
+    "text": "目前無直接影響。台中地區未受任何現行熱帶氣旋系統影響，無風雨或停班停課訊息；上一次直接影響台灣的颱風為十月下旬的強比颱風，此後未再有新颱風威脅台中。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "大西洋颶風季今日寂靜落幕，全球熱帶氣旋活動轉向南半球，台灣連續五週無颱風警報",
-    "dek": "當西北太平洋在十一月初以創紀錄的第三十二個風暴收尾後，全球熱帶氣旋的焦點已轉往南太平洋與南印度洋，而台灣中央氣象署自十月下旬解除薔琵颱風警報後，至今未再發布任何海上或陸上颱風警報。"
+    "title": "西太平洋颱風季刷新三十年紀錄　台灣罕見迎來平靜期",
+    "dek": "南太平洋五級氣旋「哈維爾」重創庫克群島，印度東岸接連遭三個氣旋侵襲，而台灣自十月底「強比」颱風過境後，已逾一個月未見新颱風威脅。"
   },
   "headline_body": [
-    "二〇二六年大西洋颶風季於今日正式結束，根據美國氣象媒體AccuWeather的統計，本季僅產生十個命名風暴與一個颶風，是一百二十一年來首個颶風出現時間最晚的紀錄，整體能量指數較長期平均低約八成三。這項異常平靜的結果，與同一時期西北太平洋異常活躍的景象形成鮮明對比，也標誌著今年全球熱帶氣旋活動的重心，正隨季節推移由北半球轉向南半球。",
-    "氣象觀測網站Watchers.news指出，十一月七日生成的颱風獅子山（Cempaka）是西北太平洋今年第三十二個命名風暴，超越二〇一三年的三十一個，成為本世紀數量最多的一年。該系統在日本氣象廳一度升級為強颱後迅速北轉減弱，美國聯合颱風警報中心於十一月十一日發出最後一次警報，目前已完全消散，不再構成威脅。",
-    "與此同時，南半球的熱帶氣旋季節正式展開。紐西蘭媒體1News報導，南太平洋的颶風澤維爾（Xavier）在庫克群島北部一度增強至五級強度，陣風估計達每小時三百公里，造成馬尼希基島電力與碼頭設施受損，目前已減弱為四級並持續遠離。孟加拉媒體《金融快報》與印度媒體Down To Earth則分別報導，孟加拉灣的氣旋阿克凡（Akvan）已於十一月二十日前後登陸印度東岸，麻六甲海峽亦罕見地生成氣旋森亞爾（Senyar），促使印尼氣象氣候地球物理署對蘇門答臘地區發布強降雨與強風警報。世界氣象組織十一月五日發布的區域展望則預測，受強烈厄爾尼諾現象影響，南印度洋西南側今年活動將低於平均，但南太平洋尤其是國際換日線以東海域活動將正常偏多，澳洲西北部外海也已出現低壓胚胎，澳洲氣象機構DTN警告聖誕節前恐生成本季首個熱帶氣旋。",
-    "回到台灣，中央氣象署最近一次發布的颱風警報，是今年第二十九號颱風薔琵，其陸上警報於十月二十四日下午二時三十分解除，海上警報當晚跟進解除，距今已逾五週。根據Focus Taiwan報導，薔琵颱風影響期間，全台約八十七個鄉鎮測得十級以上強陣風，宜蘭太平山降雨量達六百五十二毫米。菲律賓大氣地理天文服務署則表示，今年年底前菲律賓責任海域仍可能再迎接一至兩個熱帶氣旋，但截至目前尚無系統生成。",
-    "對台中地區而言，目前並無任何熱帶氣旋直接或間接影響，近期天氣主要受東北季風與鋒面南下主導，與颱風活動無關，民眾可照常安排戶外活動與交通規劃。"
+    "今年太平洋的狂風暴雨，並未繞過南半球的島國。根據斐濟氣象局（Fiji Meteorological Service）通報，南太平洋熱帶氣旋「哈維爾」（Xavier）在十一月中旬急速增強為五級強氣旋，中心附近最大持續風速達每小時220公里，瞬間最大陣風更飆破每小時315公里，十八日起接連重創庫克群島北部的馬尼希基（Manihiki）與拉卡漢加（Rakahanga）等島嶼。紐西蘭媒體1News報導，當地學校停課、居民緊急避難；氣旋隨後緩慢減弱為四級，暴風警戒持續延伸至普卡普卡（Pukapuka）與納蘇（Nassau）等島，當地居民形容最猛烈的風雨已經過去。",
+    "這場歷史級風暴，只是今年西太平洋史上最活躍颱風季的其中一章。美國氣象觀測網站watchers.news指出，隨著十一月七日颱風「錢佩卡」（Cempaka）生成，二〇二六年累計已產生三十二個西太平洋命名颱風，是一九九四年以來最高紀錄，一舉超越二〇一三年締造的三十一個本世紀紀錄。多位氣象學者將此歸因於今年異常強勁的「超級厄爾尼諾」現象，使整體熱帶氣旋活動明顯偏移且趨於活躍。菲律賓大氣地理天文部門（PAGASA）則表示，年底前菲律賓責任海域仍可能再迎一個颱風，但也不排除今年不再有新系統生成。",
+    "與此同時，印度東岸在不到一個月內接連遭三個孟加拉灣氣旋侵襲。印度氣象局（IMD）通報，氣旋「阿克凡」（Akvan）持續增強為「非常強烈氣旋風暴」，最大持續風速每小時90至100公里、瞬間陣風可達110公里，於十一月二十日前後登陸安得拉邦（Andhra Pradesh）與奧迪沙邦（Odisha）交界沿岸，當地政府提前展開疏散。在阿克凡之前，氣旋「阿爾納布」（Arnab）十月底已在安得拉邦亞南（Yanam）附近登陸，造成七人死亡、逾二十二萬四千公頃農損，官方估計損失達四十六億盧比；緊接其後的氣旋「穆拉蘇」（Murasu）同樣襲擊了該地區。",
+    "相較之下，台灣本島近期則處於罕見的平靜期。中央氣象署（CWA）經中央社（CNA）引述表示，十一月上旬颱風「錢佩卡」僅在距台北以東約一千五百一十公里的海域掠過，對台灣「無威脅」。這也是自十月下旬颱風「強比」造成一人死亡、數百人受傷、近千班機取消後，台灣逾一個月來首度未再面臨新颱風威脅。美國國家颶風中心（NHC）同期資料亦顯示，大西洋、東太平洋與中太平洋三大海域目前均無活躍熱帶氣旋，全球主要風暴系統呈現罕見的同步間歇期。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風獅子山創紀錄　成西北太平洋今年第三十二個命名風暴",
-      "dek": "十一月七日生成的颱風獅子山使西北太平洋今年風暴數量超越二〇一三年紀錄，成為本世紀最活躍的一年，目前已北轉減弱消散。",
-      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
+      "title": "五級氣旋「哈維爾」肆虐庫克群島北部島嶼",
+      "dek": "斐濟氣象局通報，哈維爾風速驟升至每小時220公里、陣風達315公里，馬尼希基與拉卡漢加等島嶼學校停課、居民緊急避難。",
+      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
     },
     {
       "rank": 2,
-      "title": "五級颶風澤維爾重創庫克群島北部　目前已減弱",
-      "dek": "颶風澤維爾曾以五級強度襲擊庫克群島北部造成電力與碼頭設施受損，目前已減弱為四級並持續遠離。",
-      "url": "https://1news.co.nz/2026/11/19/cyclone-xavier-slowly-weakens-as-it-tracks-through-cook-islands/"
+      "title": "哈維爾減弱為四級　庫克群島強風警戒未解除",
+      "dek": "氣旋哈維爾自五級減弱為四級，在馬尼希基與普卡普卡之間移動，強風警戒持續，居民稱最猛烈風雨已過去。",
+      "url": "https://www.1news.co.nz/2026/11/19/cyclone-xavier-slowly-weakens-as-it-tracks-through-cook-islands/"
     },
     {
       "rank": 3,
-      "title": "強氣旋阿克凡觸發孟加拉港口三號警戒　轉向印度東岸登陸",
-      "dek": "孟加拉灣氣旋阿克凡促使孟加拉港口發布三號遠距警戒信號，預報指其已於十一月二十日前後登陸印度安得拉邦與奧迪沙邦南部沿海。",
-      "url": "https://thefinancialexpress.com.bd/environment/severe-cyclone-akvan-triggers-signal-no-3-at-bangladesh-seaports-heavy-rain-alert"
+      "title": "氣旋「阿克凡」增強為非常強烈風暴　週五登陸安得拉邦在即",
+      "dek": "印度氣象局等多方預報顯示，阿克凡是一個月內第三個威脅印度東岸的氣旋，風速達每小時90至100公里，預計十一月二十日登陸。",
+      "url": "https://swarajyamag.com/news-brief/cyclone-akvan-strengthens-to-very-severe-storm-ahead-of-friday-landfall-in-andhra-pradesh"
     },
     {
       "rank": 4,
-      "title": "罕見熱帶氣旋森亞爾在麻六甲海峽生成　衝擊印尼蘇門答臘",
-      "dek": "印尼氣象氣候地球物理署表示，熱帶氣旋森亞爾罕見地在麻六甲海峽生成，已對亞齊與北蘇門答臘發布洪水與坡地災害警報。",
-      "url": "https://www.downtoearth.org.in/climate-change/indonesia-hit-by-rare-november-cyclone-as-senyar-forms-unexpectedly"
+      "title": "安得拉邦戒備145公里強風　阿克凡登陸時間鎖定十一月二十日",
+      "dek": "安得拉邦與奧迪沙當局發布疏散警告，預報沿岸將出現豪雨至特大豪雨，阿克凡是三週內第三個襲擊當地的氣旋。",
+      "url": "https://www.oneindia.com/india/cyclone-akvan-andhra-pradesh-braces-for-145-kmph-winds-landfall-expected-on-november-20-8261885.html"
     },
     {
       "rank": 5,
-      "title": "印尼同時追蹤兩個熱帶氣旋胚胎　發布巨浪警報",
-      "dek": "印尼氣象機構表示十一月中同時監測兩個熱帶氣旋胚胎，警告可能出現強降雨、強風及高達約四公尺的巨浪。",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/indonesia-warns-of-high-waves-as-two-tropical-cyclone-systems-develop-nearby"
+      "title": "氣旋「阿爾納布」重創安得拉邦　中央評估小組勘災、奧迪沙持續救援",
+      "dek": "阿爾納布十月底登陸安得拉邦亞南附近，當地首長估計損失達四十六億盧比，七人死亡，逾二十二萬四千公頃農地受損。",
+      "url": "https://newsonair.gov.in/cyclone-arnab-central-team-assesses-damage-in-andhra-pradesh-rescue-operations-continue-in-odisha/"
     },
     {
       "rank": 6,
-      "title": "二〇二六年大西洋颶風季今日落幕　創百年來最平靜紀錄之一",
-      "dek": "AccuWeather指出本季僅出現十個命名風暴與一個颶風，首個颶風生成時間創下一百二十一年來最晚紀錄，整體能量遠低於長期平均。",
-      "url": "https://www.accuweather.com/en/hurricane/2026-atlantic-hurricane-season-is-over/1955742"
+      "title": "颱風「錢佩卡」轉向日本南方海域　中央氣象署：對台灣無威脅",
+      "dek": "中央氣象署經中央社報導指出，錢佩卡位於台北以東約1510公里海域，持續朝東北東移動，日本氣象廳預測將於十一月十四日前後減弱為熱帶性低氣壓。",
+      "url": "https://focustaiwan.tw/society/202611100005"
     },
     {
       "rank": 7,
-      "title": "PAGASA示警年底前菲律賓責任海域可能再迎一至兩個熱帶氣旋",
-      "dek": "菲律賓大氣地理天文服務署表示，在今年已有十九個系統進入責任海域後，年底前仍可能再出現一至兩個熱帶氣旋，目前尚無系統生成。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "颱風「強比」致一死數百傷　台灣災後復原持續進行",
+      "dek": "中央災害應變中心最終簡報指出，強比造成一人死亡、最多634人受傷，並導致977班航班取消、96艘渡輪停駛。",
+      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
     },
     {
       "rank": 8,
-      "title": "澳洲西北外海熱帶氣旋風險升高　聖誕節前恐迎本季首旋",
-      "dek": "氣象機構DTN指出澳洲西北外海已出現多個低壓系統，受正印度洋偶極與季風脈動影響，聖誕節前可能生成二〇二六至二七年季首個熱帶氣旋。",
-      "url": "https://apac.dtn.com/mining/australias-tropical-cyclone-risk-increasing-before-christmas/"
+      "title": "菲律賓氣象機構：年底前仍可能再有一個颱風生成",
+      "dek": "PAGASA表示，年底前菲律賓責任海域可能再迎一個颱風，亦不排除無新系統生成；颱風「薩穆爾」（國際名錢佩卡）是十一月首個進入責任海域的系統。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 9,
-      "title": "WMO展望：厄爾尼諾壓抑西南印度洋氣旋活動　南太平洋以東風險升高",
-      "dek": "世界氣象組織區域展望預測強烈厄爾尼諾將使西南印度洋今季熱帶氣旋活動低於平均，但南太平洋尤其是國際換日線以東海域活動將正常偏多。",
-      "url": "https://wmo.int/ar/node/39194"
+      "title": "錢佩卡成為第32個颱風　2026年躋身本世紀最活躍西太平洋颱風季",
+      "dek": "watchers.news報導，錢佩卡生成使2026年累計命名颱風數達32個，創1994年以來新高，超越2013年締造的本世紀紀錄，氣象學者歸因於強勁厄爾尼諾現象。",
+      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
       "rank": 10,
-      "title": "台灣今年最後一個颱風警報薔琵解除已逾五週　氣象署至今未再發警",
-      "dek": "中央氣象署對今年第二十九號颱風薔琵發布的海陸颱風警報已於十月二十四日全部解除，為台灣今年最後一次颱風警報，至今未有新警報發布。",
-      "url": "https://focustaiwan.tw/society/202610240009"
+      "title": "氣象專家：大西洋颶風季已無進一步發展可能",
+      "dek": "福斯天氣（Fox Weather）氣象專家布萊恩・諾克羅斯分析指出，大西洋颶風季將平靜收尾；美國國家颶風中心資料同期確認，大西洋、東太平洋與中太平洋均無活躍熱帶氣旋。",
+      "url": "https://www.foxweather.com/weather-news/bryan-norcross-hurricane-analysis-november-8-2026"
     }
   ]
 }
