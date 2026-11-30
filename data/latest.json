@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:13:00+08:00",
+  "generated_at": "2026-11-30T21:14:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未對任何地區發布海上或陸上颱風警報。",
@@ -22,75 +22,76 @@
     }
   ],
   "headline": {
-    "title": "全球無活躍颱風　西太平洋創紀錄風季後轉入平靜期",
-    "dek": "大西洋與東太平洋颶風季已正式畫下句點，中央氣象署目前未對任何地區發布海上或陸上颱風警報，台中亦無颱風直接影響。"
+    "title": "西太平洋颱風季創本世紀紀錄後趨緩　台灣目前無颱風警報",
+    "dek": "今年第32個命名風暴查帕卡已減弱為溫帶系統，中央氣象署目前未發布任何海上或陸上颱風警報，台灣轄內天氣轉受東北季風影響"
   },
   "headline_body": [
-    "截至今天（11月30日），全球海域沒有任何活躍的熱帶氣旋。根據美國國家颶風中心（NHC），大西洋及東太平洋、中太平洋颶風季均已於本季結束，且未來一週內不會有新系統生成。台灣中央氣象署（CWA）方面，目前並無任何海上颱風警報或陸上颱風警報生效；台中市目前無颱風直接影響，近日天氣變化主要來自東北季風冷空氣南下，而非熱帶系統所致。",
-    "這波平靜是在西太平洋經歷有紀錄以來最活躍的一年之後出現的。根據Watchers.News報導，颱風Cempaka於11月7日生成，成為今年第32個颱風，超越2013年的31個紀錄，寫下本世紀西太平洋最活躍颱風季的新高。Cempaka一度進入菲律賓責任區，菲律賓大氣地理天文服務管理局（PAGASA）將其命名為「Samuel」，但研判路徑偏東外海，不致直接影響菲律賓本土；該系統隨後北轉減弱，11月中於日本外海轉化為溫帶殘餘低壓，始終未登陸台灣、日本或菲律賓。",
-    "台灣今年最近一次遭颱風直接衝擊，是10月下旬的颱風薔琵（Champi）。根據半島電視台（Al Jazeera）報導，薔琵於10月22日至24日為台灣帶來強風、豪雨與巨浪，造成1人死亡、數百人受傷；中央災害應變中心最終簡報將傷者人數上修至逾600人，當時全台多處學校與機關一度停班停課。此後台灣未再發布任何颱風警報。",
-    "展望未來，PAGASA表示今年底前菲律賓責任區仍可能再迎一個熱帶氣旋，暫定名為「Tomas」，強度甚至可能達到颱風或超級颱風級；但該機構同時指出，受強烈至超強El Niño現象影響，今年也可能不再有新颱風生成。此外，北馬里亞納群島至今仍處於緊急狀態，當地政府持續協助居民從今年稍早的超級颱風辛樂克（Sinlaku）與巴威（Bavi）災損中復原；印度東岸11月中旬也曾遭氣旋Akvan登陸，南太平洋庫克群島附近則出現氣旋Xavier，但兩者均與台灣天氣無關。整體而言，儘管今年全球熱帶氣旋活動異常頻繁，當前並無任何風暴對台灣構成威脅。"
+    "截至11月30日，西太平洋及台灣周邊海域並無任何經確認的活躍熱帶氣旋，中央氣象署亦未對台灣本島發布海上或陸上颱風警報。這個因強烈厄爾尼諾現象而異常活躍的颱風季，在經歷創紀錄的生成數量後，進入了罕見的平靜期。",
+    "根據中國氣象局11日發布的報告，今年11月7日生成的颱風查帕卡，是西太平洋今年第32個獲命名的熱帶氣旋，超越2013年全年31個的紀錄，成為本世紀以來生成數量最多的一年。該局將這一異常活躍的生成速度，歸因於強烈厄爾尼諾現象使副熱帶高壓系統偏北，為颱風生成創造了有利條件。日本氣象企業Weathernews的分析也指出，查帕卡的出現使2026年成為1951年以來，僅第三次從1月至11月每個月皆有颱風生成的年份。不過，根據該公司及其英文網站wxtech.weathernews.com的觀測，查帕卡在11月9日移至日本南方海域後便開始轉向東北方並減弱，約於11日前後已在小笠原群島以南轉化為溫帶氣旋，對台灣並無直接影響。",
+    "另一方面，美國福斯天氣網（FOX Weather）報導，中太平洋11月初出現熱帶風暴佩納，是1982年以來首個在該地區於11月生成的風暴，但依美國國家颶風中心9日的預測，其移動路徑遠離亞洲及台灣，結構鬆散且未有進一步增強的跡象；部分日本媒體曾揣測其若進入日本氣象廳責任海域可能編號為「33號颱風」，但目前並無任何來源證實此事成真，此點仍須保留。",
+    "真正對台灣造成實質衝擊的最近一個系統，是10月下旬的颱風強比。路透社報導，這個一度達到超級颱風強度、巔峰時期中心附近最大持續風速估計逼近每小時300公里的颱風，雖未正面登陸，仍造成一人在小琉球海域因大浪捲走喪生，逾500人受傷，陣風一度達每小時227公里，台灣電力公司統計逾28萬8千戶停電，雙北及中北部多個縣市一度連續兩天停班停課。",
+    "在熱帶系統沉寂之際，台灣當前的天氣新聞聚焦於季節性冷氣團。聯合新聞網報導，中央氣象署預測入冬首波冷氣團本週末將影響全台，低溫下探攝氏12度左右，中央山脈3500公尺以上有降雪或結霜機會。就台中而言，目前並無任何熱帶系統造成直接影響，當地天氣變化純屬東北季風帶來的季節性轉涼，並無停班停課之虞。鑑於部分海外資料無法直接查證中央氣象署官網，上述「無警報」狀態仍以現有公開報導的綜合判斷為準。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風Cempaka創紀錄　成本世紀西太平洋最活躍颱風季第32颱",
-      "dek": "11月7日生成的Cempaka超越2013年31颱的紀錄，隨後北轉遠離陸地，11月中減弱為溫帶殘餘低壓，未登陸台灣、日本或菲律賓。",
-      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
+      "title": "中國氣象局：2026年颱風生成數創本世紀新高",
+      "dek": "官方報告證實查帕卡為西太平洋今年第32個命名風暴，超越2013年紀錄，強厄爾尼諾現象被指為主要推手。",
+      "url": "https://www.cma.gov.cn/en/forecast/news/202611/t20261111_8137544.html"
     },
     {
       "rank": 2,
-      "title": "颱風Cempaka進入菲律賓責任區　菲方命名「Samuel」",
-      "dek": "菲律賓大氣地理天文服務管理局（PAGASA）表示，Samuel路徑偏東外海，預料不會直接影響菲律賓天氣。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1008791/typhoon-cempaka-enters-par-now-called-samuel-pagasa/story"
+      "title": "日本氣象業者示警：「32號颱風」將創32年來新高",
+      "dek": "Weathernews在查帕卡生成前預告，今年颱風累積數量已遠超長期平均，恐創1994年以來新紀錄。",
+      "url": "https://weathernews.jp/news/202611/060201/"
     },
     {
       "rank": 3,
-      "title": "Cempaka在菲律賓責任區外增強為颱風",
-      "dek": "報導指出，這個熱帶風暴在進入責任區前後迅速增強為颱風，但確認對菲律賓本土不構成直接威脅。",
-      "url": "https://newsinfo.inquirer.net/2338055/cempaka-intensifies-into-typhoon-outside-par"
+      "title": "颱風查帕卡生成　創32年來同期紀錄",
+      "dek": "查帕卡的出現使2026年成為1951年來第三個「全年每月皆有颱風生成」的年份，日本小笠原群島發布風雨示警。",
+      "url": "https://weathernews.jp/news/202611/070131/"
     },
     {
       "rank": 4,
-      "title": "PAGASA：今年底前菲律賓責任區可能再迎一颱　暫定名「Tomas」",
-      "dek": "該機構表示，下一個進入責任區的系統將命名為Tomas，強度可能達颱風甚至超級颱風級，但也不排除今年不再有颱風生成，並指強烈至超強El Niño現象正影響本季風季。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "查帕卡轉向日本以東海域　強度持續減弱",
+      "dek": "氣象業者觀測顯示，查帕卡9日中心氣壓980百帕，預計掠過小笠原群島南側後轉化為溫帶氣旋，對台灣無直接威脅。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
       "rank": 5,
-      "title": "北馬里亞納群島州長延長緊急狀態　超級颱風辛樂克、巴威復原工作持續",
-      "dek": "州長阿帕塔（David Apatang）將緊急狀態延長30天，指出兩個超級颱風造成的災損仍待復原，羅塔島大量住宅受損，居民持續安置中。",
-      "url": "https://mvariety.com/news/local/governor-extends-state-of-emergency-as-typhoon-recovery-continues/article_b7186d76-58c4-4434-a207-a971999ddb37.html"
+      "title": "中太平洋罕見11月風暴佩納生成　路徑遠離亞洲",
+      "dek": "福斯天氣網報導，熱帶風暴佩納是1982年以來首個11月於中太平洋形成的風暴，美國國家颶風中心預測其結構鬆散、不會進一步增強。",
+      "url": "https://www.foxweather.com/weather-news/late-season-tropical-storm-pena-pacific-super-el-nino"
     },
     {
       "rank": 6,
-      "title": "颱風薔琵（Champi）襲台　造成1死逾300傷",
-      "dek": "薔琵帶來強風、豪雨與巨浪，中央災害應變中心簡報指出全台多處學校及機關一度停班停課。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "颱風強比掠過台灣　造成一死逾500傷",
+      "dek": "路透社報導，一度達超級颱風強度的強比掠境台灣，小琉球一人遭大浪捲走喪生，全台逾28萬戶停電，是近期唯一實際衝擊台灣的風暴。",
+      "url": "https://www.thestar.com.my/news/world/2026/10/24/typhoon-champi-sweeps-past-taiwan-one-dead-and-500-injured"
     },
     {
       "rank": 7,
-      "title": "薔琵過境後台灣持續復原　死傷人數上修逾600人",
-      "dek": "後續報導指出，10月22日至24日的風雨災情，中央災害應變中心最終簡報統計1死、逾600人受傷，復原工作仍在進行。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "香港天文台：今年風季生成量遠超平均",
+      "dek": "天文台中期回顧指出，截至10月初西太平洋及南海已有34個熱帶氣旋，8月單月即生成12個，創1961年以來單月新高。",
+      "url": "https://www.hko.gov.hk/tc/%E5%A4%A9%E6%B0%A3%E9%9A%A8%E7%AD%86/110866/2026%E5%B9%B4%E9%A2%A8%E5%AD%A3%E5%B7%B2%E5%AE%8C%E7%B5%90%EF%BC%9F"
     },
     {
       "rank": 8,
-      "title": "孟加拉灣低壓增強為氣旋風暴Akvan　11月20日登陸印度東岸",
-      "dek": "印度氣象局（IMD）對安得拉邦北部、亞南及南奧里薩沿海發布紅色警報，預測風速每小時90至130公里。",
-      "url": "https://watchers.news/2026/11/16/cyclone-akvan-landfall-forecast-nellore-tuni-andhra-pradesh-november-20-india/"
+      "title": "菲律賓氣象局：11月菲律賓責任海域預估僅1至2個熱帶氣旋",
+      "dek": "PAGASA預測本月生成或進入該國責任海域的熱帶氣旋數量將低於往年同期，比科爾及東維薩亞斯地區風險較高。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
     },
     {
       "rank": 9,
-      "title": "氣旋Xavier在南太平洋庫克群島北部增強　El Niño致風暴帶東移",
-      "dek": "氣旋於11月16日在馬尼希基與拉卡漢加附近達二級強度，陣風每小時達130公里；報導指出El Niño已使南太平洋典型生成區自萬那杜、斐濟一帶向東偏移。",
-      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
+      "title": "菲律賓氣象局確認：強烈厄爾尼諾效應將延續至2027年",
+      "dek": "Rappler報導，PAGASA證實熱帶太平洋目前處於強烈厄爾尼諾狀態，預料11月菲律賓多地降雨偏少，但熱帶氣旋風險依然存在。",
+      "url": "https://www.rappler.com/philippines/weather/pagasa-very-strong-el-nino-present-tropical-pacific-november-2026/"
     },
     {
       "rank": 10,
-      "title": "大西洋颶風季今日正式結束　2026年反常風季　東太平洋卻創下紀錄",
-      "dek": "大西洋風季以約10個命名風暴、僅1個颶風收尾，專家將El Niño列為抑制因素；東太平洋與中太平洋同時創下史上最活躍紀錄，預報人員已開始關注2027年風季潛在活躍可能性。",
-      "url": "https://www.yahoo.com/news/weather-news/articles/hurricane-season-ends-today-why-110458272.html"
+      "title": "入冬首波冷氣團周末報到　中央氣象署：中部高山有望降雪",
+      "dek": "聯合新聞網報導，中央氣象署預測低溫下探攝氏12度，3500公尺以上高山可能降雪或結霜，下週日起氣溫將逐漸回升。",
+      "url": "https://udn.com/news/story/7266/9193596"
     }
   ]
 }
