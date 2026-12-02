@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T09:12:00+08:00",
+  "generated_at": "2026-12-02T10:11:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，警戒等級維持在「無」。",
+  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報，上一次警報為10月下旬強颱錢比來襲期間所發布。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響：根據搜尋結果，目前（2026年12月2日前後）西太平洋及全球各海域均無活躍的熱帶氣旋，中央氣象署亦未發布任何海上或陸上颱風警報，因此台中市並未受到颱風直接影響，也沒有因颱風而停班停課的相關報導。近期影響台灣（包括台中）的天氣系統主要是入冬以來的冷氣團與東北季風，帶來氣溫下降與局部降雨，而非颱風系統所致。"
+    "text": "台中市目前無因颱風而發布的風雨特報或停班停課公告，目前無直接影響。"
   },
   "quick_links": [
     {
@@ -22,77 +22,76 @@
     }
   ],
   "headline": {
-    "title": "西太平洋颱風季趨於沉寂　台灣暫無颱風警報",
-    "dek": "歷經自1994年以來最活躍的一季，西太平洋目前已無活躍颱風，中央氣象署也未對台灣發布任何海上或陸上颱風警報。"
+    "title": "西太平洋目前無活躍颱風，今年颱風季以32個風暴創1994年以來新高",
+    "dek": "從重創台灣東北部的強颱錢比，到最終在日本外海消散的森巴卡，今年西北太平洋颱風季雖創下逾三十年來最活躍紀錄，但入冬後已趨於平靜。"
   },
   "headline_body": [
-    "截至12月2日，全球各大洋盆地均無任何活躍的熱帶氣旋。台灣中央氣象署亦未對台灣發布海上或陸上颱風警報，警戒等級維持在「無」。",
-    "這一片平靜，標誌著西太平洋一個歷史性活躍颱風季正式進入尾聲。根據美國氣象媒體Weathernews報導，11月初形成的颱風「查帕卡」（Cempaka）是今年第32個獲命名的風暴，使2026年成為自1994年以來西太平洋颱風數量最多的一季；該系統隨後在日本南方外海轉向東行，並未對陸地構成威脅。",
-    "台灣今年最嚴重的颱風衝擊，發生在10月下旬颱風「錢比」（Champi）過境期間。根據半島電視台（Al Jazeera）與《星報》（The Star）報導，錢比造成1人死亡、近500人受傷，是近月來襲台最具破壞力的颱風。《中央社》引述中央災害應變中心（CEOC）資料指出，官方曾將8縣市、27個鄉鎮市區列為高風險地區，提醒民眾防範。",
-    "展望後續，颱風季是否真正落幕仍有變數。根據菲律賓大氣地理天文服務署（PAGASA）資料，今年已有19個熱帶氣旋進入菲律賓責任海域，年底前下一個獲命名系統將稱為「Tomas」；但該機構同時表示，年底前也可能不再有新颱風形成。PAGASA另估計，在目前增強中的厄爾尼諾現象影響下，截至年底前責任海域內或再有多達4個熱帶氣旋形成或進入，2027年1月至4月則可能再出現2至4個。",
-    "大西洋方面同樣提前平靜下來。據美國氣象媒體AccuWeather報導，2026年大西洋颶風季已提前約三週結束，全季僅出現10個命名風暴與1個颶風，是121年來首個颶風形成時間最晚的一次，主因是強厄爾尼諾現象抑制了風暴發展。福克斯天氣（Fox Weather）氣象分析師布萊恩·諾克羅斯（Bryan Norcross）亦指出，今年大西洋剩餘時間不太可能再有熱帶系統發展。",
-    "就台灣本地而言，目前影響天氣的主因並非颱風，而是入冬以來的冷氣團與東北季風。《聯合新聞網》報導，中央氣象署預報入冬首波冷氣團將使平地低溫降至攝氏12度以下，中央、北部3500公尺以上高山地區則可能出現降雪或結冰現象。"
+    "根據多方氣象機構截至12月2日公佈的資料，西太平洋目前並無任何活躍的熱帶氣旋，台灣中央氣象署（CWA）也未發布任何海上或陸上颱風警報。這是今年創紀錄活躍颱風季以來最為平靜的一段時期。",
+    "綜合近期報導，2026年西北太平洋颱風季最終以32個颱風收官，為1994年以來最活躍的一年，比2013年的31個多出一個，背後則是強烈厄爾尼諾模式的推動。",
+    "今年颱風季中破壞力最強的風暴，是10月下旬的強颱錢比（Champi）。據Watchers.news報導，錢比一度增強為巔峰風速近每小時300公里的超級颱風，成為2026年最強的熱帶氣旋。隨著風暴逼近，台灣中央氣象署發布陸上颱風警報，《The Star》報導指出，當局隨即部署疏散與交通應變措施；《Gulf News》報導，全台學校、機關與航班因應停班停課，數百架航班取消，台美日軍演也一度中斷。據半島電視台（Al Jazeera）報導，錢比掠過台灣東北部海岸，造成一人死亡、逾350人受傷（後續報導指受傷人數超過500人），中央災害應變中心並列出八縣市共27個易受災行政區。儘管強度驚人，《Khaleej Times》報導指出，錢比核心最終並未直撲台灣，而是在外海擦身而過，主要風雨反而落在日本與菲律賓；《Nation Thailand》報導，日本因此有逾百架航班取消。",
+    "11月上旬，颱風森巴卡（Cempaka）於11月7日生成，成為今年第32個颱風——據Watchers.news統計，這是自1994年以來任何一年最多的颱風數量。日本氣象廳（JMA）資料經Weathernews引述顯示，森巴卡隨後轉向東北，從日本以南海域掠過，先後減弱為強烈熱帶風暴與熱帶性低氣壓，未對台灣造成影響。美軍聯合颱風警報中心（JTWC）當時評估其風速約每小時167公里（90節），路徑始終在台灣與菲律賓以東的開闊洋面。",
+    "進入11月中下旬後，台灣的天氣報導焦點已全面轉向東北季風與冷鋒，未再出現颱風相關消息。菲律賓大氣地理天文服務管理局（PAGASA）的季節展望曾預測，在強烈厄爾尼諾背景下，12月菲律賓責任區可能仍有一至兩個熱帶氣旋生成，但截至目前尚無具體風暴獲得確認。對台灣而言，包括台中市在內，目前皆無因颱風而發布的停班停課公告或警報，相關風險暫時解除。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風錢比襲台　造成1死近500人受傷",
-      "dek": "半島電視台報導，10月下旬颱風錢比過境台灣，為近月來衝擊最大的颱風。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "颱風森巴卡成為今年第32個颱風，創1994年以來新高",
+      "dek": "Watchers.news報導，森巴卡的生成使2026年颱風季以32個颱風打破逾三十年來的紀錄。",
+      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
       "rank": 2,
-      "title": "錢比過境後續　中央災害應變中心列27鄉鎮為高風險區",
-      "dek": "《星報》報導指出，官方確認1死、500人受傷，並示警8縣市多處鄉鎮市區。",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
-    },
-    {
-      "rank": 3,
-      "title": "中央社：中央災害應變中心公布錢比最新傷亡數據",
-      "dek": "中央災害應變中心通報1人死亡、數十人受傷，並列出全台多處易受衝擊地區。",
-      "url": "https://focustaiwan.tw/society/202610230005"
-    },
-    {
-      "rank": 4,
-      "title": "查帕卡生成　2026年成西太平洋32年來最活躍颱風季",
-      "dek": "Weathernews報導，第32個命名風暴查帕卡轉向遠離陸地，刷新本世紀颱風數量紀錄。",
+      "title": "森巴卡轉向東行，於日本以南海域減弱",
+      "dek": "日本氣象廳預測森巴卡將掠過小笠原群島附近後逐漸減弱為熱帶性低氣壓。",
       "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
+      "rank": 3,
+      "title": "美軍聯合颱風警報中心發布森巴卡警報",
+      "dek": "JTWC評估森巴卡風速約90節，路徑位於台灣與菲律賓以東的開闊海域。",
+      "url": "https://www.defconlevel.com/alert/2026-11-09-joint-typhoon-warning-center-typhoon-cempaka"
+    },
+    {
+      "rank": 4,
+      "title": "超級颱風錢比成為2026年最強風暴，菲律賓巴丹群島發布二號風球",
+      "dek": "錢比巔峰風速逼近每小時300公里，菲律賓大氣地理天文服務管理局對巴丹群島維持二號風球警戒。",
+      "url": "https://watchers.news/2026/10/21/super-typhoon-champi-becomes-the-strongest-tropical-cyclone-of-2026-signal-no-2-remains-over-batanes-philippines/"
+    },
+    {
       "rank": 5,
-      "title": "菲律賓氣象署：年底前仍可能出現颱風「Tomas」",
-      "dek": "PAGASA表示，雖今年已有19個熱帶氣旋進入責任海域，但年底前也可能不再生成新颱風。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "強颱錢比逼近，台灣發布陸上颱風警報",
+      "dek": "中央氣象署在錢比來襲前發布陸上警報，當局隨即部署疏散與交通應變措施。",
+      "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
     },
     {
       "rank": 6,
-      "title": "厄爾尼諾增強下　菲律賓氣象署估年底前最多再現4個熱帶氣旋",
-      "dek": "GMA新聞報導，PAGASA預估明年初仍可能有更多系統形成，氣候因素為關鍵變數。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "錢比逼近，台灣全島停班停課",
+      "dek": "隨著錢比接近，全台學校、機關與航班相繼停止運作，數百架航班取消，台美日軍演受到影響。",
+      "url": "https://gulfnews.com/world/asia/taiwan-shuts-down-as-typhoon-champi-approaches-1.500720518"
     },
     {
       "rank": 7,
-      "title": "菲律賓氣象署：11月責任海域估有1至2個熱帶氣旋",
-      "dek": "GMA新聞報導，PAGASA月度展望顯示風暴活動將隨強厄爾尼諾現象逐漸趨緩。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
+      "title": "颱風錢比襲台，釀一死逾350人受傷",
+      "dek": "錢比掠過台灣東北部海岸，中央災害應變中心列出八縣市共27個易受災行政區。",
+      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
       "rank": 8,
-      "title": "美國氣象機構：2026年大西洋颶風季提前落幕",
-      "dek": "AccuWeather報導，全季僅10個命名風暴、1個颶風，首颶風生成時間創121年來最晚紀錄。",
-      "url": "https://www.accuweather.com/en/hurricane/2026-atlantic-hurricane-season-is-over/1955742"
+      "title": "超級颱風錢比未直撲台灣，風雨重心轉往日本與菲律賓",
+      "dek": "儘管強度驚人，錢比核心最終在台灣外海通過，主要衝擊落在日本與菲律賓。",
+      "url": "https://www.khaleejtimes.com/world/asia/super-typhoon-champi-spares-taiwan-direct-hit-brings-heavy-rain-to-japan-and-philippines"
     },
     {
       "rank": 9,
-      "title": "氣象分析師：大西洋年底前難再有熱帶系統發展",
-      "dek": "福克斯天氣分析師布萊恩·諾克羅斯指出，今年大西洋颶風季大勢已定，後續發展可能性低。",
-      "url": "https://www.foxweather.com/weather-news/bryan-norcross-hurricane-analysis-november-8-2026"
+      "title": "台灣發布陸上警報之際，錢比致日本逾百架航班取消",
+      "dek": "錢比廣闊的風雨帶除影響台灣外，也導致日本逾百架航班停飛。",
+      "url": "https://www.nationthailand.com/news/world/40072610"
     },
     {
       "rank": 10,
-      "title": "入冬首波冷氣團報到　台灣高山現降雪機率",
-      "dek": "《聯合新聞網》報導，中央氣象署預測低溫下探12度以下，3500公尺以上高山可能降雪結冰。",
-      "url": "https://udn.com/news/story/7266/9193596"
+      "title": "菲律賓氣象局：年底前責任區或再有1至2個熱帶氣旋生成",
+      "dek": "PAGASA季節展望指出，在強勁厄爾尼諾影響下，12月菲律賓責任區可能仍有熱帶氣旋形成，但尚無具體風暴獲得確認。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
     }
   ]
 }
