@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T17:10:00+08:00",
+  "generated_at": "2026-12-02T18:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，上一次發布警報是10月下旬的強颱「樺木花」（Champi）。",
+  "alert_desc": "中央氣象署目前未對任何系統發布海上或陸上颱風警報，上一次發布警報是10月下旬的樺加沙颱風。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。台中目前未受任何活躍颱風系統影響，當前天氣由東北季風與冷氣團主導，沒有因颱風發布的停班停課公告。"
+    "text": "目前無直接影響：並無活躍颱風系統影響台中，中央氣象署未發布任何海上或陸上颱風警報。台灣中部當前天氣主要受東北季風影響，與颱風無關。"
   },
   "quick_links": [
     {
@@ -22,75 +22,75 @@
     }
   ],
   "headline": {
-    "title": "颱風季節轉趨平靜　台灣暫無警報　菲律賓氣象機構估年底前恐再有熱帶氣旋生成",
-    "dek": "繼十月強颱「樺木花」（Champi）造成一死數百傷後，西太平洋颱風活動顯著降溫，中央氣象署目前未發布任何海上或陸上颱風警報。"
+    "title": "西太平洋暫無颱風活動　台灣氣象署目前未發布任何颱風警報",
+    "dek": "在打破歷史紀錄的西太平洋颱風季趨於平靜之後，截至12月2日，全球海域並無活躍颱風，台灣當前天氣主要受東北季風影響。"
   },
   "headline_body": [
-    "截至12月2日，西太平洋上並無任何颱風或熱帶氣旋對台灣構成直接威脅，台灣的颱風警戒也隨之進入罕見的空窗期。中央氣象署（CWA）目前並未發布海上颱風警報或陸上颱風警報，上一次發布警報已是十月下旬颱風「樺木花」（Champi）來襲期間，迄今未見任何重啟警報的跡象。",
-    "這波平靜期出現之前，十月下旬的強颱樺木花曾為台灣帶來一波劇烈衝擊。據半島電視台（Al Jazeera）報導，樺木花雖未直接登陸，仍以強風豪雨席捲台灣沿岸，造成一人死亡、約350人受傷。隨後數日，傷亡數字持續攀升：觀測站網站Watchers.news指出，這場10月22日至24日的風災最終造成一死、634人受傷，農業損失約達1.93億元新台幣；印度News On Air則報導，傷者人數一度超過500人，且暴風亦造成班機大規模取消與局部地區停電。英國《Khaleej Times》指出，樺木花最終並未直接登陸台灣，但其強度之高，連帶為日本與菲律賓部分地區帶來豪雨。馬來西亞《星報》（The Star）報導，中央氣象署當時為應對這個強颱，提前發布陸上颱風警報，預警東北部沿岸將有豪雨強風；英國《IBTimes UK》也報導，受此影響，東亞地區超過1,000架班機被取消，台灣當局並示警「極端降雨」即將到來。",
-    "如今，隨著樺木花遠離、天氣系統逐漸平靜，預報機構的焦點轉向菲律賓大氣地球物理與天文服務署（PAGASA）與台灣氣象評論員的最新研判。中央社（CNA）報導，氣象評論員吳德榮11月1日引述歐洲中期天氣預報中心（ECMWF）系集模式分析指出，菲律賓以東海域有一熱帶系統正在發展，但預期將向西橫越菲律賓中部，進入南海後朝越南方向移動，路徑遠離台灣，預料不會造成直接影響。",
-    "與此同時，菲律賓官方氣象機構PAGASA仍對今年剩餘時間保持警戒。菲律賓《Tribune.net.ph》報導，PAGASA氣候學家表示，年底前菲律賓責任海域（PAR）仍可能再有至少一個熱帶氣旋生成甚至增強為颱風或超級颱風，下一個獲命名的系統將稱為「Tomas」；截至該報導發布時，今年已有19個熱帶氣旋進入該責任海域。另據《GMA Network》報導，PAGASA此前的月度展望與季節性氣候預測分別指出，11月單月可能有一至兩個熱帶氣旋影響或進入該海域，年底前則累計可能再有多達四個熱帶氣旋生成，背景因素包括預期將於年底前達到高峰的強烈厄爾尼諾現象。不過，截至目前的查證，尚無證據顯示上述新系統已實際形成。整體而言，西太平洋颱風活動相較十月已明顯降溫，台灣當前無任何颱風警報生效。"
+    "截至2026年12月2日，全球任何海域均無活躍颱風或熱帶氣旋，台灣周邊海域亦無例外。中央氣象署（CWA）表示，目前並未對任何系統發布海上颱風警報或陸上颱風警報，台中市及全台各地均未受到任何颱風直接影響，當前天氣型態主要由季節性東北季風鋒面主導，而非熱帶系統所致。",
+    "這波平靜期出現在一個創下歷史紀錄的西太平洋颱風季之後，因此格外值得關注。根據美國聯合颱風警報中心（JTWC）及氣象觀測網站Watchers.news的報導，今年第32號颱風「盧碧」（Cempaka）於11月7日生成，超越2013年的31個颱風紀錄，成為21世紀以來西太平洋最活躍的颱風季，主因是強烈厄爾尼諾現象推升海温並增加風暴生成條件。日本氣象企業Weathernews指出，盧碧當時在日本南方海域向東北轉向，路徑並未指向台灣，JTWC於11月11日左右發布最後一份警報後，該系統隨即減弱消散。",
+    "台灣今年最後一個直接登陸或掃過本島的颱風，是10月下旬的強颱「樺加沙」（Champi）。根據馬來西亞《星報》報導，中央氣象署於10月21日晚間發布海上警報，隔日22日升級為陸上警報，台中等地區並發布強風特報。卡達半島電視台報導，樺加沙造成1人死亡、逾350人受傷；中央社英文新聞網Focus Taiwan引述中央災害應變中心資料指出，傷者人數持續攀升；《雅加達郵報》後續報導顯示，死亡人數維持1人，受傷人數最終攀升至約500人，全台交通與日常活動一度大規模受阻。",
+    "展望未來，菲律賓大氣地理天文服務管理局（PAGASA）氣候學家安娜．莉莎．索利斯（Ana Liza Solis）表示，年底前菲律賓責任海域（PAR）仍有機率出現新颱風，下一個可能生成並進入該海域的風暴將預先命名為「湯瑪斯」（Tomas），但目前尚未形成。PAGASA並預估，到年底前最多可能有1至2個熱帶氣旋，全年總計上限約4個，發生機率屬中低程度，同時因強烈厄爾尼諾影響，預期至2027年1月降雨量將低於正常值。氣象機構普遍認為，今年異常活躍的秋季與當前的冬季寧靜期，皆與同一波厄爾尼諾驅動的氣候型態有關。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "PAGASA示警：2026年底前菲律賓責任海域恐再迎颱風",
-      "dek": "菲律賓氣象機構指出，年底前至少還有一個熱帶氣旋可能進入該國責任海域，下一個命名將是「Tomas」。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "PAGASA：年底前菲律賓責任海域最多可能有4個熱帶氣旋生成",
+      "dek": "菲律賓氣象機構預估12月仍有1至2個熱帶氣旋機率，並因強烈厄爾尼諾預測未來降雨將低於正常水準。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
     },
     {
       "rank": 2,
-      "title": "吳德榮：熱帶系統將發展，預估路徑轉向南海遠離台灣",
-      "dek": "氣象評論員引述歐洲模式分析，菲律賓以東熱帶系統預期西行進入南海朝越南方向移動，台灣不受影響。",
-      "url": "https://www.cna.com.tw/news/ahel/202511010018.aspx"
+      "title": "PAGASA氣候學家：年底前菲律賓仍可能出現新颱風",
+      "dek": "氣象專家安娜．莉莎．索利斯表示，下一個進入菲律賓責任海域的風暴將預先命名為「湯瑪斯」，但尚未形成。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 3,
-      "title": "PAGASA：11月菲律賓責任海域估有一至二個熱帶氣旋",
-      "dek": "菲律賓氣象機構月度展望顯示，11月可能有一至兩個熱帶氣旋影響或進入該國責任海域。",
+      "title": "PAGASA預估11月菲律賓責任海域將有1至2個熱帶氣旋",
+      "dek": "月度展望顯示，儘管今年西太平洋颱風季整體創紀錄活躍，菲律賓周邊海域秋季末活動量仍低於平均。",
       "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
     },
     {
       "rank": 4,
-      "title": "PAGASA：年底前菲律賓責任海域恐再有多達四個熱帶氣旋",
-      "dek": "季節性氣候展望指出，在強烈厄爾尼諾現象影響下，今年底前可能再有最多四個熱帶氣旋進入菲律賓責任海域。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "颱風「盧碧」成為21世紀西太平洋最活躍颱風季第32號颱風",
+      "dek": "盧碧於11月7日生成，打破2013年31個颱風的舊紀錄，聯合颱風警報中心已於11月11日左右發布最後警報。",
+      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
     },
     {
       "rank": 5,
-      "title": "【回顧】颱風樺木花襲台　造成一死、約350人受傷",
-      "dek": "半島電視台報導，樺木花雖未登陸，強風豪雨仍重創台灣沿海，釀成一死、約350人受傷。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "颱風「盧碧」於日本南方海域轉向東行",
+      "dek": "日本氣象企業Weathernews報導，盧碧當時位於日本南方海域，預測將於11月14日前減弱為熱帶性低氣壓，路徑未指向台灣。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261109-01/"
     },
     {
       "rank": 6,
-      "title": "【回顧】樺木花重創台灣　一死634傷　農損逾1.9億元",
-      "dek": "觀測站網站報導，10月22日至24日的風雨災情最終造成一人死亡、634人受傷，農業損失近1.93億元新台幣。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "颱風「樺加沙」掃過台灣　造成1死逾350人受傷",
+      "dek": "卡達半島電視台報導，樺加沙導致全台多地停班停課、班機延誤，並波及美日聯合軍演。",
+      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
       "rank": 7,
-      "title": "【回顧】樺木花釀一死逾500傷　台灣班機、電力受干擾",
-      "dek": "印度媒體報導，樺木花掠過台灣期間導致班機大亂與局部停電，傷者人數一度攀升至逾500人。",
-      "url": "https://newsonair.gov.in/typhoon-champi-kills-one-injures-over-500-in-taiwan-disrupts-flights-and-power-supply/"
-    },
-    {
-      "rank": 8,
-      "title": "【回顧】超級颱風樺木花未直接登陸台灣　日菲降下豪雨",
-      "dek": "《Khaleej Times》報導，樺木花雖具強大威力，最終未直接登陸台灣，轉向東北途中仍為日本、菲律賓部分地區帶來豪雨。",
-      "url": "https://www.khaleejtimes.com/world/asia/super-typhoon-champi-spares-taiwan-direct-hit-brings-heavy-rain-to-japan-and-philippines"
-    },
-    {
-      "rank": 9,
-      "title": "【回顧】強颱樺木花逼近　台灣發布陸上颱風警報",
-      "dek": "馬來西亞《星報》報導，中央氣象署因應樺木花來襲發布陸上颱風警報，預警東北部沿岸周末將有強風豪雨。",
+      "title": "強颱「樺加沙」來襲前　台灣發布陸上颱風警報",
+      "dek": "中央氣象署10月21日晚間發布海上警報，翌日升級為陸上警報，台中等地並發布強風特報。",
       "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
     },
     {
+      "rank": 8,
+      "title": "中央災害應變中心：樺加沙造成1死、94人受傷且人數持續攀升",
+      "dek": "Focus Taiwan報導，樺加沙過境期間導致全台交通與日常生活大規模受阻。",
+      "url": "https://focustaiwan.tw/society/202610230005"
+    },
+    {
+      "rank": 9,
+      "title": "樺加沙過境後確認1死約500人受傷",
+      "dek": "《雅加達郵報》後續報導指出，死亡人數維持1人，但受傷人數在活躍秋季期間攀升至約500人。",
+      "url": "https://thejakartapost.com/world/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
+    },
+    {
       "rank": 10,
-      "title": "【回顧】超級颱風樺木花逼近　逾千航班取消　台灣戒備「極端降雨」",
-      "dek": "《IBTimes UK》報導，樺木花逼近期間東亞地區逾千航班取消，台灣當局示警即將出現「極端降雨」。",
-      "url": "https://www.ibtimes.co.uk/typhoon-champi-taiwan-east-asia-travel-disruption-1827570"
+      "title": "氣象機構去年9月準確預測：厄爾尼諾將推升2026年颱風季異常活躍",
+      "dek": "Weathernews的季節展望準確預言了強烈厄爾尼諾驅動的異常活躍颱風季，最終造就創紀錄的32個颱風，並解釋了秋季活躍與當前冬季平靜的成因。",
+      "url": "https://sea.weathernews.com/resources/202609/232"
     }
   ]
 }
