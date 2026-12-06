@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T23:10:00+08:00",
+  "generated_at": "2026-12-07T00:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，但南半球氣旋季節正值高峰，顯示全球熱帶氣旋活動並未停歇。",
+  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，全球焦點轉向南半球兩個較弱的熱帶氣旋。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響，台中地區無風雨或停班停課相關公告。"
+    "text": "目前無直接影響。全台無活躍颱風，台中地區無風雨或停班停課相關公告。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "台灣颱風假期：陸海皆無警報，南半球氣旋季正如火如荼",
-    "dek": "中央氣象署維持「無警報」狀態，但南半球氣旋季節正值高峰，顯示全球熱帶氣旋活動並未停歇。"
+    "title": "目前無颱風威脅台灣 中央氣象署未發布海陸警報",
+    "dek": "中央氣象署資料顯示，上一個颱風「薔琵」十月下旬遠離後，台灣周邊海域至今未再出現警報等級風暴，全球焦點轉向南半球兩個較弱的熱帶氣旋。"
   },
   "headline_body": [
-    "台北——隨著十二月來臨，台灣暫時告別了颱風威脅。根據中央氣象署的最新資料，截至12月6日，無論是海上颱風警報或陸上颱風警報，目前均未發布，台灣本島及周邊海域未受任何熱帶氣旋影響。",
-    "這份平靜與台灣今年稍早經歷的動盪形成對比。根據半島電視台（Al Jazeera）報道，十月下旬來襲的颱風瓊麗（Champi）雖未直接登陸，卻以逼近東北部海岸不到一公里的路徑，造成一人死亡、約三百五十人至五百人受傷，並一度切斷約二十八萬八千戶家庭的電力供應。英國《國際財經時報》（IBTimes UK）報道指出，瓊麗來襲期間曾迫使逾千架班機取消，是今年颱風季最具破壞力的風暴之一，也是台灣目前為止最近一次與颱風的正面交鋒。",
-    "值得留意的是，近來在媒體報道中反覆出現的「丹娜絲」（Danas）、「博碧」（Podul）與「鳳凰」（Fung-wong）等颱風，皆屬於2025年風季的歷史事件，而非當前威脅。根據美國全國廣播公司（NBC News）引述美聯社報道，丹娜絲於2025年7月在嘉義登陸，是該地首次出現颱風正面登陸的紀錄，造成兩人死亡、逾三百人受傷；博碧同年8月重創台東，造成一人失蹤；鳳凰則於同年11月在花蓮一帶觸發約八千三百人疏散，並在宜蘭蘇澳引發嚴重水患。這些事件雖已成過去，仍是理解台灣近年風災脆弱性的重要參照，讀者切勿與2026年當前情勢混淆。",
-    "目前，全球熱帶氣旋活動的焦點已轉向南半球。根據Watchers.news與NatureWorldNews報道，強烈氣旋「澤維爾」（Xavier）十一月中在庫克群島北部迅速增強至四級至五級強度，為有紀錄以來南半球東經180度以東、十一月出現的最強氣旋之一；當地已於11月下旬解除緊急狀態。全球災害預警與協調系統（GDACS）本月初也先後對南印度洋西南部的氣旋「伯特蘭」（Bertrand）與南太平洋的熱帶風暴「六號-26」發出綠色警示，但兩者距離亞洲極遠，不會對台灣造成任何影響。",
-    "與此同時，菲律賓大氣地理天文服務管理局（PAGASA）表示，受強烈厄爾尼諾現象影響，西北太平洋風力活動受到壓制，但年底前仍可能有至多四個熱帶氣旋進入菲律賓責任區，其中一個或將被命名為「湯瑪斯」（Tomas）。對台中與台灣其他地區而言，現階段並無風雨或停班停課相關公告，日常生活未受任何熱帶系統干擾。"
+    "根據中央氣象署最新資料，截至12月6日，台灣本島與鄰近海域均未發布海上或陸上颱風警報。這意味著當前沒有任何颱風正在威脅台灣，台中及全台各地也沒有因風雨而停班停課的情況。",
+    "這並非颱風季的異常沉寂，而是季節轉換的自然結果。今年西太平洋颱風活動其實異常活躍——根據菲律賓大氣地球物理和天文服務管理局（PAGASA）統計，年底前已有包括創紀錄第32個命名風暴「蔓藷/Cempaka」在內的19個熱帶氣旋進入菲律賓責任海域，PAGASA並預期年底前可能還有一至兩個風暴形成，下一個命名將為「Tomas」。但就台灣而言，最近一次相關警報紀錄仍是10月的強颱薔琵。美聯社報導，中央氣象署於10月21日晚間發布海上警報，翌日上午再升級為陸上警報，薔琵當時擾亂了多個班機與美日聯合軍演；中央社報導則指出，薔琵暴風圈觸及台灣東半部後，23至24日清晨雨勢最為明顯，多個縣市測得9級以上強風、11級以上陣風，東南部海域並出現約10公尺巨浪，警報於10月24至25日間解除。",
+    "目前全球僅有兩個較受矚目的活躍熱帶氣旋，但均與台灣無關。美國聯合颱風警報中心資料顯示，熱帶氣旋「伯特蘭」位於印度洋科科斯群島西北方海域，正緩慢向西北移動；全球災害預警協調系統（GDACS）將其列為風險最低的綠色等級。另一個系統出現在南太平洋斐濟附近——聯合颱風警報中心與GDACS的資料均顯示其強度為輕度熱帶風暴等級，且威斯康辛大學衛星分析顯示其正持續減弱；值得留意的是，各資料來源對這個系統的命名並不一致，本報暫以「一個熱帶氣旋」稱之，不強行賦予確定名稱。",
+    "澳洲氣象局的兩週展望並指出，受強烈厄爾尼諾影響，昆士蘭與北領地本季雨量預測偏多，風暴活動可能較往年頻繁；該局也提到，11月15日在庫克群島海域形成的「嚴重熱帶氣旋哈維爾」，是南太平洋本季首個達到嚴重等級的熱帶氣旋，與斐濟附近目前這個較弱系統屬不同風暴，不應混淆。整體而言，在可預見的未來，台灣本島暫無須為颱風做準備。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "瓊麗颱風掠過台灣東北岸，釀一死數百傷",
-      "dek": "半島電視台報道，風暴雖未直接登陸，仍造成大規模停電與人員傷亡。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "熱帶氣旋「伯特蘭」持續在印度洋增強 路徑向西北移動",
+      "dek": "美國聯合颱風警報中心資料顯示，伯特蘭（05S）位於科科斯群島西北方約676浬處，以每小時8浬速度向西北移動，中心氣壓973毫巴。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-bertrand"
     },
     {
       "rank": 2,
-      "title": "瓊麗來襲前，台灣多地宣布停班停課",
-      "dek": "多家國際通訊社報道，中央氣象署發布陸上警報，籲民眾防範強風豪雨。",
-      "url": "https://cambodianess.com/article/taiwan-shuts-down-as-typhoon-champi-approaches"
+      "title": "GDACS將伯特蘭列為最低風險綠色等級",
+      "dek": "全球災害預警協調系統（GDACS）評估伯特蘭風暴等級為最低的綠色，幾乎沒有人口暴露於一級以上強度風力範圍內。",
+      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
     },
     {
       "rank": 3,
-      "title": "瓊麗颱風癱瘓航空交通，逾千航班取消",
-      "dek": "英國《國際財經時報》報道，氣象專家警告台灣將面臨「極端降雨」。",
-      "url": "https://www.ibtimes.co.uk/typhoon-champi-taiwan-east-asia-travel-disruption-1827570"
+      "title": "南太平洋一熱帶氣旋逼近斐濟 各方命名說法不一",
+      "dek": "美國聯合颱風警報中心資料顯示，編號06P的熱帶氣旋位於斐濟蘇瓦以北偏西約512浬處，以每小時8浬速度向西南西移動，中心氣壓998毫巴，名稱在各資料來源間存在分歧。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
       "rank": 4,
-      "title": "【2025年回顧】丹娜絲颱風登陸嘉義，寫下歷史紀錄",
-      "dek": "美聯社報道，2025年7月的丹娜絲是嘉義首次出現颱風正面登陸的紀錄，造成兩人死亡。",
-      "url": "https://www.nbcnews.com/world/asia/typhoon-danas-crosses-taiwan-killing-2-injuring-300-rcna217170"
+      "title": "GDACS：斐濟附近熱帶風暴強度輕微",
+      "dek": "全球災害預警協調系統記錄該系統最大風速約每小時74公里，將其評為風險最低的綠色等級。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-gdacs-disasters-green-notification-for-tropical-cyclone-six-26"
     },
     {
       "rank": 5,
-      "title": "【2025年回顧】博碧颱風重創台東，一人失蹤",
-      "dek": "半島電視台報道，2025年8月的強風造成台東多處受損，九縣市宣布停班停課。",
-      "url": "https://www.aljazeera.com/news/2025/8/13/typhoon-podul-intensifies-on-approach-to-southern-taiwan"
+      "title": "衛星分析顯示斐濟附近風暴持續減弱",
+      "dek": "威斯康辛大學CIMSS衛星強度即時估計顯示，該系統中心氣壓約1003百帕，最大風速35節，僅達輕度熱帶風暴強度。",
+      "url": "https://tropic.ssec.wisc.edu/real-time/satcon/202606P.html"
     },
     {
       "rank": 6,
-      "title": "【2025年回顧】鳳凰颱風襲台，花蓮逾八千人疏散",
-      "dek": "半島電視台報道，2025年11月的洪災重創宜蘭蘇澳，此前風暴已在菲律賓釀成重大死傷。",
-      "url": "https://www.aljazeera.com/news/2025/11/12/thousands-evacuated-in-taiwan-as-tropical-storm-fung-wong-closes-in"
+      "title": "澳洲氣象媒體：南太平洋熱帶氣旋路徑將逼近斐濟",
+      "dek": "澳洲Weatherzone報導指出，該系統預測路徑將自斐濟附近通過，與聯合颱風警報中心及GDACS資料一致。",
+      "url": "https://www.weatherzone.com.au/news/south-pacific-tropical-cyclone-to-come-close-to-fiji/1616272"
     },
     {
       "rank": 7,
-      "title": "菲律賓氣象機構：今年底前可能再有颱風生成",
-      "dek": "《論壇報》報道，菲律賓大氣地理天文服務管理局稱年底前或有另一颱風進入責任區，暫定命名「湯瑪斯」。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "澳洲氣象局：厄爾尼諾年昆士蘭雨季預測偏多",
+      "dek": "澳洲氣象局兩週熱帶氣候展望顯示，昆士蘭與北領地雨量預測偏多，並指出11月15日在庫克群島形成的「嚴重熱帶氣旋哈維爾」是本季南太平洋首個嚴重等級氣旋，與斐濟附近系統屬不同風暴。",
+      "url": "https://www.bom.gov.au/climate/tropical-note/?cid=010tw05"
     },
     {
       "rank": 8,
-      "title": "厄爾尼諾壓制風季，菲律賓仍預估年底前增至四個熱帶氣旋",
-      "dek": "GMA新聞報道，菲律賓氣象機構預測11、12月各有一至兩個熱帶氣旋形成，但強烈厄爾尼諾將抑制整體降雨。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "菲律賓氣象機構：年底前恐再有颱風進入責任海域",
+      "dek": "根據菲律賓大氣地球物理和天文服務管理局（PAGASA）資料，今年已有19個熱帶氣旋進入菲律賓責任海域，當局預期年底前還可能有一至兩個風暴形成，下一個命名將為「Tomas」。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 9,
-      "title": "南半球氣旋澤維爾增強至五級，庫克群島一度進入緊急狀態",
-      "dek": "Watchers.news報道，受厄爾尼諾影響風暴路徑東移，澤維爾成為該地區史上最強十一月氣旋之一。",
-      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
+      "title": "颱風薔琵逼近台灣 衝擊班機與美日軍演",
+      "dek": "美聯社報導，中央氣象署10月21日晚間發布海上警報，翌日上午再升級為陸上警報因應強颱薔琵，警報已於10月24至25日間解除。",
+      "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/typhoon-champi-nears-taiwan-disrupts-flights-and-u-s-japan-drills/"
     },
     {
       "rank": 10,
-      "title": "南印度洋氣旋伯特蘭快速增強，南太平洋同步出現熱帶風暴",
-      "dek": "全球災害預警系統發布綠色警示，顯示伯特蘭與南太平洋風暴「六號-26」雙雙活躍，但均不威脅亞洲。",
-      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
+      "title": "薔琵暴風圈觸及台灣東半部 23至24日清晨雨勢最明顯",
+      "dek": "中央社報導，中央氣象署對多個縣市發布強風特報，部分地區風力達9級以上、陣風11級以上，東南部海域出現約10公尺巨浪。",
+      "url": "https://cna.com.tw/news/ahel/202610230018.aspx"
     }
   ]
 }
