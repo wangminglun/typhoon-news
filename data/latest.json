@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T16:13:00+08:00",
+  "generated_at": "2026-12-08T17:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對任何地區發布海上或陸上颱風警報，台灣自十月下旬颱風薔琵警報解除後持續維持平靜。",
+  "alert_desc": "中央氣象署目前未對任何地區發布海上或陸上颱風警報，台灣及其周邊海域持續維持平靜。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響，台中市未受任何現行颱風系統波及。"
+    "text": "目前無直接影響。現階段西北太平洋及台灣周邊海域均無活動中的熱帶氣旋或颱風警報，台中市無因颱風發布之停班停課或風雨特報。"
   },
   "quick_links": [
     {
@@ -22,76 +22,76 @@
     }
   ],
   "headline": {
-    "title": "台灣颱風警戒持續解除，南半球熱帶氣旋活動轉趨活躍",
-    "dek": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，台灣自十月薔琵颱風警報解除後持續平靜；但澳洲近海與南太平洋同時有多個熱帶系統在發展，牽動年底前的天氣態勢。"
+    "title": "台灣周邊海域無颱風警報 南半球雙氣旋「伯特蘭」「札維爾」增強 菲律賓示警年底前恐再生颱風",
+    "dek": "截至12月8日，西北太平洋及台灣周邊海域並無活動中的熱帶氣旋，但南半球「伯特蘭」與「札維爾」兩個強氣旋相繼肆虐，菲律賓氣象機構同時示警，年底前責任區內仍可能有新颱風生成或進入。"
   },
   "headline_body": [
-    "截至台灣時間十二月八日，中央氣象署未對台灣發布任何海上或陸上颱風警報，台灣本島及其周邊海域暫無颱風威脅。這是自十月下旬颱風薔琵（今年第29號，國際名CHAMPI）警報解除以來持續維持的平靜狀態；薔琵影響當時集中於台灣東部與離島縣市，台中市並未受到直接衝擊，相關停班停課措施也早已全數解除。",
-    "放眼全球，熱帶氣旋活動的焦點已轉往南半球。澳洲氣象局（BOM）與氣象機構DTN指出，澳洲西北部海域海水異常溫暖，正為蒂汶海與皮爾巴拉沿岸一帶的熱帶低氣壓提供能量，其中一個系統被評估有「中等」機率於十二月九日前後發展為正式命名的熱帶氣旋，珊瑚海海域亦有系統可能同步增強並朝昆士蘭外海移動。BOM並表示，受厄爾尼諾現象影響，今年澳洲熱帶氣旋季活動偏多。",
-    "與此同時，南太平洋的熱帶氣旋哈維爾（Xavier）近日重新增強至一級颱風強度。據瓦努阿圖氣象與地質災害部公告，哈維爾位於索拉東北方約六百公里處，當局已對多個沿岸省份發布海上強風警報。美軍聯合颱風警報中心也持續追蹤其動向，並指出哈維爾曾在十一月中旬達到史上罕見的南半球強度紀錄。此外，全球災害預警系統（GDACS）另對編號「Bertrand-27」與「Six-26」的兩個系統發布綠色（輕度）警示，評估暫無重大人口暴露風險。",
-    "在東南亞方面，菲律賓大氣地球物理及天文服務署（PAGASA）預估，在二零二六年結束前，菲律賓責任海域仍可能有多達四個熱帶氣旋形成或進入，但截至目前尚未有新系統正式獲得命名。",
-    "整體而言，雖然台灣與西北太平洋地區目前未見活躍颱風，但從澳洲外海到南太平洋，熱帶氣旋發展的訊號仍在持續累積，氣象專家建議持續關注官方機構的最新預報，以掌握年底前可能出現的天氣變化。"
+    "截至本週，西北太平洋海域並無任何颱風或熱帶風暴活動，台灣周邊海域也未出現對本島構成威脅的熱帶系統，交通部中央氣象署目前未發布任何海上或陸上颱風警報，全台亦無因颱風發布的停班停課或風雨特報。",
+    "然而，這份平靜僅限於台灣周邊。隨著季節轉換，全球熱帶氣旋活動的重心已明顯移向南半球的活躍季節。美國聯合颱風警報中心（JTWC）在最新公報中指出，南印度洋科科斯群島西北方的熱帶氣旋「伯特蘭」已增強為強氣旋，12月3日測得其中心氣壓降至973毫巴；氣象網站Weather Underground的即時追蹤資料顯示，截至12月7日，伯特蘭的持續風速已達每小時140英里，陣風上看165英里，是本週全球最強的活動中熱帶氣旋。",
+    "與此同時，南太平洋的熱帶氣旋「札維爾」雖已從11月中旬的巔峰強度明顯減弱，仍持續牽動斐濟周邊海域局勢。據紐西蘭媒體1News與斐濟氣象局證實，札維爾在11月中旬一度增強至第五級強度，重創庫克群島北部的馬尼希基與拉卡漢加等環礁，陣風最高曾達每小時315公里，觀測機構Watchers.news與巴西媒體Mixvale均記錄了這場風暴的猛烈程度。多名氣象學者向Nature World News表示，今年異常強烈的厄爾尼諾現象正將風暴生成帶向東、向南推移，一方面助長了南太平洋系統的強度，另一方面也抑制了西北太平洋本月的生成活動。",
+    "菲律賓方面也未放鬆警戒。該國氣象機構PAGASA向GMA News Network表示，預料在今年底前，菲律賓責任區內仍可能有多達數個熱帶氣旋生成或進入；當地媒體Daily Tribune也引述PAGASA說法指出，今年第20號風暴，暫定命名為「多馬斯」，仍有可能在年底前形成，儘管該署強調當時追蹤中的系統不致直接衝擊菲國本土。",
+    "對台灣而言，最近一次造成實質衝擊的颱風，是10月下旬掠過東北部海岸的「查米」。據半島電視台報導，查米造成一人死亡、約500人受傷，逾28.8萬戶停電，並打亂逾千架航班。在那之後，台灣已進入一段少見的平靜期，但氣象界普遍認為，在厄爾尼諾持續影響全球風場的情況下，南半球與菲律賓周邊的風暴動態仍值得持續觀察。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "聖誕節前　澳洲熱帶氣旋風險升高",
-      "dek": "澳洲氣象局與DTN指出，西北部海域異常溫暖的洋流正在助長多個熱帶低氣壓，未來數日至數週內可能發展為氣旋。",
-      "url": "https://apac.dtn.com/mining/australias-tropical-cyclone-risk-increasing-before-christmas/"
+      "title": "熱帶氣旋「伯特蘭」在南印度洋增強為強氣旋",
+      "dek": "美國聯合颱風警報中心測得其中心氣壓降至973毫巴，風力持續增強並向西北移動。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-bertrand"
     },
     {
       "rank": 2,
-      "title": "澳洲周邊下週恐有兩個熱帶氣旋成形",
-      "dek": "印度洋上有兩個熱帶低氣壓受到關注，其中位於蒂汶海的系統有「中等」機率於十二月九日前後發展為氣旋，並可能朝西澳皮爾巴拉沿岸移動。",
-      "url": "https://apac.dtn.com/mining/two-tropical-cyclones-could-form-near-australia-next-week/"
+      "title": "追蹤顯示「伯特蘭」持續風速達每小時140英里",
+      "dek": "Weather Underground即時路徑圖顯示，伯特蘭已是本週全球最強的活動中熱帶氣旋。",
+      "url": "https://www.wunderground.com/hurricane/southern-hemisphere/2027/tropical-cyclone-bertrand"
     },
     {
       "rank": 3,
-      "title": "珊瑚海本週恐生成熱帶氣旋",
-      "dek": "氣象機構DTN預測，編號02U的系統將增強為熱帶氣旋，並朝西南方向移動，可能影響昆士蘭外海的珊瑚海海域。",
-      "url": "https://apac.dtn.com/mining/tropical-cyclone-likely-in-coral-sea-this-week/"
-    },
-    {
-      "rank": 4,
-      "title": "澳洲氣象局發布熱帶氣候最新簡報",
-      "dek": "澳洲氣象局（BOM）官方簡報指出，在厄爾尼諾現象影響下，今年熱帶氣旋季活動活躍，昆士蘭與北領地十二月降雨可能高於平均。",
-      "url": "https://www.bom.gov.au/climate/tropical-note/?cid=010tw05"
-    },
-    {
-      "rank": 5,
-      "title": "熱帶氣旋哈維爾重返一級強度　瓦努阿圖發布海上強風警報",
-      "dek": "瓦努阿圖氣象與地質災害部公告，熱帶氣旋哈維爾在南太平洋重新增強至一級，當局對多個沿岸省份發布強風警戒。",
-      "url": "https://www.rustourismnews.com/?p=153683"
-    },
-    {
-      "rank": 6,
-      "title": "美軍聯合颱風警報中心持續追蹤熱帶氣旋哈維爾",
-      "dek": "聯合颱風警報中心定位哈維爾於萬那杜外海，並指出該系統十一月中旬曾達到史上罕見的南半球強度紀錄。",
+      "title": "熱帶氣旋「札維爾」持續減弱　朝斐濟方向移動",
+      "dek": "JTWC公報顯示札維爾中心氣壓回升至998毫巴，強度已遠不及11月中旬巔峰時期。",
       "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
+      "rank": 4,
+      "title": "氣旋「札維爾」增強至最高強度　重創庫克群島北部",
+      "dek": "斐濟氣象局證實札維爾已達第五級強度，並對受影響島嶼發布警報。",
+      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
+    },
+    {
+      "rank": 5,
+      "title": "專家稱厄爾尼諾現象助長「札維爾」快速增強",
+      "dek": "氣象學者指出，強烈厄爾尼諾正把南太平洋氣旋活動重心向東推移，推升本季風暴數量。",
+      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
+    },
+    {
+      "rank": 6,
+      "title": "「札維爾」觸發庫克群島馬尼希基及拉卡漢加強風警報",
+      "dek": "當地政府提醒居民防範強風與大浪，當時札維爾已達第二級強度。",
+      "url": "https://watchers.news/2026/11/16/tropical-cyclone-xavier-northern-cook-islands-manihiki-rakahanga-november-2026/"
+    },
+    {
       "rank": 7,
-      "title": "GDACS對熱帶氣旋「Bertrand-27」發布綠色警示",
-      "dek": "全球災害預警系統針對南太平洋新系統「Bertrand-27」發布綠色通報，目前未列出受影響國家，屬低風險、仍在發展中的系統。",
-      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
+      "title": "「札維爾」巔峰陣風達每小時315公里",
+      "dek": "這使札維爾成為本季南太平洋最強氣旋之一，所幸重災區人口稀少。",
+      "url": "https://www.mixvale.com.br/2026/11/18/cyclone-xavier-packs-gusts-of-up-to-315-km-h-over-northern-cook-islands/"
     },
     {
       "rank": 8,
-      "title": "GDACS發布熱帶氣旋「Six-26」綠色警示",
-      "dek": "全球災害預警協調系統通報，一個強度輕微的熱帶風暴短暫影響南太平洋索羅門群島，因屬低嚴重度綠色警示，此後未見進一步災損報告。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-gdacs-disasters-green-notification-for-tropical-cyclone-six-26"
-    },
-    {
-      "rank": 9,
-      "title": "PAGASA預估年底前最多再有四個熱帶氣旋進入菲律賓責任海域",
-      "dek": "菲律賓大氣地理天文服務管理局表示，受強勢厄爾尼諾現象影響，十一月至十二月間最多可能有四個熱帶氣旋形成或進入PAR。",
+      "title": "菲律賓氣象署：年底前責任區可能再現多達四個熱帶氣旋",
+      "dek": "PAGASA預測今年底前菲律賓周邊仍將持續受熱帶系統影響。",
       "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
     },
     {
+      "rank": 9,
+      "title": "PAGASA：年底前仍可能生成第20號颱風「多馬斯」",
+      "dek": "氣象署表示，雖然當時追蹤的系統不致直接衝擊菲律賓，但年底前不排除再有新颱風形成。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+    },
+    {
       "rank": 10,
-      "title": "颱風薔琵逼近　十月二十二日各縣市停班停課一覽",
-      "dek": "台灣近期最後一次颱風事件由薔琵帶來，海陸颱風警報期間停班停課主要集中於東部與離島縣市，台中市未受影響，警報已全數解除。",
-      "url": "https://cna.com.tw/news/ahel/202610225002.aspx"
+      "title": "回顧：颱風「查米」掠台造成一死數百傷",
+      "dek": "10月下旬查米颱風掠過台灣東北部海岸，是近期唯一對台灣造成顯著衝擊的颱風。",
+      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     }
   ]
 }
