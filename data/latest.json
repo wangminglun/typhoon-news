@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T00:09:00+08:00",
+  "generated_at": "2026-12-10T01:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署截至12月10日未對台灣發布任何海上或陸上颱風警報，全球目前也沒有任何活躍的命名颱風或熱帶氣旋，最近一次對台造成直接衝擊的颱風為10月下旬的強颱樺比。",
+  "alert_desc": "目前無警報。截至十二月九日，中央氣象署並未對台灣本島發布任何海上或陸上颱風警報。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無任何活躍颱風系統直接影響台中，無風雨侵襲或停班停課情事；台中及中部地區天氣正常。"
+    "text": "台中地區目前無直接影響，未受任何風雨警報或停班停課措施波及，後續仍須留意中央氣象署最新發布。"
   },
   "quick_links": [
     {
@@ -22,74 +22,75 @@
     }
   ],
   "headline": {
-    "title": "目前無活躍颱風　中央氣象署未發布海陸警報",
-    "dek": "全球主要氣象機構均確認太平洋颱風季趨於平靜，上一個重創台灣的強颱「樺比」善後工作已近完成"
+    "title": "西北太平洋颱風季現平靜期　南半球雙氣旋同步增強牽動全球視線",
+    "dek": "台灣與西北太平洋地區目前並無颱風或熱帶風暴活動，但南半球的熱帶氣旋「哈維爾」與「柏特蘭」仍持續增強，菲律賓氣象機構則示警年底前可能再有風暴形成。"
   },
   "headline_body": [
-    "截至台北時間12月9日，全球海域目前並無任何活躍的命名颱風或熱帶氣旋。根據中央氣象署（CWA）、美國聯合颱風警報中心（JTWC）、菲律賓大氣地理天文服務管理局（PAGASA）及太平洋災害中心（PDC）的最新資料，太平洋颱風季已接近尾聲，台灣中部及全島天氣目前正常，台中地區也未受到任何風雨侵襲，無停班停課情事。",
-    "這是今年入冬以來，相關氣象機構罕見地同步確認「無警戒」狀態。中央氣象署表示，目前未發布任何海上或陸上颱風警報，上一次發布警報是在10月下旬，對象是強烈颱風「樺比」（Champi）。根據半島電視台（Al Jazeera）報導，樺比雖未直接登陸台灣，但其巨大外圍環流仍造成1人於小琉球遭海浪捲走身亡，並有逾350人受傷；沙烏地阿拉伯《沙地公報》（Saudi Gazette）進一步指出，風暴導致全台逾14.6萬戶停電，農業損失達新台幣1.93億元。台灣英文新聞網（Taiwan News）的後續報導顯示，當時全台撤離逾5000人，北部及中部多處學校與機關一度停班停課；《中央社》（Focus Taiwan）的報導則記錄了氣象署當時先發布海上警報、再升級為陸上警報的完整過程。觀測網站Watchers.news本月持續追蹤樺比災後重建進度，顯示復原工作已大致完成。",
-    "展望未來，菲律賓氣象部門警告風險尚未完全解除。根據《論壇報》（Tribune.net.ph）與GMA新聞網報導，PAGASA已預留下一個颱風名稱「Tomas」，並預估在厄爾尼諾現象影響下，年底前菲律賓責任海域仍可能有1至多個熱帶氣旋形成或進入，但截至發稿前尚無任何系統獲得證實。與此同時，夏威夷新聞台（Hawaii News Now）報導，中太平洋颶風季已正式結束，今年共觀測到8個熱帶氣旋，惟日本附近有一股發展中的風暴可能為夏威夷帶來大浪，但並非當前的熱帶威脅。《高雄時報》則指出，台北出現長達130年來罕見的連續30度以上高溫紀錄，顯示今年冬季首波冷空氣恐將遲到，進一步凸顯目前並無颱風威脅的現況。"
+    "截至今年十二月初，西北太平洋海域與台灣周邊目前並無任何颱風、熱帶風暴或熱帶性低氣壓活動，整個地區正處於颱風季尾聲的平靜期。多方檢索顯示，台灣上一次受到颱風直接影響，是上個月下旬過境的颱風「薔琵」，距今已逾六週；本週以來，無論中文或英文新聞來源，均未發現任何新系統在南海、菲律賓周邊或台灣鄰近海域生成或增強的報導。中央氣象署目前亦未發布海上或陸上颱風警報，顯示台灣本島近期不受颱風威脅。",
+    "然而，全球熱帶氣旋活動並未停歇，焦點已轉移至正值風暴旺季的南半球。熱帶氣旋「哈維爾」是本週最受關注的系統：這個系統上月中旬曾以第五級強度橫掃南太平洋庫克群島北部，其殘餘環流在隨後減弱消散後，竟罕見地在斐濟海域重新組織成形，被斐濟氣象局證實為氣象史上少見的「死灰復燃」現象。根據聯合颱風警報中心（JTWC）與萬那杜氣象與地質災害部門的公告，「哈維爾」已再度增強為第一級熱帶氣旋，目前位於萬那杜索拉東北方約六百公里海域，當地政府已對北部各省發布沿岸警戒，預估雨量可達一百至二百毫米，並有局部洪患風險。",
+    "與此同時，另一個熱帶氣旋「柏特蘭」則在西南印度洋活動。根據JTWC與全球災害預警系統（GDACS）的資料，「柏特蘭」在十二月三日至四日期間強度一度達到最大風速約每小時二百二十二公里，被GDACS列為「綠色」等級的較輕微災害警示；其後續動態截至目前尚未獲得最新證實。",
+    "至於西北太平洋方面，菲律賓大氣地理天文服務管理局（PAGASA）上月表示，今年底前菲律賓責任區內仍有可能再生成至少一個熱帶氣旋，強度甚至有機會達到颱風或超強颱風等級，但該機構也坦言，今年也存在不再有風暴形成的可能性。該機構並指出，近期區內最顯著的風暴紀錄，是十月下旬達到巔峰強度的超強颱風「柔柔」。整體而言，儘管台灣與西北太平洋暫無風暴威脅，全球熱帶氣旋活動仍處於活躍狀態。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "強颱「樺比」掃過台灣　造成1死逾350人受傷",
-      "dek": "半島電視台報導，樺比一度增強為超級颱風、近中心風速逼近每小時300公里，雖未直接登陸台灣，仍導致全台大規模停班停課及班機取消。",
-      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "熱帶氣旋「哈維爾」重新增強逼近萬那杜　當局發布最新沿岸警戒",
+      "dek": "萬那杜氣象與地質災害部門指出，「哈維爾」殘餘環流重新組織增強，北部各省已發布沿岸警戒，防範強降雨與洪患風險。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
       "rank": 2,
-      "title": "樺比重創台灣電網　逾14.6萬戶停電",
-      "dek": "沙烏地阿拉伯《沙地公報》報導，颱風外圍環流導致全台逾14.6萬戶家庭斷電，並造成3287棵樹木倒塌、農損逾新台幣1.93億元。",
-      "url": "https://saudigazette.com.sa/article/665684/world/typhoon-champi-cuts-power-to-146000-taiwan-households-leaves-one-dead"
+      "title": "聯合颱風警報中心公告：熱帶氣旋06P（哈維爾）朝西南方向逼近斐濟",
+      "dek": "JTWC資料顯示，該系統位於斐濟蘇瓦東北方約五百多海里處，以時速約八節速度緩慢移動，中心氣壓降至998毫巴。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
       "rank": 3,
-      "title": "樺比災後重建持續進行　台灣展開基礎設施損失評估",
-      "dek": "Watchers.news追蹤報導指出，台灣在樺比過境後仍持續進行清理與重建作業，並完成最終死傷人數統計。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "斐濟氣象局證實罕見「死灰復燃」現象　哈維爾重組成形",
+      "dek": "斐濟氣象當局表示，前熱帶氣旋哈維爾在生命週期後段重新組織成形，屬氣象學上少見的現象。",
+      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
     },
     {
       "rank": 4,
-      "title": "中央氣象署曾發布樺比海陸颱風警報",
-      "dek": "《中央社》報導，氣象署先針對巴士海峽及台灣東北部海域發布海上警報，隨後升級發布陸上警報，警告強風豪雨威脅。",
-      "url": "https://focustaiwan.tw/society/202610220006"
+      "title": "回顧：哈維爾一度達第五級強度　重創庫克群島北部",
+      "dek": "上月中旬，哈維爾曾以最高第五級強度橫掃南太平洋庫克群島北部，為其巔峰階段。",
+      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
     },
     {
       "rank": 5,
-      "title": "樺比過境台灣災情總結　逾5000人一度撤離",
-      "dek": "台灣英文新聞網綜合報導指出，樺比造成1死、逾500人受傷，北部與中部多處學校機關停班停課，班機大規模取消。",
-      "url": "https://www.taiwannews.com.tw/en/news/6464929"
+      "title": "分析指出聖嬰現象致南太平洋風暴路徑東移　哈維爾增強其中",
+      "dek": "報導指出，受今年聖嬰現象影響，南太平洋風暴活動路徑整體向東偏移，哈維爾即在此背景下增強。",
+      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
     },
     {
       "rank": 6,
-      "title": "PAGASA示警：年底前菲國責任海域仍可能再現颱風",
-      "dek": "《論壇報》報導，菲律賓氣象部門表示年底前至少還可能有一個熱帶氣旋進入責任海域，下一個風暴將命名為「Tomas」。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "JTWC公告：熱帶氣旋05S（柏特蘭）於西南印度洋科科斯群島外海活動",
+      "dek": "柏特蘭當時位於科科斯群島西北方約六百餘海里，中心氣壓約973毫巴，屬本週與哈維爾同時活躍的南半球系統之一。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-bertrand"
     },
     {
       "rank": 7,
-      "title": "PAGASA預估年底前至多再有4個熱帶氣旋進入菲國海域",
-      "dek": "GMA新聞網報導，菲律賓氣象部門季節展望顯示，受強烈厄爾尼諾現象影響，年底前菲國責任海域仍可能迎來最多4個熱帶氣旋。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "GDACS發布綠色警示：熱帶氣旋柏特蘭最大風速估達每小時222公里",
+      "dek": "全球災害預警系統將柏特蘭列為輕微等級警示，其十二月四日後的後續動態目前尚待證實。",
+      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
     },
     {
       "rank": 8,
-      "title": "PAGASA：11月菲國海域估有1至2個熱帶氣旋",
-      "dek": "GMA新聞網報導，菲律賓氣象部門月度展望預估11月將有1至2個熱帶氣旋形成，歷史登陸風險集中於比科爾、東維薩亞斯及卡拉加地區。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
+      "title": "PAGASA示警：今年底前菲律賓責任區仍可能再生成一個熱帶氣旋",
+      "dek": "菲律賓氣象機構表示，不排除年底前再有系統進入該國責任區，強度甚至可能達到颱風等級，但也不排除今年不再生成風暴。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 9,
-      "title": "中太平洋颶風季正式結束　今年共觀測8個熱帶氣旋",
-      "dek": "夏威夷新聞台報導，中太平洋颶風季已告終，惟日本附近一股發展中風暴可能為夏威夷帶來大浪湧，但並非當前熱帶威脅。",
-      "url": "https://www.hawaiinewsnow.com/2026/12/02/first-alert-forecast-hurricane-season-comes-an-end-el-nino-surf-builds-along-with-gusty-trades/?outputType=amp"
+      "title": "PAGASA初步報告：超強颱風「柔柔」為近期責任區內最強系統",
+      "dek": "官方初步總結顯示，超強颱風柔柔上月下旬在菲律賓責任區內達到巔峰強度，最大風速約每小時215公里。",
+      "url": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/tamss/weather/tcprelimsummary/PAGASA_Prelim_2026_ROSAL.pdf"
     },
     {
       "rank": 10,
-      "title": "台灣遲未入冬　首波冷氣團恐較往年晚到",
-      "dek": "《高雄時報》報導，台北出現130年來罕見的連續30度以上高溫紀錄，顯示今年冷氣團及東北季風恐將延後，目前並無任何颱風威脅。",
-      "url": "https://www.kaohsiungtimes.com/still-waiting-for-winter-taiwans-first-cold-air-mass-may-arrive-later-than-average/"
+      "title": "回顧：颱風薔琵掃過台灣　造成1死、逾500人受傷",
+      "dek": "上月下旬，颱風薔琵促使中央氣象署發布海上及陸上颱風警報，並造成大規模停電與航班取消，為台灣近期最後一次颱風警報事件。",
+      "url": "https://focustaiwan.tw/society/202610230005"
     }
   ]
 }
