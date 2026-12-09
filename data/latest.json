@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T20:09:00+08:00",
+  "generated_at": "2026-12-09T21:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣發布海上或陸上颱風警報，西北太平洋海域及台灣周邊暫無颱風或熱帶風暴活動。",
+  "alert_desc": "中央氣象署目前未對台灣發布海上或陸上颱風警報，全球各大洋盆均無活躍熱帶氣旋，西太平洋颱風季暫時沉寂。",
   "region_watch": {
     "region": "台中",
-    "text": "台中地區目前無直接影響，無颱風相關之風雨威脅或停班停課風險；民眾可持續關注中央氣象署最新天氣資訊。"
+    "text": "台中地區目前無直接影響，未發現任何颱風相關之停班停課公告；民眾可持續關注中央氣象署最新天氣資訊。"
   },
   "quick_links": [
     {
@@ -22,75 +22,76 @@
     }
   ],
   "headline": {
-    "title": "無颱風威脅台灣　中央氣象署海陸警報均未發布",
-    "dek": "西北太平洋颱風季趨於沉寂，南太平洋珊維爾颶風雖一度達到五級強度，但對台灣天氣並無直接影響"
+    "title": "全球無活躍颱風　台灣暫時脫離風雨威脅",
+    "dek": "根據國際氣象機構觀測，西太平洋及全球各大洋盆目前均無活躍颱風或熱帶氣旋警報，但菲律賓氣象機構仍不排除今年底前再有系統形成"
   },
   "headline_body": [
-    "截至2026年12月9日，台灣上空及周邊海域並無颱風或熱帶風暴活動，中央氣象署目前未發布海上或陸上颱風警報。根據美國聯合颱風警報中心（JTWC）透過「DEFCON Warning System」於11月25日發布的公告，西北太平洋、北印度洋、中太平洋、東太平洋及南半球均無任何活躍的熱帶氣旋警報，顯示台灣所在的西北太平洋颱風季已隨著12月的到來逐漸平息。",
-    "這是自10月下旬颱風「樺加沙」（Champi）襲台以來，區域天氣首度回歸平靜。根據半島電視台（Al Jazeera）報導，樺加沙於10月23日襲台，造成1人死亡、逾350人受傷，並導致逾28萬8千戶停電，數百架航班受影響；馬來西亞《星報》（The Star）旗下東協新聞網（AseanPlus）後續報導指出，傷亡數字上修至約500人受傷，農業損失達新台幣1億9332萬元。",
-    "儘管台灣周邊平靜，全球唯一仍在活動的命名熱帶氣旋，是遠在南太平洋的熱帶氣旋「珊維爾」（Xavier）。根據紐西蘭媒體《1News》報導，珊維爾曾於11月中旬在庫克群島北部增強至五級強度，是歷來11月南半球最強颶風之一，促使瑙索（Nassau）島一度進入緊急狀態，該緊急狀態已於11月23日解除，未發現重大損害。據俄羅斯旅遊新聞網（RUS Tourism News）與美國聯合颱風警報中心公告，珊維爾隨後減弱又於12月初在萬那杜附近海域重新增強至一級強度，促使當地氣象當局針對沿海與北部省份發布強風與海上警報。《自然世界新聞》（Nature World News）報導引述預報員分析，珊維爾異常的強度及南太平洋風暴活動路徑東移，與今年強勁的厄爾尼諾現象有關。惟專家強調，珊維爾地處南半球，對台灣天氣並無直接影響。",
-    "展望未來，中央氣象署冬季展望指出，受厄爾尼諾影響，台灣未來至2027年2月預計以溫和、偏暖天氣為主，而非颱風活動頻繁期。台中及全台其他地區目前均未面臨颱風相關的直接威脅或停班停課風險。民眾可持續透過中央氣象署官方管道掌握最新天氣資訊。"
+    "太平洋上出現一段罕見的平靜期。根據多方氣象機構追蹤的資料，截至今年12月9日，全球各大洋盆——包括西北太平洋、北印度洋、中東太平洋以及南半球——均無任何活躍的熱帶氣旋警報，台灣中央氣象署也未發布任何海上或陸上颱風警報。",
+    "這段平靜從11月中旬延續至今。根據以聯合颱風警報中心（JTWC）資料為基礎、由DefconLevel網站彙整的公告，截至11月25日，全球「北印度洋、西北太平洋、中太平洋、東太平洋及南半球均無任何活躍熱帶氣旋警報」，成為此次平靜期最明確的證據，此後也未再查到任何新的中央氣象署颱風警報發布紀錄。",
+    "不過，今年並非整年平靜。在強烈厄爾尼諾現象推動下，2026年西太平洋颱風季刷新21世紀紀錄，全年共形成32個命名風暴，是自1994年以來最多的一年。新華網報導，光是7月至10月間就產生了23個颱風；美國氣象網站Watchers.news則指出，颱風「查帕卡」（Cempaka）於11月7日生成，成為該年第32個颱風，超越2013年的31個紀錄。",
+    "對台灣而言，今年最後一次直接受創發生在10月下旬。半島電視台（Al Jazeera）報導，颱風「璨樹」（Champi）襲台造成一人死亡——一名男子在小琉球外海遭浪捲走——並造成350至500人受傷，另有數十萬戶家庭一度停電、多處路樹倒塌。《海灣新聞報》（Gulf News）報導，璨樹逼近前，台灣全國停班停課、數百架班機取消。中央社英文新聞網站Focus Taiwan報導，中央氣象署當時發布陸上颱風警報，預告強風豪雨將持續至隔週六。英國《國際財經時報》（IBTimes UK）報導，璨樹一度增強為超級颱風，導致東亞地區逾千航班取消。Watchers.news隨後的跟進報導顯示，災後台灣各地陸續恢復供電與交通，死傷人數維持一死、數百人輕重傷。",
+    "展望未來，菲律賓大氣地理天文服務管理局（PAGASA）透過GMA Network與Tribune.net.ph報導表示，12月底前該國責任區內仍可能有一至兩個熱帶氣旋形成，其中至多一個有機會增強為颱風等級。南太平洋近期也出現兩個規模輕微、評級為「綠色」的系統——熱帶風暴「Six-26」與熱帶氣旋「Bertrand-27」——均由全球災害預警系統（GDACS）評為最低等級，對人口密集區幾無威脅，且與西太平洋或台灣無關。截至目前，PAGASA所預測的系統尚未成形，台灣及周邊地區暫時維持無風無雨的平靜狀態。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "聯合颱風警報中心：西北太平洋、北印度洋、中東太平洋及南半球均無活躍熱帶氣旋警報",
-      "dek": "根據美國聯合颱風警報中心透過DEFCON Warning System發布的公告，包含台灣所在西北太平洋海域的多個洋區，目前均無熱帶氣旋警報，顯示颱風季隨12月到來趨於沉寂。",
-      "url": "https://www.defconlevel.com/alert/2026-11-25-no-active-tropical-warnings-in-the-northwest-pacific-north-indian-ocean-central-pacific-eastern-pacific-or-southern-hemisphere"
-    },
-    {
-      "rank": 2,
-      "title": "熱帶氣旋珊維爾重新增強　萬那杜發布新一輪沿海警報",
-      "dek": "根據俄羅斯旅遊新聞網報導，珊維爾在南太平洋重新增強至一級強度，促使萬那杜氣象當局對沿海海域與北部省份發布強風及海上警報。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
-    },
-    {
-      "rank": 3,
-      "title": "聯合颱風警報中心發布南太平洋熱帶氣旋珊維爾公告",
-      "dek": "美國聯合颱風警報中心公告顯示，珊維爾位於萬那杜與斐濟海域附近，顯著波高達18英尺，當局持續發布定期警報追蹤其動向。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
-    },
-    {
-      "rank": 4,
-      "title": "全球災害預警系統對南太平洋熱帶氣旋「SIX-26」發布綠色通報",
-      "dek": "根據全球災害預警系統（GDACS）透過DEFCON Warning System發布的通報，一個名為「SIX-26」的弱熱帶系統最大風速約每小時74公里，被列為最低等級的綠色警示，威脅程度輕微。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-gdacs-disasters-green-notification-for-tropical-cyclone-six-26"
-    },
-    {
-      "rank": 5,
-      "title": "珊維爾颶風增強至五級　重創庫克群島北部",
-      "dek": "根據紐西蘭媒體《1News》報導，珊維爾在庫克群島北部增強至五級強度，促使瑙索島一度進入緊急狀態，為歷來11月最強南半球颶風之一；該緊急狀態已於11月23日解除，未發現重大損害。",
-      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
-    },
-    {
-      "rank": 6,
-      "title": "熱帶氣旋珊維爾在庫克群島北部增強至二級　馬尼希基與拉卡漢加發布強風警報",
-      "dek": "根據Watchers.news報導，珊維爾在其生命週期初期於庫克群島馬尼希基與拉卡漢加環礁附近增強至二級強度，當局發布強風警報，陣風達每小時130公里。",
-      "url": "https://watchers.news/2026/11/16/tropical-cyclone-xavier-northern-cook-islands-manihiki-rakahanga-november-2026/"
-    },
-    {
-      "rank": 7,
-      "title": "珊維爾在庫克群島北部增強　厄爾尼諾致風暴活動區東移",
-      "dek": "根據《自然世界新聞》報導，預報員將珊維爾異常強度及南太平洋颶風活動由斐濟、萬那杜一帶東移至庫克群島、法屬玻里尼西亞附近，歸因於今年持續的強烈厄爾尼諾現象。",
-      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
-    },
-    {
-      "rank": 8,
-      "title": "颱風樺加沙襲台　造成1死逾350傷",
-      "dek": "根據半島電視台報導，颱風樺加沙10月23日襲台，造成1人死亡、逾350人受傷，逾28萬8千戶停電，數百架航班受影響，台灣在風暴來襲前大範圍停班停課。",
+      "title": "颱風璨樹襲台　造成一人死亡、數百人受傷",
+      "dek": "半島電視台報導，璨樹登陸台灣造成一名男子於小琉球外海遇難，並有350至500人受傷，多處停電、交通受阻。",
       "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
+      "rank": 2,
+      "title": "璨樹逼近　台灣宣布停班停課",
+      "dek": "《海灣新聞報》報導，台灣在颱風璨樹來襲前全國停班停課，數百架班機取消，當局警告將出現極端降雨。",
+      "url": "https://gulfnews.com/world/asia/taiwan-shuts-down-as-typhoon-champi-approaches-1.500720518"
+    },
+    {
+      "rank": 3,
+      "title": "中央氣象署發布璨樹陸上颱風警報",
+      "dek": "中央社英文新聞網站Focus Taiwan報導，中央氣象署針對颱風璨樹發布陸上颱風警報，預告強風豪雨將持續至隔週六。",
+      "url": "https://focustaiwan.tw/society/202610220006"
+    },
+    {
+      "rank": 4,
+      "title": "超級颱風璨樹來勢驚人　逾千航班取消",
+      "dek": "英國《國際財經時報》報導，璨樹增強為超級颱風，東亞地區逾千航班取消，台灣面臨「極端降雨」警告。",
+      "url": "https://www.ibtimes.co.uk/typhoon-champi-taiwan-east-asia-travel-disruption-1827570"
+    },
+    {
+      "rank": 5,
+      "title": "璨樹過後　台灣持續復原、死傷人數確定",
+      "dek": "Watchers.news報導，颱風璨樹過境後台灣持續復原作業，死亡人數維持一人，另有數百人受傷，基礎設施逐步修復。",
+      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+    },
+    {
+      "rank": 6,
+      "title": "颱風查帕卡生成　刷新21世紀颱風季紀錄",
+      "dek": "Watchers.news報導，颱風查帕卡於11月7日生成，成為今年第32個颱風，超越2013年的31個紀錄，為本世紀最活躍的颱風季。",
+      "url": "https://watchers.news/epicenter/typhoon-cempaka-spun-up-over-the-western-north-pacific-on-7-november-2026-it-is-now-the-32nd-typhoon-of-the-year-more-than-any-year-this-century-one-past-the-31-counted-in-2013/"
+    },
+    {
+      "rank": 7,
+      "title": "新華網：今年颱風個數創21世紀新高",
+      "dek": "新華網報導，受強烈厄爾尼諾現象及副熱帶高壓北移影響，2026年颱風季個數創本世紀新高，7月至10月間共生成23個颱風。",
+      "url": "https://www.news.cn/20261109/2fece13cac0847a7aac8995b3b65f0dd/c.html"
+    },
+    {
+      "rank": 8,
+      "title": "JTWC資料顯示全球暫無活躍熱帶氣旋警報",
+      "dek": "根據彙整聯合颱風警報中心資料的DefconLevel網站，截至11月25日，西北太平洋、北印度洋及南北半球各大洋盆均無活躍熱帶氣旋警報。",
+      "url": "https://www.defconlevel.com/alert/2026-11-25-no-active-tropical-warnings-in-the-northwest-pacific-north-indian-ocean-central-pacific-eastern-pacific-or-southern-hemisphere"
+    },
+    {
       "rank": 9,
-      "title": "颱風樺加沙掠過台灣　留下1死500傷",
-      "dek": "根據馬來西亞《星報》旗下AseanPlus新聞網後續報導，樺加沙造成的傷亡數字上修至約500人受傷，農業損失達新台幣1億9332萬元。",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
+      "title": "南太平洋熱帶風暴Six-26　GDACS評為最低等級",
+      "dek": "全球災害預警系統（GDACS）對形成於索羅門群島附近的熱帶風暴Six-26發出綠色警示，最大風速74公里，無人口暴露於強風威脅。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-gdacs-disasters-green-notification-for-tropical-cyclone-six-26"
     },
     {
       "rank": 10,
-      "title": "颱風委員會除名9個颱風名稱　康芮與山陀兒因災情慘重遭除名",
-      "dek": "根據聯合新聞網報導，颱風委員會第58屆會議決議除名9個造成重大損害的颱風名稱，包括康芮（Kong-rey）與山陀兒（Yinxing），未來颱風季將改用新命名。",
-      "url": "https://udn.com/news/story/7266/9379520"
+      "title": "南半球熱帶氣旋Bertrand-27同樣列為輕微等級",
+      "dek": "全球災害預警系統將南半球熱帶氣旋Bertrand-27評為綠色等級，估計無人口暴露於一級以上強風，與西太平洋或台灣無關。",
+      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
     }
   ]
 }
