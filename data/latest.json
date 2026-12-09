@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:09:00+08:00",
+  "generated_at": "2026-12-09T20:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣海域或陸地發布颱風警報，無活躍颱風系統接近台灣，風雨威脅等級為「無」。",
+  "alert_desc": "中央氣象署目前未對台灣發布海上或陸上颱風警報，西北太平洋海域及台灣周邊暫無颱風或熱帶風暴活動。",
   "region_watch": {
     "region": "台中",
-    "text": "台中地區目前無受到任何熱帶氣旋直接影響，大氣環境穩定，暫無需採取颱風因應措施。"
+    "text": "台中地區目前無直接影響，無颱風相關之風雨威脅或停班停課風險；民眾可持續關注中央氣象署最新天氣資訊。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "目前無活躍颱風　台灣今冬暫無風雨威脅",
-    "dek": "中央氣象署未發布海上或陸上颱風警報，西北太平洋颱風季已於十一月底結束，台灣轉為少颱的暖冬天氣"
+    "title": "無颱風威脅台灣　中央氣象署海陸警報均未發布",
+    "dek": "西北太平洋颱風季趨於沉寂，南太平洋珊維爾颶風雖一度達到五級強度，但對台灣天氣並無直接影響"
   },
   "headline_body": [
-    "根據台灣中央氣象署（CWA）、香港天文台及世界氣象組織（WMO）等多方即時觀測與報告顯示，截至二〇二六年十二月九日，全球各海域目前均無活躍的熱帶氣旋或颱風系統，台灣周邊海域也未面臨任何風雨威脅。中央氣象署並未發布海上颱風警報或陸上颱風警報，台中地區亦未受任何天氣系統直接影響。",
-    "這項平靜景象與今年秋季的劇烈天氣形成對比。根據半島電視台（Al Jazeera）報導，颱風燦樹（Champi）十月下旬曾正面衝擊台灣，造成一人於屏東遭海浪捲走身亡、數百人受傷。Khaleej Times則指出，颱風來襲前，台灣一度疏散約五千人，台灣電力公司統計逾二十八萬八千戶一度停電，全台並取消六百六十九班國際航班。watchers.news報導，該颱風後續造成農業損失達新台幣一億九千三百三十二萬元。路透社（Reuters）報導的颱風丹娜絲（Danas）也曾重創南台灣，造成兩人死亡、逾三百人受傷。",
-    "展望整個二〇二六年太平洋颱風季，世界氣象組織與美國國家海洋暨大氣總署（NOAA）表示，中東太平洋海域的「累積氣旋能量」（ACE）指數達三百五十九點五，超越二〇一八年的三百一十八點一，創下歷史新高紀錄，顯示今年是有紀錄以來最活躍的一季，該季已於十一月三十日正式結束。香港天文台的月報也顯示，西北太平洋海域在非颱風旺季時期活動明顯稀少。",
-    "中央氣象署十二月氣候監測公告指出，十二月向來是西北太平洋颱風形成的淡季，歷年同期平均僅約一個颱風生成，與目前無系統活動的情況相符。另據中央社（Focus Taiwan）報導，台北測站十二月六日曾出現攝氏三十二度高溫，是歷史同期最暖紀錄前三名之一；中央氣象署今冬（十二月至明年二月）展望預測，受強烈厄爾尼諾現象影響，全台氣溫將呈現偏暖趨勢，本月預期不會有颱風活動。",
-    "整體而言，氣象專家表示，台灣目前正處於颱風季結束後的平靜過渡期，民眾暫無需為風雨示警做準備，但仍建議持續關注中央氣象署最新發布的監測資訊。"
+    "截至2026年12月9日，台灣上空及周邊海域並無颱風或熱帶風暴活動，中央氣象署目前未發布海上或陸上颱風警報。根據美國聯合颱風警報中心（JTWC）透過「DEFCON Warning System」於11月25日發布的公告，西北太平洋、北印度洋、中太平洋、東太平洋及南半球均無任何活躍的熱帶氣旋警報，顯示台灣所在的西北太平洋颱風季已隨著12月的到來逐漸平息。",
+    "這是自10月下旬颱風「樺加沙」（Champi）襲台以來，區域天氣首度回歸平靜。根據半島電視台（Al Jazeera）報導，樺加沙於10月23日襲台，造成1人死亡、逾350人受傷，並導致逾28萬8千戶停電，數百架航班受影響；馬來西亞《星報》（The Star）旗下東協新聞網（AseanPlus）後續報導指出，傷亡數字上修至約500人受傷，農業損失達新台幣1億9332萬元。",
+    "儘管台灣周邊平靜，全球唯一仍在活動的命名熱帶氣旋，是遠在南太平洋的熱帶氣旋「珊維爾」（Xavier）。根據紐西蘭媒體《1News》報導，珊維爾曾於11月中旬在庫克群島北部增強至五級強度，是歷來11月南半球最強颶風之一，促使瑙索（Nassau）島一度進入緊急狀態，該緊急狀態已於11月23日解除，未發現重大損害。據俄羅斯旅遊新聞網（RUS Tourism News）與美國聯合颱風警報中心公告，珊維爾隨後減弱又於12月初在萬那杜附近海域重新增強至一級強度，促使當地氣象當局針對沿海與北部省份發布強風與海上警報。《自然世界新聞》（Nature World News）報導引述預報員分析，珊維爾異常的強度及南太平洋風暴活動路徑東移，與今年強勁的厄爾尼諾現象有關。惟專家強調，珊維爾地處南半球，對台灣天氣並無直接影響。",
+    "展望未來，中央氣象署冬季展望指出，受厄爾尼諾影響，台灣未來至2027年2月預計以溫和、偏暖天氣為主，而非颱風活動頻繁期。台中及全台其他地區目前均未面臨颱風相關的直接威脅或停班停課風險。民眾可持續透過中央氣象署官方管道掌握最新天氣資訊。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "颱風燦樹襲台　造成一人死亡、數百人受傷",
-      "dek": "半島電視台報導，颱風燦樹十月下旬逼近台灣，造成一人於屏東遭海浪捲走身亡，另有數百人受傷。",
-      "url": "https://www.aljazeera.com/amp/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "聯合颱風警報中心：西北太平洋、北印度洋、中東太平洋及南半球均無活躍熱帶氣旋警報",
+      "dek": "根據美國聯合颱風警報中心透過DEFCON Warning System發布的公告，包含台灣所在西北太平洋海域的多個洋區，目前均無熱帶氣旋警報，顯示颱風季隨12月到來趨於沉寂。",
+      "url": "https://www.defconlevel.com/alert/2026-11-25-no-active-tropical-warnings-in-the-northwest-pacific-north-indian-ocean-central-pacific-eastern-pacific-or-southern-hemisphere"
     },
     {
       "rank": 2,
-      "title": "颱風燦樹來襲　逾五千人疏散、數十萬戶停電",
-      "dek": "Khaleej Times報導，颱風燦樹帶來強風豪雨，台灣疏散約五千人，台電統計逾二十八萬戶受停電影響。",
-      "url": "https://www.khaleejtimes.com/world/asia/typhoon-champ-taiwan-5000-evacuated-thousands-no-electricity"
+      "title": "熱帶氣旋珊維爾重新增強　萬那杜發布新一輪沿海警報",
+      "dek": "根據俄羅斯旅遊新聞網報導，珊維爾在南太平洋重新增強至一級強度，促使萬那杜氣象當局對沿海海域與北部省份發布強風及海上警報。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
       "rank": 3,
-      "title": "颱風燦樹逼近　台灣停班停課、國際航班大量取消",
-      "dek": "Khaleej Times報導，中央氣象署發布海陸颱風警報，全台停班停課，六百六十九班國際航班取消。",
-      "url": "https://khaleejtimes.com/world/asia/taiwan-shut-down-typhoon-champi-flights-cancelled-oct-23-2026"
+      "title": "聯合颱風警報中心發布南太平洋熱帶氣旋珊維爾公告",
+      "dek": "美國聯合颱風警報中心公告顯示，珊維爾位於萬那杜與斐濟海域附近，顯著波高達18英尺，當局持續發布定期警報追蹤其動向。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
       "rank": 4,
-      "title": "颱風燦樹過後　農業損失逾新台幣一億九千萬元",
-      "dek": "watchers.news報導，燦樹颱風過境後農損持續攀升，重建工作在受災地區展開。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "全球災害預警系統對南太平洋熱帶氣旋「SIX-26」發布綠色通報",
+      "dek": "根據全球災害預警系統（GDACS）透過DEFCON Warning System發布的通報，一個名為「SIX-26」的弱熱帶系統最大風速約每小時74公里，被列為最低等級的綠色警示，威脅程度輕微。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-gdacs-disasters-green-notification-for-tropical-cyclone-six-26"
     },
     {
       "rank": 5,
-      "title": "颱風丹娜絲掃過台灣　造成兩死逾三百傷",
-      "dek": "路透社報導，颱風丹娜絲以創紀錄強風侵襲南台灣，為今年颱風季破壞力最大的風災之一。",
-      "url": "https://www.yahoo.com/news/typhoon-danas-crosses-taiwan-killing-050418571.html"
+      "title": "珊維爾颶風增強至五級　重創庫克群島北部",
+      "dek": "根據紐西蘭媒體《1News》報導，珊維爾在庫克群島北部增強至五級強度，促使瑙索島一度進入緊急狀態，為歷來11月最強南半球颶風之一；該緊急狀態已於11月23日解除，未發現重大損害。",
+      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
     },
     {
       "rank": 6,
-      "title": "中央氣象署說明海陸颱風警報發布標準",
-      "dek": "中央氣象署官方文件詳列海上與陸上颱風警報的發布時機與更新頻率，有助了解當前無警報發布的原因。",
-      "url": "https://www.cwa.gov.tw/Data/data_catalog/6-1-1.pdf"
+      "title": "熱帶氣旋珊維爾在庫克群島北部增強至二級　馬尼希基與拉卡漢加發布強風警報",
+      "dek": "根據Watchers.news報導，珊維爾在其生命週期初期於庫克群島馬尼希基與拉卡漢加環礁附近增強至二級強度，當局發布強風警報，陣風達每小時130公里。",
+      "url": "https://watchers.news/2026/11/16/tropical-cyclone-xavier-northern-cook-islands-manihiki-rakahanga-november-2026/"
     },
     {
       "rank": 7,
-      "title": "香港天文台：熱帶低氣壓「彭怡」二月生成後迅速減弱",
-      "dek": "香港天文台月報顯示，今年二月熱帶低氣壓彭怡於雅蒲島西南方生成，隨後減弱為低壓區，顯示非旺季西北太平洋活動稀少。",
-      "url": "https://www.hko.gov.hk/en/informtc/tc2026/tc2602.html"
+      "title": "珊維爾在庫克群島北部增強　厄爾尼諾致風暴活動區東移",
+      "dek": "根據《自然世界新聞》報導，預報員將珊維爾異常強度及南太平洋颶風活動由斐濟、萬那杜一帶東移至庫克群島、法屬玻里尼西亞附近，歸因於今年持續的強烈厄爾尼諾現象。",
+      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
     },
     {
       "rank": 8,
-      "title": "太平洋颶風季創史上最活躍紀錄　大西洋相對平靜",
-      "dek": "世界氣象組織表示，中東太平洋海域累積氣旋能量創歷史新高，該季於十一月底正式結束，活動與強烈厄爾尼諾現象有關。",
-      "url": "https://wmo.int/ar/node/39309"
+      "title": "颱風樺加沙襲台　造成1死逾350傷",
+      "dek": "根據半島電視台報導，颱風樺加沙10月23日襲台，造成1人死亡、逾350人受傷，逾28萬8千戶停電，數百架航班受影響，台灣在風暴來襲前大範圍停班停課。",
+      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
       "rank": 9,
-      "title": "中央氣象署十二月氣候監測公告：颱風形成淡季",
-      "dek": "公告指出十二月為西北太平洋颱風形成淡季，歷年平均僅約一個颱風生成，與當前無系統活動情況一致。",
-      "url": "https://www.cwa.gov.tw/Data/climate/Watch/twns/twns-monitor_202512.pdf"
+      "title": "颱風樺加沙掠過台灣　留下1死500傷",
+      "dek": "根據馬來西亞《星報》旗下AseanPlus新聞網後續報導，樺加沙造成的傷亡數字上修至約500人受傷，農業損失達新台幣1億9332萬元。",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
     },
     {
       "rank": 10,
-      "title": "台北十二月創暖冬紀錄　氣象署展望冬季偏暖",
-      "dek": "中央社報導，台北測站十二月六日出現攝氏三十二度高溫，氣象署冬季展望預測受厄爾尼諾影響全台將持續偏暖。",
-      "url": "https://focustaiwan.tw/society/202612060003"
+      "title": "颱風委員會除名9個颱風名稱　康芮與山陀兒因災情慘重遭除名",
+      "dek": "根據聯合新聞網報導，颱風委員會第58屆會議決議除名9個造成重大損害的颱風名稱，包括康芮（Kong-rey）與山陀兒（Yinxing），未來颱風季將改用新命名。",
+      "url": "https://udn.com/news/story/7266/9379520"
     }
   ]
 }
