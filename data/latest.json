@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T09:12:00+08:00",
+  "generated_at": "2026-12-09T10:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，台灣周邊海域無活躍熱帶氣旋；全球熱帶氣旋活動現集中於南半球，以哈維爾及伯特蘭為主，對台灣無直接影響。",
+  "alert_desc": "中央氣象署目前未發布海上或陸上颱風警報，僅因東北季風增強發布陸上強風特報；全球熱帶氣旋活動現集中於印度洋及南太平洋，以馬爾地夫雙氣旋「伯特蘭」「卡尼」及重生的「薇西爾」為主，對台灣無直接影響。",
   "region_watch": {
     "region": "台中",
-    "text": "台中市目前未發布任何風雨警告或停班停課公告，最近一次因颱風實施停班停課為今年7月颱風「巴福」（Bavi）來襲時，該效應早已結束，目前無直接影響。"
+    "text": "目前無颱風直接影響台中；台中因東北季風增強，於12月9日凌晨納入中央氣象署發布的陸上強風特報（黃色燈號）範圍內，可能出現平均風力6級以上或陣風8級以上的情況，但此為季風性強風特報，並非颱風警報，亦未見台中停班停課相關資訊。"
   },
   "quick_links": [
     {
@@ -22,76 +22,76 @@
     }
   ],
   "headline": {
-    "title": "台灣海陸皆無颱風警報，南半球氣旋哈維爾牽動太平洋局勢",
-    "dek": "中央氣象署證實台灣本島周邊海域目前無活躍熱帶氣旋，而南太平洋的哈維爾、印度洋的伯特蘭，以及帝汶海附近一個發展中的低氣壓系統，仍是近期全球熱帶天氣觀測的焦點。"
+    "title": "台灣無颱風警報 南半球雙氣旋史無前例進逼馬爾地夫",
+    "dek": "中央氣象署僅因東北季風增強發布陸上強風特報，而印度洋上兩個氣旋即將史上首度同時襲擊馬爾地夫，南太平洋氣旋「薇西爾」也罕見重生逼近萬那杜海域。"
   },
   "headline_body": [
-    "中央氣象署表示，截至12月9日，台灣四周海域及陸地均未發布颱風警報，西北太平洋颱風季似已進入尾聲，島內民眾得以暫時喘息。但在地球另一端，南半球的熱帶氣旋季正值活躍期，其中「哈維爾」（Xavier）仍是南太平洋海域最受矚目的風暴系統。",
-    "據香港天文台今年10月發布的季度總結，西北太平洋及南海地區截至10月初已出現34個熱帶系統，但形成新熱帶氣旋的條件已轉為不利，天文台甚至以「2026風季已完結？」為題提出疑問。台灣最近一次直接受颱風影響，是10月下旬來襲的強烈颱風「燦美」（Champi），造成1人死亡、約500人受傷，並導致多班航班取消，距今已逾六週，顯示北半球風季確已趨緩。",
-    "相比之下，南半球的風暴活動仍十分活躍。據Beyondtmrw.org與Watchers.news上月（11月16日至17日）報導，哈維爾在庫克群島北部一度增強至南半球規模下接近5級的強度，風速達每小時220公里，被稱為國際日期變更線以東有記錄以來最強的11月南太平洋氣旋，當地馬尼希基及拉卡漢加兩島一度獲發大風警告。Nature World News則引述分析指出，今年強烈的厄爾尼諾現象，是導致風暴生成區域較往年更偏東、進而催生哈維爾異常強度的關鍵因素。",
-    "進入12月後，哈維爾雖已從高峰減弱，但據Rustourismnews.com12月4日報導及聯合颱風警報中心（JTWC）透過Defconlevel.com發布的公告，該系統已重新組織並再度達到熱帶氣旋強度，促使萬那杜氣象與地質災害部對該國北部多個省份重新發布海岸水域警告；目前系統位於南緯10.7度、東經174.0度附近，顯著波高達18英尺。同期，JTWC及全球災害預警與協調系統（GDACS）也在印度洋追蹤另一獨立系統「伯特蘭」（Bertrand），GDACS將其列為低風險的綠色警示，對亞洲地區並無直接威脅。澳洲方面，氣象機構DTN報導指出，帝汶海附近一個熱帶低氣壓本月9日前後有「中等機率」發展為氣旋，路徑可能朝西澳皮爾巴拉礦區沿岸推進，但尚未正式命名。在菲律賓，Tribune.net.ph引述菲律賓大氣地球物理及天文服務署（PAGASA）氣候學家的說法，指今年底前責任區內仍可能再現一個熱帶氣旋，一旦生成將命名為「湯瑪斯」（Tomas），但截至目前尚無證據顯示該系統已形成。",
-    "整體而言，儘管台灣目前未受任何熱帶系統威脅，全球多個海域的風暴活動仍不容忽視。中央氣象署提醒，民眾可持續透過該署官方網站查詢最新颱風及天氣資訊。"
+    "台灣這個週末沒有颱風可言。根據中央氣象署（CWA）官方颱風警報頁面，截至12月9日，無論海上或陸上颱風警報均未發布；氣象署僅因東北季風增強，於當日凌晨4時29分發布黃色燈號的陸上強風特報，範圍涵蓋台中、彰化、雲林、澎湖與連江部分地區，預告平均風力可達6級以上、陣風8級以上。這是一次季風性的強風示警，與颱風無關。",
+    "但在地球另一端，太平洋與印度洋上的熱帶系統正牽動全球氣象觀測者的目光。印度氣象局（IMD）表示，印度洋上的氣旋性風暴「卡尼」（Kaani）很可能於12月9日晚間增強為強烈氣旋性風暴，馬爾地夫政府已為低窪島嶼可能出現的強降雨與洪水風險發布「白色警戒」。與此同時，根據「The Weather Network」報導，氣旋「伯特蘭」（Bertrand）已成為南半球有紀錄以來形成緯度最北的熱帶氣旋，距赤道僅約500公里；伯特蘭與卡尼預計將在本週五前後同時影響馬爾地夫，形成南北半球雙氣旋同時威脅同一國家的罕見局面，部分氣象媒體稱此為史上首見。印度高級專員公署已提醒在馬爾地夫的印度公民保持警戒。印度氣象局另指出，斯里蘭卡附近亦有低壓系統正受監測，惟目前預測該系統不會直接登陸印度本土或斯里蘭卡。",
+    "南太平洋方面，熱帶氣旋「薇西爾」（Xavier）同樣寫下罕見紀錄。斐濟氣象局證實，薇西爾在11月一度增強至五級強度後減弱消散，如今重新形成，此一「死而復生」現象在氣象學上相當罕見。萬那杜已針對沿岸與海事活動發布新警戒，但目前預測薇西爾不會直接登陸島嶼，斐濟本島大致仍將維持乾燥。太平洋災害中心（PDC）的追蹤資料顯示，薇西爾風速已達每小時約85節。",
+    "至於菲律賓，菲律賓大氣地理天文服務管理局（PAGASA）表示，責任區外的低壓區「12a」發展機率偏低且正在減弱；另一道鄰近迪波洛格市（Dipolog City）的低壓系統則可能為菲律賓部分地區帶來強降雨，當局警告恐引發洪患與坡地災害。PAGASA的12月展望預估，年底前仍可能有一至兩個熱帶氣旋進入該國責任區。",
+    "回到台灣，氣象署強調，目前並無颱風直接影響台中；該市於12月9日凌晨因東北季風增強被納入陸上強風特報範圍，可能出現平均風力6級以上或陣風8級以上的情況，但此屬季風性強風示警，並非颱風警報，當地亦未見停班停課相關訊息。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "熱帶氣旋哈維爾重新增強，萬那杜再發海岸警告",
-      "dek": "哈維爾在11月巔峰過後一度減弱，如今重新組織並恢復熱帶氣旋強度，促使萬那杜氣象與地質災害部對北部省份重新發布海岸水域警告。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "台灣無颱風警報 僅東北季風陸上強風特報生效",
+      "dek": "中央氣象署官方頁面顯示海上及陸上颱風警報均未發布，僅因東北季風增強於12月9日凌晨發布黃色陸上強風特報。",
+      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html"
     },
     {
       "rank": 2,
-      "title": "萬那杜北部多省發布海岸水域警告，因應哈維爾增強",
-      "dek": "隨著哈維爾重新增強，萬那杜氣象與地質災害部針對該國北部數個省份發布海岸水域警告，提醒居民及航運注意風浪變化。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "印度洋氣旋性風暴「卡尼」持續增強 馬爾地夫發布白色警戒",
+      "dek": "印度氣象局表示卡尼可能於12月9日晚間增強為強烈氣旋性風暴，馬爾地夫已為強降雨與洪水風險發布警戒。",
+      "url": "https://www.aninews.in/news/world/asia/cyclonic-storm-kaani-developing-in-the-indian-ocean-8216white-alert8217-issued-in-the-maldives20261209042127/"
     },
     {
       "rank": 3,
-      "title": "聯合颱風警報中心發布哈維爾最新位置公告",
-      "dek": "JTWC公告顯示，哈維爾目前位於南緯10.7度、東經174.0度附近，以每小時約15公里（8節）速度移動，顯著波高達18英尺。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
+      "title": "南北半球雙氣旋同襲馬爾地夫 伯特蘭創下歷史紀錄",
+      "dek": "氣旋伯特蘭成為南半球有紀錄以來形成緯度最北的熱帶氣旋，預計與卡尼在本週五前後同時影響馬爾地夫。",
+      "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/two-cyclones-in-two-hemispheres-to-impact-one-country-with-one-making-history-bertrand-maldives"
     },
     {
       "rank": 4,
-      "title": "印度洋熱帶氣旋伯特蘭現蹤，JTWC持續追蹤",
-      "dek": "聯合颱風警報中心公告指出，另一獨立系統「伯特蘭」目前位於印度洋南緯5.9度、東經91.1度附近，距亞洲海域甚遠。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-bertrand"
+      "title": "印度氣象局追蹤雙氣旋 斯里蘭卡附近低壓系統受關注",
+      "dek": "印度氣象局同時監測伯特蘭與斯里蘭卡附近可能發展為氣旋性風暴的低壓系統，惟預測暫不會直接登陸印度或斯里蘭卡。",
+      "url": "https://www.sentinelassam.com/breakingnews/twin-cyclones-over-indian-ocean-imd-tracks-developing-storm-near-sri-lanka"
     },
     {
       "rank": 5,
-      "title": "GDACS對伯特蘭發布低風險綠色警示",
-      "dek": "全球災害預警與協調系統（GDACS）將伯特蘭列為低嚴重程度的綠色警示，評估其對陸地威脅有限。",
-      "url": "https://www.defconlevel.com/alert/2026-12-04-gdacs-disasters-green-notification-for-tropical-cyclone-bertrand-27"
+      "title": "印度高級專員公署提醒在馬爾地夫公民提高警戒",
+      "dek": "因應馬爾地夫嚴峻天候與低窪島嶼洪水風險，印度高級專員公署呼籲當地印度公民遵循安全指引。",
+      "url": "https://tripuratimes.com/ttimes/maldives-severe-weather-conditions-indian-hc-asks-travellers-to-follow-advisory-43675.html"
     },
     {
       "rank": 6,
-      "title": "哈維爾11月巔峰逼近五級強度，創庫克群島以東紀錄",
-      "dek": "哈維爾上月中旬在庫克群島附近一度增強至南半球規模下的5級強度，風速達每小時220公里，被稱為國際日期變更線以東有記錄以來最強的11月南太平洋氣旋。",
-      "url": "https://beyondtmrw.org/article/cyclone-xavier-hits-220-km-h-near-the-cook-islands-as-a-busy-pacific-season-open"
+      "title": "太平洋災害中心同步追蹤氣旋薇西爾與伯特蘭",
+      "dek": "太平洋災害中心資料顯示，萬那杜附近的熱帶氣旋薇西爾與西南印度洋的伯特蘭均為聯合颱風警報中心持續監測的活躍系統。",
+      "url": "https://www.pdc.org/weather-wall-updates/tropical-cyclone-06p-xavier-tropical-cyclone-05s-bertrand-pacific/"
     },
     {
       "rank": 7,
-      "title": "庫克群島北部發布大風警告，馬尼希基、拉卡漢加受關注",
-      "dek": "哈維爾增強至南半球規模2級時，庫克群島北部的馬尼希基及拉卡漢加兩島獲發大風警告。",
-      "url": "https://watchers.news/2026/11/16/tropical-cyclone-xavier-northern-cook-islands-manihiki-rakahanga-november-2026/"
+      "title": "熱帶氣旋薇西爾重新增強 萬那杜發布新沿岸警戒",
+      "dek": "薇西爾在11月一度達五級強度後減弱，如今於萬那杜附近重新增強至一級，當局發布海事與沿岸警戒。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
       "rank": 8,
-      "title": "分析指厄爾尼諾現象是哈維爾異常增強關鍵",
-      "dek": "Nature World News報導指出，今年強烈的厄爾尼諾現象使風暴生成區域明顯偏東，是哈維爾在庫克群島海域異常增強的重要因素。",
-      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
+      "title": "前氣旋薇西爾罕見「重生」 斐濟氣象局稱屬特殊事件",
+      "dek": "斐濟氣象局證實薇西爾由消散後的殘留系統重新形成氣旋，氣象學上相當罕見，惟預測不會直接登陸島嶼。",
+      "url": "https://www.rnz.co.nz/news/pacific/2998156/ex-cyclone-reforms-in-the-pacific-a-rare-event-says-fiji-met-service"
     },
     {
       "rank": 9,
-      "title": "PAGASA：菲律賓今年底前仍可能再現颱風「湯瑪斯」",
-      "dek": "菲律賓大氣地球物理及天文服務署氣候學家表示，今年底前菲律賓責任區內可能再出現一個熱帶氣旋，若生成將命名為「湯瑪斯」，但目前尚無證據顯示其已形成。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "菲律賓大氣局：責任區外低壓系統發展機率低且正減弱",
+      "dek": "菲律賓大氣地理天文服務管理局表示，低壓區12a在責任區外且發展為熱帶低壓的機率不高，目前評估為減弱趨勢。",
+      "url": "https://x.com/gmanews/status/2129584553228656861"
     },
     {
       "rank": 10,
-      "title": "帝汶海熱帶低氣壓有中等機率發展，可能影響澳洲皮爾巴拉",
-      "dek": "氣象機構DTN報導，帝汶海附近一個熱帶低氣壓本月9日前後有中等機率發展為氣旋，路徑可能朝西澳皮爾巴拉礦區沿岸推進。",
-      "url": "https://apac.dtn.com/mining/australias-tropical-cyclone-risk-increasing-before-christmas/"
+      "title": "菲律賓大氣局預警降雨 示警部分地區洪患與坡地災害風險",
+      "dek": "菲律賓大氣地理天文服務管理局針對鄰近迪波洛格市的低壓系統發布降雨預警，並指年底前責任區內仍可能有一至兩個熱帶氣旋形成。",
+      "url": "https://www.manilatimes.net/2026/12/04/news/%20/pagasa-forecasts-rains-in-parts-of-ph-warns-of-possible-flooding-landslides/2483779"
     }
   ]
 }
