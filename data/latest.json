@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T01:05:00+08:00",
+  "generated_at": "2026-12-13T02:05:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布任何有效的海上或陸上颱風警報；台灣本島最近一次受颱風直接影響為十月下旬的颱風「薔琦」，全球熱帶氣旋焦點已轉向印度洋的強烈氣旋風暴卡尼。",
+  "alert_desc": "截至目前搜尋資料顯示，中央氣象署並未發布任何有效的海上或陸上颱風警報；台灣本島最近一次受颱風直接影響為10月下旬的颱風「薔琦」，全球熱帶氣旋焦點現已轉向印度洋罕見的「雙颱共舞」——氣旋卡尼與伯特蘭。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。搜尋結果顯示台灣及台中周邊並無任何活躍颱風或中央氣象署警報，12月通常也非侵台颱風高峰期，台中市目前亦無停班停課相關公告。"
+    "text": "目前無直接影響。台中近期（12月初起）僅受東北季風增強及鋒面影響，出現氣溫下降與局部降雨，並非颱風警報所致；搜尋亦未發現台中停班停課相關最新公告。"
   },
   "quick_links": [
     {
@@ -22,77 +22,75 @@
     }
   ],
   "headline": {
-    "title": "氣旋卡尼襲馬爾地夫　近150年首見",
-    "dek": "斯里蘭卡逾兩萬人受災，馬爾地夫宣布全國進入災難狀態；台灣目前無颱風威脅"
+    "title": "印度洋罕見「雙颱共舞」衝向赤道兩側　馬爾地夫近150年來首遭氣旋正面侵襲",
+    "dek": "卡尼氣旋橫掃馬爾地夫、伯特蘭在西南印度洋逼近巔峰強度之際，台灣氣象署目前未發布任何海上或陸上颱風警報"
   },
   "headline_body": [
-    "強烈氣旋風暴「卡尼」（Kaani）於12月11日清晨在馬爾地夫南部甘多鎮（Kadhdhoo）附近登陸，成為馬爾地夫氣象局有紀錄以來，近150年間首次有氣旋直接橫掃這個印度洋島國。馬爾地夫總統隨即宣布全國進入災難狀態，動員緊急資源應對這場史上罕見的天災。",
-    "這場風暴是本週印度洋地區最受矚目的天災事件。卡尼本月初在斯里蘭卡以南海域生成後迅速增強，先重創斯里蘭卡，再轉向西北朝馬爾地夫逼近，成為全球當前最具新聞重要性的活躍熱帶氣旋。",
-    "根據路透社引述斯里蘭卡災害管理中心的資料，全國14個行政區中，已有7758戶、共23713人受到卡尼帶來的強降雨及洪水、山崩威脅影響，其中約2400人已被撤離至42個臨時收容所。斯里蘭卡氣象局則表示，隨著風暴核心逐漸遠離該國，強降雨已開始減弱，但低地地區的洪水風險依然存在。",
-    "馬爾地夫氣象局指出，該國自1878年以來未曾有颱風或低壓系統直接經過國土，此次卡尼的逼近在氣候紀錄上極為罕見。印度氣象局（IMD）的路徑預報顯示，卡尼以每小時110至120公里的風速於12月11日上午登陸甘多鎮，預期將在12日減弱為低壓系統。馬爾地夫當局已下令全國停課並要求居民在家上班，同時關閉度假村的潛水、衝浪及出海行程，馬列國際機場與各地區機場也啟動緊急應變協議。",
-    "孟加拉氣象部門則表示，卡尼的路徑已轉向西北偏西，朝斯里蘭卡、馬爾地夫及阿拉伯海方向移動，孟加拉灣沿岸及該國港口不致面臨直接威脅，僅需應對降雨影響。",
-    "對台灣而言，目前並無任何活躍颱風構成威脅。綜合各方搜尋結果及氣象資料顯示，中央氣象署並未發布海上或陸上颱風警報，台灣本島最近一次受颱風直接影響是10月下旬的颱風「薔琦」（Champi）。氣象署長期統計顯示，10月至12月僅佔全年侵台颱風的一成四左右，12月歷來即為侵台颱風的空窗期。台中市政府目前也沒有發布停班停課相關公告。換言之，此次國際矚目的氣旋事件，對台灣並無直接影響，但仍提醒民眾留意冬季印度洋及西太平洋天氣系統的發展動態。"
+    "印度洋上出現一組罕見的「雙颱共舞」現象：強烈氣旋風暴卡尼（Kaani）本週橫越馬爾地夫，成為當地近150年來首度有氣旋系統直接登陸的紀錄；與此同時，強烈熱帶氣旋伯特蘭（Bertrand）則在南印度洋維持接近巔峰的強度，兩者分別位於赤道南北兩側、距離異常接近，吸引全球氣候科學家關注。環境媒體《Down To Earth》報導，伯特蘭在如此低緯度達到如此強度，在1982年有衛星觀測紀錄以來前所未見。",
+    "馬爾地夫總統穆伊祖（Mohamed Muizzu）已於馬列召開記者會，宣布全國進入災難狀態，為卡尼來襲做準備，《愛爾蘭新聞報》（Irish News）引述通訊社消息報導。馬爾地夫氣象局表示，上一次有氣旋系統直接橫越該國可追溯至1878年，使卡尼成為歷史性事件，《今日自由馬來西亞》（Free Malaysia Today）報導指出，風暴潮將是此次主要風險。據《太陽報》（The Sun，馬來西亞）報導，當局已下令學校停課、企業改採居家辦公，並對米姆（Meemu）至拉姆（Laamu）等中部環礁發布紅色警報。印度氣象局（IMD）預測，卡尼於12月11日上午在卡達杜（Kadhdhoo）附近登陸，持續風速每小時110至120公里、瞬間陣風可達130公里，登陸時風暴潮估計較天文潮高出1.5至2.5公尺，印度新聞網站Asianet Newsable引述該局資料報導。在撲向馬爾地夫之前，卡尼已為斯里蘭卡帶來強降雨並引發土石流；不同媒體對受災人數的統計出現落差，一篇報導引述23,713人受影響的數字，另有報導稱疏散人數逾4萬人，兩項數字來源不同，確切規模尚待官方進一步確認。",
+    "至於伯特蘭，其風速數據同樣因來源而異：法國氣象局（Météo-France）雷尼永分台透過Weathernews發布的公報，於12月9日估計其持續風速接近每小時205公里、陣風近285公里；但留尼旺當地法語媒體Newsmada 12月8日的報導則引述約175公里的風速，兩者數字不一，可能反映風暴持續增強的過程，應謹慎視為不同時間點的量測。該系統預計將持續行經開闊洋面，距離留尼旺約3,500公里，不致直接衝擊該島。",
+    "值得台灣讀者留意的是，上述兩個氣旋系統均遠在印度洋，與影響台灣的西北太平洋系統無關。截至目前搜尋資料顯示，中央氣象署並未對任何系統發布海上或陸上颱風警報；台灣上一個觸發警報的系統是10月下旬的颱風薔琦。本月初以來，台灣（包括台中）僅受東北季風增強及鋒面影響，出現氣溫下降與局部降雨，並非颱風所致，各地亦未見因此發布停班停課公告。菲律賓大氣地球物理及天文服務署（PAGASA）則於11月表示，不排除年底前仍有系統進入菲律賓責任區並增強為颱風的可能性，但截至目前尚無具體系統生成，後續動向仍待觀察。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "斯里蘭卡逾2.3萬人受災　2400人緊急撤離",
-      "dek": "斯里蘭卡災害管理中心證實，氣旋卡尼已造成14個行政區受災，逾2400人撤往42處收容所。",
-      "url": "https://www.thestar.com.my/news/world/2026/12/09/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated"
+      "title": "赤道兩側雙颱罕見同框　氣候科學家關注伯特蘭破紀錄強度",
+      "dek": "卡尼與伯特蘭分踞赤道南北、相距異常接近，科學家指伯特蘭在如此低緯度達到的強度為衛星觀測史上首見。",
+      "url": "https://www.downtoearth.org.in/climate-change/twin-cyclones-spinning-close-to-the-equator-intrigue-climate-scientists"
     },
     {
       "rank": 2,
-      "title": "馬爾地夫迎近150年首見氣旋",
-      "dek": "馬爾地夫氣象局指出，該國自1878年以來未曾有氣旋直接登陸，此次卡尼來襲極為罕見。",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/maldives-braces-for-first-cyclone-in-nearly-150-years"
-    },
-    {
-      "rank": 3,
-      "title": "馬爾地夫總統宣布全國進入災難狀態",
-      "dek": "隨著氣旋卡尼逼近甘多鎮，馬爾地夫總統宣布全國進入災難狀態，動員緊急應變資源。",
+      "title": "卡尼逼近　馬爾地夫總統宣布全國進入災難狀態",
+      "dek": "穆伊祖總統在馬列召開記者會，宣布因應氣旋來襲進入國家災難狀態。",
       "url": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
     },
     {
-      "rank": 4,
-      "title": "斯里蘭卡多地加強撤離行動",
-      "dek": "隨著卡尼外圍環流持續帶來強降雨，斯里蘭卡多個地區擴大撤離與收容安置作業。",
-      "url": "https://www.rustourismnews.com/2026/12/10/cyclone-kaani-forces-thousands-to-evacuate-across-sri-lanka/"
+      "rank": 3,
+      "title": "近150年首見　馬爾地夫戒備氣旋直接登陸",
+      "dek": "當地氣象局指出，上次有氣旋系統直接橫越該國可追溯至1878年，風暴潮為主要風險。",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/maldives-braces-for-first-cyclone-in-nearly-150-years"
     },
     {
-      "rank": 5,
-      "title": "馬爾地夫下令全國停課、改為居家辦公",
-      "dek": "馬爾地夫當局在氣旋逼近前宣布全國停課並要求居家辦公，度假村同步暫停水上活動。",
+      "rank": 4,
+      "title": "馬爾地夫停課、改居家辦公　應對罕見氣旋",
+      "dek": "當局下令學校停課並要求企業改採居家辦公，並對中部多個環礁發布紅色警報。",
       "url": "https://thesun.my/news/maldives-braces-for-rare-cyclone-shuts-schools-and-orders-work-from-home/"
     },
     {
-      "rank": 6,
-      "title": "馬爾地夫機場啟動緊急應變協議",
-      "dek": "馬列國際機場與地區機場啟動緊急協議，度假村也奉勸暫停潛水與出海行程。",
-      "url": "https://www.rustourismnews.com/2026/12/09/maldives-activates-airport-emergency-protocols-and-advises-resorts-to-suspend-excursions-as-cyclone-kaani-approaches/"
-    },
-    {
-      "rank": 7,
-      "title": "卡尼增強為強烈氣旋風暴　孟加拉示警強降雨",
-      "dek": "孟加拉氣象部門追蹤卡尼在西南孟加拉灣增強，預警區域將出現強降雨。",
-      "url": "https://thefinancialexpress.com.bd/national/cyclone-kaani-likely-to-intensify-into-severe-cyclonic-storm-met-office"
-    },
-    {
-      "rank": 8,
-      "title": "卡尼轉向遠離孟加拉　當局解除直接威脅",
-      "dek": "孟加拉氣象部門證實卡尼路徑轉向西北偏西，該國沿岸及港口不致面臨直接威脅。",
-      "url": "https://thefinancialexpress.com.bd/national/cyclone-kaani-moves-away-from-bangladesh"
-    },
-    {
-      "rank": 9,
-      "title": "印度氣象局：卡尼週五上午登陸馬爾地夫",
-      "dek": "印度氣象局預報卡尼將以時速110至120公里左右登陸甘多鎮附近，隨後減弱為低壓。",
+      "rank": 5,
+      "title": "印度氣象局：卡尼預計今晨橫越馬爾地夫",
+      "dek": "印度氣象局預測登陸時風速達每小時110至120公里，風暴潮較天文潮高出1.5至2.5公尺。",
       "url": "https://newsable.asianetnews.com/world/severe-cyclonic-storm-kaani-likely-to-cross-maldives-today-morning-articleshow-r4t774q"
     },
     {
+      "rank": 6,
+      "title": "卡尼登陸前重創斯里蘭卡　受災人數統計不一",
+      "dek": "不同媒體引述的受影響人數分別為23,713人與逾4萬人，確切規模仍待官方釐清。",
+      "url": "https://business-news-today.com/cyclone-kaani-affects-23713-people-in-sri-lanka-as-maldives-braces-for-severe-storm-with-130-kmph-gusts/"
+    },
+    {
+      "rank": 7,
+      "title": "「卡尼」名從何來　氣旋路徑罕見貼近赤道引關注",
+      "dek": "解析卡尼命名由來與其罕見的近赤道路徑，風速一度達每小時130公里威脅馬爾地夫。",
+      "url": "https://www.businesstoday.in/india/story/who-named-cyclone-kaani-the-maldivian-connection-as-130-kmph-winds-threaten-the-islands-572074-2026-12-09"
+    },
+    {
+      "rank": 8,
+      "title": "公報：伯特蘭維持接近巔峰強度　持續風速估逾每小時200公里",
+      "dek": "法國氣象局雷尼永分台公報估計風速接近205公里，與其他來源數據略有差異，預計強度將維持至12月14日。",
+      "url": "https://sea.weathernews.com/resources/202612/309"
+    },
+    {
+      "rank": 9,
+      "title": "伯特蘭升級為強烈熱帶氣旋",
+      "dek": "留尼旺當地媒體報導，伯特蘭已升級為強烈熱帶氣旋，當時風速約每小時175公里、陣風達250公里。",
+      "url": "https://newsmada.com/2026/12/08/cyclone-bertrand-se-mue-en-cti/"
+    },
+    {
       "rank": 10,
-      "title": "斯里蘭卡氣象局：最惡劣階段已過",
-      "dek": "斯里蘭卡氣象部門表示強降雨將隨風暴核心遠離而減弱，但低地洪水風險仍待觀察。",
-      "url": "https://www.newswire.lk/2026/12/10/is-the-worst-over-latest-update-on-cyclone-kaani/"
+      "title": "菲律賓氣象署：年底前仍可能再生成颱風",
+      "dek": "PAGASA表示持續監測是否有系統增強並進入菲律賓責任區，惟截至目前尚無具體系統成形。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     }
   ]
 }
