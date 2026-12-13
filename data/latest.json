@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T13:10:00+08:00",
+  "generated_at": "2026-12-13T14:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前並未發布海上或陸上颱風警報；印度洋的卡尼颱風已減弱，預計將於斯里蘭卡外海消散，柏特蘭颱風雖持續增強但路徑遠離陸地，對台灣均無直接影響。",
+  "alert_desc": "中央氣象署目前未針對台灣周邊海域或陸地發布任何颱風警報。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無任何颱風或熱帶氣旋直接影響台中，氣象署亦未發布海上或陸上颱風警報；台中地區天氣主要受東北季風影響，無停班停課疑慮。"
+    "text": "台中目前未受任何熱帶氣旋直接影響，近日天氣偏涼多雨屬東北季風與鋒面系統所致，並無停班停課公告。"
   },
   "quick_links": [
     {
@@ -22,76 +22,77 @@
     }
   ],
   "headline": {
-    "title": "台灣無颱風警報 印度洋卡尼颱風減弱將消散",
-    "dek": "中央氣象署未發布海上陸上颱風警報；首度直撲馬爾地夫的卡尼颱風今將於斯里蘭卡外海消散，柏特蘭颱風持續增強但無陸地受威脅。"
+    "title": "氣旋卡尼登陸馬爾地夫 台灣無警戒",
+    "dek": "印度洋氣旋卡尼寫下馬爾地夫近150年首次遭主要氣旋登陸的紀錄，但台灣仍處於颱風季離峰期，氣象署未發布任何警報。"
   },
   "headline_body": [
-    "中央氣象署13日表示，目前無任何颱風或熱帶氣旋直接影響台灣，海上及陸上颱風警報均未發布。台灣今年最近一次受颱風侵襲是10月的颱風「蝴蝶」（Champi），而根據氣象署資料，12月颱風登陸台灣的紀錄極為罕見，史上僅有2004年的南瑪都（Nanmadol）曾在12月登陸台灣。氣象署並指出，台灣當前天氣主要受東北季風影響，暫無停班停課疑慮。",
-    "目前全球熱帶氣旋活動的焦點集中在印度洋。據《The Wire》等媒體報導，被稱為1878年以來首度直接侵襲馬爾地夫的氣旋「卡尼」（Kaani），在本月11日左右掠過馬爾地夫後已逐漸減弱。根據引述美國聯合颱風警報中心（JTWC）編號「06B」資料的追蹤分析，卡尼預計將於13日（即當地時間今日）凌晨5時30分前，在斯里蘭卡以南海面完全消散。",
-    "卡尼來襲前，馬爾地夫總統已宣布全國進入災難狀態，並下令停課、發布紅色警戒；《The Wire》報導指出，馬爾地夫政府已向國際社會尋求財務援助，以因應暴潮對這個低窪島國造成的損失，暴潮也被視為此次風暴最大的威脅。另據business-news-today.com綜合報導，卡尼外圍環流為斯里蘭卡帶來豪雨，造成約2萬3700人受影響；斯里蘭卡去年稍早才經歷死傷慘重的氣旋「迪特瓦」（Ditwah）侵襲。",
-    "與此同時，西南印度洋的強烈熱帶氣旋「柏特蘭」（Bertrand）仍維持強勢。據引述法國氣象局（Météo-France）資料、由Weathernews於9日發布的公告，柏特蘭中心附近持續風速達每小時205公里（111節），陣風上看每小時285公里，預計將維持強烈氣旋強度至14日。氣象單位表示，柏特蘭雖持續移動，但將行經開闊海域，不會威脅馬達加斯加、留尼旺、模里西斯及馬約特等島嶼。法語媒體Newsmada於8日的報導也證實，未來五天內上述島嶼均未發布警報，但提醒該氣旋範圍緊密，強度可能快速變化。",
-    "南太平洋方面，11月創下南半球史上最強11月氣旋紀錄的「哈維爾」（Xavier），曾在本月初一度於斐濟、羅圖馬附近再度增強至一級強度，但近日已無新的通報，顯示其威力可能已減弱或消散。菲律賓大氣地球物理暨天文服務署（PAGASA）則預期，在強聖嬰現象影響下，菲律賓責任區年底前僅有一至兩個熱帶氣旋形成的低機率，目前區內並無活躍系統。"
+    "印度洋熱帶氣旋「卡尼」（Kaani）週五（12月11日）凌晨撲向馬爾地夫南部塔阿環礁（Thaa）與拉姆環礁（Laamu）之間的低窪島嶼，美聯社報導，這是該群島近150年來首度遭主要熱帶氣旋直接登陸。馬爾地夫氣象局警告強風豪雨將持續至當天下午，但截至週五上午，當局表示並未傳出重大損壞或人員傷亡。",
+    "這則消息之所以成為本週全球熱帶氣旋新聞的焦點，原因也在於台灣本身並未受到任何系統威脅。中央氣象署目前未對台灣周邊海域發布海上或陸上颱風警報，島上近日偏涼多雨的天氣，來自例行的東北季風與鋒面系統，與熱帶氣旋無關。12月正值台灣颱風季的離峰期，自10月下旬的颱風「璨樹」（Champi）之後，未再有系統直接影響台灣。",
+    "卡尼登陸前已重創斯里蘭卡。路透社報導指出，卡尼結合強勁季風雨，影響斯里蘭卡逾2.3萬人，截至12月10日已有超過2,400人疏散至42處收容所，當局並警告淹水與土石流風險仍在持續。印度全印廣播電台（All India Radio）引述氣象單位消息指出，馬爾地夫已有超過5,600人自脆弱島嶼撤離，卡尼在掠過群島後預料將迅速減弱，斯里蘭卡的降雨也隨風暴遠離而趨緩，但部分地區仍有大量民眾因積水而流離失所。印度氣象局另指出，孟加拉灣西南部與阿拉伯海東南部同時出現兩個氣旋系統，屬罕見的「雙氣旋」現象，漁業社群本週須留意強風與巨浪。",
+    "南太平洋方面，旅遊新聞網站Rus Tourism News與斐濟氣象局透過紐西蘭國家廣播電台（RNZ Pacific）轉述指出，已減弱的氣旋「澤維爾」（Xavier）殘餘環流罕見地重新組織，再度增強為一級熱帶氣旋，促使萬那杜氣象部門針對北部數省發布新一波海岸警報。澤維爾曾在11月中旬逼近庫克群島北部時達到近似五級的強度。聯合颱風警報中心（JTWC）12月3日的通報顯示，澤維爾當時位於斐濟蘇瓦西北偏北方約512浬處，中心氣壓約998百帕，持續往西南朝萬那杜方向移動。",
+    "至於西太平洋與菲律賓海域，菲律賓大氣地球物理暨天文服務署（PAGASA）上月表示，年底前「有可能」再有一個熱帶氣旋進入菲律賓責任區並命名為「Tomas」，但也強調不排除今年不再有新系統形成——目前仍屬未知數，而非既定事實。",
+    "中央氣象署對台灣的提醒維持一貫做法：即使全球多地氣旋活動頻繁，民眾仍應以氣象署正式發布的警報為準，而非國外新聞報導。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "卡尼颱風減弱 預計斯里蘭卡外海消散",
-      "dek": "創1878年來首度直撲馬爾地夫的卡尼颱風，據追蹤分析預計13日在海上完全消散。",
-      "url": "https://thewire.in/environment/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches"
+      "title": "氣旋卡尼登陸馬爾地夫 未傳重大災情",
+      "dek": "美聯社報導，卡尼成為近150年來首個直接登陸馬爾地夫的主要熱帶氣旋，當局表示截至週五上午未見重大損壞或傷亡。",
+      "url": "https://www.itv.com/news/2026-12-11/cyclone-kaani-makes-rare-landfall-in-the-maldives"
     },
     {
       "rank": 2,
-      "title": "馬爾地夫籲國際援助 應對卡尼颱風災損",
-      "dek": "據《The Wire》報導，馬爾地夫政府因應暴潮威脅，已向國際社會尋求財務援助。",
-      "url": "https://thewire.in/environment/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches"
+      "title": "馬爾地夫展開復原 迎1878年以來首次主要氣旋登陸",
+      "dek": "當局在卡尼登陸前已下令全國停課、居家辦公，島內航班與船運也持續受到影響。",
+      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
     },
     {
       "rank": 3,
-      "title": "卡尼颱風外圍環流 斯里蘭卡逾2萬人受影響",
-      "dek": "據business-news-today.com報導，卡尼颱風帶來豪雨，造成斯里蘭卡約2萬3700人受影響。",
-      "url": "https://business-news-today.com/cyclone-kaani-affects-23713-people-in-sri-lanka-as-maldives-braces-for-severe-storm-with-130-kmph-gusts/"
+      "title": "卡尼衝擊斯里蘭卡2.3萬人 逾2400人撤離",
+      "dek": "路透社報導，卡尼結合強勁季風雨重創斯里蘭卡，逾2,400人已撤往42處收容所，當局警告淹水與土石流風險持續。",
+      "url": "https://www.thestar.com.my/news/world/2026/12/09/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated"
     },
     {
       "rank": 4,
-      "title": "強烈氣旋柏特蘭持續增強 西南印度洋無陸地受威脅",
-      "dek": "據Weathernews引述法國氣象局資料，柏特蘭風速達每小時205公里，預計強度維持至14日。",
-      "url": "https://sea.weathernews.com/resources/202612/309"
+      "title": "卡尼預料明日減弱 馬爾地夫逾5600人撤離",
+      "dek": "印度全印廣播電台報導，卡尼掠過馬爾地夫後將迅速減弱，斯里蘭卡降雨趨緩，但仍有大量民眾因積水而流離失所。",
+      "url": "https://newsonair.gov.in/cyclone-kaani-to-weaken-by-tomorrow-over-5600-evacuated-in-maldives/"
     },
     {
       "rank": 5,
-      "title": "馬達加斯加及周邊島嶼 未因柏特蘭發布警報",
-      "dek": "法語媒體Newsmada報導，柏特蘭雖強勁但未直接威脅馬達加斯加與留尼旺等島嶼。",
-      "url": "https://newsmada.com/2026/12/08/cyclone-bertrand-se-mue-en-cti/"
+      "title": "印度洋赤道兩側同時出現雙氣旋系統",
+      "dek": "印度氣象局指出，氣旋卡尼與另一低壓系統同時在孟加拉灣與阿拉伯海發展，屬罕見現象，沿岸漁業社群本週須防強風巨浪。",
+      "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/"
     },
     {
       "rank": 6,
-      "title": "台灣目前無颱風威脅 氣象署未發布警報",
-      "dek": "氣象署資料顯示台灣無颱風直接影響，12月颱風登陸台灣歷史上極為罕見。",
-      "url": "https://www.cwa.gov.tw/Data/data_catalog/6-1-1.pdf"
-    },
-    {
-      "rank": 7,
-      "title": "南太平洋氣旋哈維爾威力消退 不再構成新威脅",
-      "dek": "據RUS Tourism News報導，哈維爾曾在斐濟近海一度增強，但近日已無新通報。",
+      "title": "熱帶氣旋澤維爾重新增強 萬那杜發布新海岸警報",
+      "dek": "已減弱的澤維爾殘餘環流罕見重組為一級氣旋，萬那杜氣象部門呼籲北部省份居民固定雜物並遠離空曠地帶與樹木。",
       "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
+      "rank": 7,
+      "title": "斐濟氣象局證實罕見氣旋「再生」現象",
+      "dek": "斐濟氣象局透過紐西蘭國家廣播電台表示，澤維爾由殘餘環流重新組織成形，此現象在區域紀錄中可能十年未見。",
+      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
+    },
+    {
       "rank": 8,
-      "title": "菲律賓氣象署：年底前熱帶氣旋生成機率偏低",
-      "dek": "據《GMA News》報導，PAGASA預期強聖嬰現象下菲律賓責任區年底前僅有一至兩個氣旋。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "聯合颱風警報中心發布熱帶氣旋澤維爾通報",
+      "dek": "JTWC指出，澤維爾當時位於斐濟蘇瓦西北偏北方約512浬處，中心氣壓約998百帕，持續朝萬那杜方向移動。",
+      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
     },
     {
       "rank": 9,
-      "title": "回顧哈維爾颱風 創南半球11月最強氣旋紀錄",
-      "dek": "據NatureWorldNews報導，哈維爾曾以五級強度侵襲庫克群島北部，與強聖嬰現象有關。",
-      "url": "https://www.natureworldnews.com/articles/73887/20261117/cyclone-xavier-strengthens-over-northern-cook-islands-el-nino-shifts-storm-zone-east.htm"
+      "title": "菲律賓氣象署：今年底前仍可能再生成一個颱風",
+      "dek": "PAGASA表示，年底前「有可能」再有一個熱帶氣旋進入菲律賓責任區、命名為「Tomas」，但也不排除不再形成新系統。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 10,
-      "title": "2026至2027南太平洋颱風季 預估活動偏多",
-      "dek": "據Noonsite引述紐西蘭氣象機構預測，本季將有7至11個命名氣旋，強聖嬰現象為主因。",
-      "url": "https://www.noonsite.com/news/weather-2026-2027-south-pacific-cyclone-season-forecast/"
+      "title": "回顧：颱風璨樹重創台灣 釀1死數百傷",
+      "dek": "半島電視台報導，璨樹（菲律賓命名Rosal）10月下旬襲台，造成1人死亡、逾500人受傷，是台灣迄今最近一次遭颱風直接侵襲。",
+      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     }
   ]
 }
