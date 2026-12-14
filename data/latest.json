@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T05:09:00+08:00",
+  "generated_at": "2026-12-15T06:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無颱風警報",
-  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報，西北太平洋近期並無熱帶氣旋活動，台灣持續處於典型冬季東北季風型態。",
+  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報，西北太平洋與台灣周邊海域並無熱帶氣旋活動，台灣持續處於東北季風型態。",
   "region_watch": {
     "region": "台中",
-    "text": "台中地區目前無受到熱帶氣旋直接影響，風雨平靜；該地最近一次受風災衝擊為2026年10月下旬的颱風璨樹（Champi）。"
+    "text": "台中地區目前未受任何熱帶氣旋直接影響，僅受東北季風影響，天氣溫和、無風雨威脅——目前無直接影響，也無停班停課情事。"
   },
   "quick_links": [
     {
@@ -22,76 +22,76 @@
     }
   ],
   "headline": {
-    "title": "南半球破紀錄雙颱共舞 馬爾地夫150年來首遭直撲 台灣本季無颱風威脅",
-    "dek": "熱帶氣旋貝特朗刷新南半球緯度紀錄，北半球姊妹氣旋卡尼重創馬爾地夫，而台灣中央氣象署表示目前並無任何颱風警報。"
+    "title": "印度洋罕見「雙颱」同時生成 馬爾地夫150年來首遭直撲；台灣本週無颱風威脅",
+    "dek": "當「卡尼」與「柏川德」在赤道兩側幾乎同步增強之際，台灣僅受東北季風影響，氣象署未發布任何颱風警報。"
   },
   "headline_body": [
-    "南印度洋的熱帶氣旋貝特朗（Bertrand）本月締造氣象紀錄，成為南半球有觀測紀錄以來緯度最北的強烈熱帶氣旋，而幾乎在同一時間，其北半球的「鏡像」氣旋卡尼（Kaani）直撲馬爾地夫，造成當地近150年來首次遭遇強烈氣旋登陸。儘管南亞與南太平洋風暴頻傳，台灣中央氣象署指出，西北太平洋目前並無任何熱帶氣旋活動，台灣本島也未發布海上或陸上颱風警報。",
-    "根據新聞網站NewsBytes與英國媒體Brit Brief報導，貝特朗巔峰強度達每小時205公里（約111節），生成位置估計僅距赤道約4.5度，專家指出，熱帶氣旋通常難以在如此接近赤道之處維持強烈旋轉，學界將此異常歸因於聖嬰現象帶來的海面異常增溫。美國氣象媒體AccuWeather進一步報導，貝特朗與形成於赤道北側、馬爾地夫/印度洋海域的氣旋卡尼幾乎同時生成，兩者環流相互牽引，促成彼此同步增強。東南亞氣象機構Weathernews的預報公報顯示，貝特朗在本週內持續維持近巔峰強度，陣風一度達154節，預計將逐漸轉向西南方向，在開闊海域減弱，全程未對陸地構成直接威脅。",
-    "在北半球，卡尼於12月11日直接登陸馬爾地夫，據旅遊新聞網站Rus Tourism News報導，當局自30座島嶼撤離約5,000名居民，總統穆伊祖（Mohamed Muizzu）隨即宣布全國進入緊急狀態。根據《Khaleej Times》報導，卡尼帶來強降雨與巨浪，政府緊急啟動撤離行動因應這場歷史性風暴。所幸據《Gulf News》報導，卡尼離開馬爾地夫後未傳出任何人員傷亡，僅部分島嶼出現財產損失，當地氣象局已將紅色警報降為白色。印度全印廣播電台（News On Air）報導，卡尼其後減弱為熱帶低氣壓，當局已開始分階段恢復國內航班、水上飛機與海上交通服務。",
-    "另一方面，南太平洋的熱帶氣旋哈維爾（Xavier）也出現罕見「重生」現象。據Rus Tourism News與新聞網站Archyde報導，原已減弱的哈維爾在萬那杜外海重新增強至一級颶風強度，斐濟氣象局證實其路徑將通過萬那杜與聖克魯斯群島之間，當地沿海發布強風警報，北部島嶼恐面臨局部淹水風險。",
-    "反觀台灣，自10月下旬颱風璨樹（Champi）造成一死、數百人受傷後，至今未再有熱帶氣旋威脅，目前已進入典型冬季鋒面型態，氣象署表示無任何颱風系統在列。"
+    "印度洋上周出現一場氣候學家形容為「罕見」的雙颱風事件：北印度洋的氣旋「卡尼」（Kaani）與西南印度洋的「柏川德」（Bertrand）幾乎同時在赤道附近生成並增強，其中卡尼更創下馬爾地夫近150年來首度遭強烈熱帶氣旋正面登陸的紀錄。與此同時，台灣目前並未受到任何熱帶氣旋威脅，中央氣象署也未發布海上或陸上颱風警報。",
+    "這起事件之所以受到關注，在於其罕見性而非對台灣的直接影響。根據《德干先驅報》（Deccan Herald）與印度環境媒體《Down To Earth》報導，卡尼與柏川德分別在赤道以北及以南幾乎同步形成，氣象學家指出這種配對模式在12月相當罕見，溫暖的洋面水溫可能是兩者得以同時增強的關鍵因素。卡尼是北印度洋2026年季風後季節的第四個氣旋系統，報導並引述預報機構說法，指出本月最後一週可能再生成第五個氣旋。",
+    "卡尼的直接衝擊發生在馬爾地夫。據阿聯酋媒體《Khaleej Times》報導，卡尼以接近每小時128至140公里的風速登陸馬爾地夫南部島嶼，帶來豪雨與海岸淹水，當局緊急撤離逾5600人，但未傳出重大災情；印度全國廣播電台（All India Radio）旗下News On Air則報導，隨著風暴減弱，馬爾地夫已逐步恢復先前暫停的航班。印度氣象局（IMD）進一步證實，卡尼殘留的低壓系統已在12日傍晚減弱為「顯著低壓區」，對印度本土不再發布豪雨警報；孟加拉氣象部門也已解除吉大港、科克斯巴扎、蒙格拉與帕亞拉等港口的警戒，確認該系統不再構成威脅。",
+    "南半球方面，據新聞網站NewsBytes報導，柏川德已成為南半球氣象紀錄上緯度最北的強烈熱帶氣旋。日本氣象企業Weathernews引述法國氣象局雷尼翁島觀測站資料指出，柏川德巔峰時中心氣壓低至936百帕，位於雷尼翁島東北方約3050公里的開闊洋面，預計自12月13日起逐漸減弱，雷尼翁島、科科斯群島與迪亞哥加西亞島均不受影響。",
+    "至於西太平洋——與台灣關係最直接的海域——菲律賓大氣地球物理暨天文局（PAGASA）透過《馬尼拉公報》表示，該國責任海域內目前並無低壓區或熱帶氣旋活動，民答那峨與維薩亞斯地區的零星降雨純粹來自季節性東北季風「阿米漢」（Amihan）。台灣方面，據《中央社》英文新聞網Focus Taiwan報導，氣象署預測西部地區氣溫將回升至攝氏30度，東北季風持續減弱，天氣轉為溫和，同樣未提及任何颱風動態。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "貝特朗颶風創紀錄 成南半球緯度最北強烈熱帶氣旋",
-      "dek": "氣象專家指出，聖嬰現象帶來的異常高溫與風場位置，使貝特朗得以在罕見低緯度海域維持強烈氣旋強度。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
-    },
-    {
-      "rank": 2,
-      "title": "氣旋貝特朗刷新南半球紀錄 逼近赤道僅約4.5度",
-      "dek": "專家表示，熱帶氣旋通常難以在如此接近赤道之處維持強烈旋轉，貝特朗的出現實屬異常。",
-      "url": "https://britbrief.co.uk/weather/records/cyclone-bertrand-sets-southern-hemisphere-record.html"
-    },
-    {
-      "rank": 3,
-      "title": "赤道兩側雙颱共舞 貝特朗與卡尼雙雙增強創紀錄",
-      "dek": "美國氣象媒體AccuWeather指出，貝特朗與北半球的氣旋卡尼幾乎同時生成於赤道兩側，彼此環流交互作用，促成雙雙增強。",
-      "url": "https://www.accuweather.com/en/hurricane/twin-cyclones-set-new-record-spinning-unusually-close-to-the-equator/1972366"
-    },
-    {
-      "rank": 4,
-      "title": "貝特朗維持巔峰強度 預測轉向西南海域逐漸減弱",
-      "dek": "東南亞氣象機構Weathernews報告指出，貝特朗持續以近巔峰強度活動，預料本週內逐漸減弱，且全程遠離陸地。",
-      "url": "https://sea.weathernews.com/resources/202612/309"
-    },
-    {
-      "rank": 5,
-      "title": "馬爾地夫展開災後重建 近150年來首度遭強烈氣旋登陸",
-      "dek": "氣旋卡尼12月11日直撲馬爾地夫，當局自30座島嶼撤離約5,000名居民，總統穆伊祖宣布全國進入緊急狀態。",
-      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
-    },
-    {
-      "rank": 6,
-      "title": "氣旋卡尼遠離馬爾地夫 未傳出人員傷亡",
-      "dek": "當地氣象局已將紅色警報降為白色，部分島嶼僅傳出財產損失，未有重大人員傷亡。",
-      "url": "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
-    },
-    {
-      "rank": 7,
-      "title": "卡尼減弱為低壓 馬爾地夫逐步恢復航班與海運",
-      "dek": "印度全印廣播電台報導，卡尼已減弱為熱帶低氣壓，當局正分階段恢復國內航班、水上飛機與海上交通服務。",
-      "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/"
-    },
-    {
-      "rank": 8,
-      "title": "馬爾地夫近150年來首遇氣旋侵襲 政府緊急撤離居民",
-      "dek": "《Khaleej Times》報導，卡尼帶來強降雨與巨浪，政府啟動緊急撤離行動因應這場歷史性風暴。",
+      "title": "150年來首遭直撲 氣旋「卡尼」登陸馬爾地夫",
+      "dek": "氣旋卡尼以接近每小時128至140公里的風速在馬爾地夫南部登陸，帶來豪雨與海岸淹水，當局緊急撤離，但未傳重大災情。報導指出，這是近150年來首度有強烈熱帶氣旋直接侵襲這個島國。",
       "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
+      "rank": 2,
+      "title": "「柏川德」創紀錄 成南半球緯度最北強烈熱帶氣旋",
+      "dek": "西南印度洋的氣旋柏川德在赤道以南不遠處生成並增強，創下南半球氣象紀錄中緯度最北強烈熱帶氣旋的新紀錄。截至12日，該系統仍維持強度，但遠離任何有人居住的陸地。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+    },
+    {
+      "rank": 3,
+      "title": "赤道附近罕見「雙颱」同轉 12月氣象異象引關注",
+      "dek": "卡尼與柏川德分別在赤道南北兩側幾乎同時生成，氣象學家稱此型態在12月極為罕見。報導並預告，北印度洋季風後季節可能在月底前再生成第五個氣旋。",
+      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+    },
+    {
+      "rank": 4,
+      "title": "雙颱逼近赤道 科學家關注暖海水助長同步增強",
+      "dek": "科學家檢視卡尼與柏川德罕見的近赤道雙颱配對現象，指出偏暖的海水可能是兩者得以同時增強的原因。卡尼並為北印度洋2026年季風後季節的第四個氣旋。",
+      "url": "https://www.downtoearth.org.in/climate-change/twin-cyclones-spinning-close-to-the-equator-intrigue-climate-scientists"
+    },
+    {
+      "rank": 5,
+      "title": "氣旋卡尼減弱 馬爾地夫逐步恢復航班",
+      "dek": "隨著卡尼登陸後逐漸減弱，馬爾地夫當局開始分階段恢復先前暫停的航班運作。報導指出，暴風來襲前已有逾5600人完成撤離。",
+      "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/"
+    },
+    {
+      "rank": 6,
+      "title": "卡尼轉向遠離孟加拉 當局解除港口警戒",
+      "dek": "孟加拉氣象部門表示，卡尼已轉向遠離該國海岸，不再構成威脅，吉大港、科克斯巴扎、蒙格拉與帕亞拉等港口的警戒隨即解除，儘管該系統當時預料將在外海繼續增強。",
+      "url": "https://thefinancialexpress.com.bd/national/cyclone-kaani-moves-away-from-bangladesh"
+    },
+    {
+      "rank": 7,
+      "title": "印度氣象局：卡尼殘留系統減弱為顯著低壓區",
+      "dek": "印度氣象局（IMD）證實，位於赤道附近的卡尼殘留低壓系統已於12日傍晚減弱為「顯著低壓區」，對印度本土不再發布豪雨警報，標誌這起風暴系統步入生命末期。",
+      "url": "https://newsonair.gov.in/depression-over-indian-ocean-arabian-sea-to-weaken-into-well-marked-low-pressure-area-by-evening-imd/"
+    },
+    {
+      "rank": 8,
+      "title": "氣旋柏川德預報：強度將自12月13日起減弱",
+      "dek": "日本氣象企業Weathernews引述法國氣象局雷尼翁島觀測站資料指出，柏川德巔峰時中心氣壓低至936百帕，位於雷尼翁島東北方約3050公里洋面，預計自13日起減弱，全程未接近有人居住陸地。",
+      "url": "https://sea.weathernews.com/resources/202612/307"
+    },
+    {
       "rank": 9,
-      "title": "氣旋哈維爾重新增強 萬那杜發布沿海警報",
-      "dek": "原已減弱的熱帶氣旋哈維爾在南太平洋再度增強至一級強度，萬那杜氣象當局針對沿岸海域發布強風警報。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "東北季風減弱 台灣回暖至30度 無颱風活動",
+      "dek": "中央社英文新聞網Focus Taiwan報導，中央氣象署預測隨季節性東北季風減弱，台灣西部地區氣溫將回升至攝氏30度，報導中未提及任何颱風動態，顯示台灣目前無熱帶氣旋威脅。",
+      "url": "https://focustaiwan.tw/society/202612120013"
     },
     {
       "rank": 10,
-      "title": "斐濟氣象局證實罕見氣旋「重生」現象",
-      "dek": "斐濟氣象局確認哈維爾罕見地重新形成熱帶氣旋，預計路徑通過萬那杜與聖克魯斯群島之間，恐為當地北部島嶼帶來強降雨與淹水風險。",
-      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
+      "title": "無低壓區無颱風 菲律賓降雨純屬季風「阿米漢」",
+      "dek": "菲律賓大氣地球物理暨天文局（PAGASA）表示，該國責任海域目前並無低壓區或熱帶氣旋活動，民答那峨與維薩亞斯近日的零星降雨單純來自季節性東北季風「阿米漢」，顯示與台灣密切相關的西太平洋海域目前平靜無虞。",
+      "url": "https://mb.com.ph/2026/12/12/amihan-easterlies-to-bring-rains-despite-absence-of-lpa-tropical-cyclonepagasa"
     }
   ]
 }
