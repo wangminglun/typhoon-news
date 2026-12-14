@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T22:09:00+08:00",
+  "generated_at": "2026-12-14T23:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署證實台灣目前無海上或陸上颱風警報生效；南北半球氣旋伯特蘭與卡尼刷新逼近赤道紀錄，馬爾地夫並宣布全國進入災難狀態，惟均不影響台灣。",
+  "alert_desc": "中央氣象署目前並未對台灣發布任何海上或陸上颱風警報；強烈氣旋卡尼本週在馬爾地夫造成150年來首見的重大風暴侵襲，惟不影響台灣。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。當地並無任何熱帶氣旋影響，亦無因風暴而生的風雨警報或停班停課措施，僅呈現冬季東北季風型態的氣溫變化。"
+    "text": "目前無直接影響。台中未受任何颱風系統影響，僅受東北季風影響氣溫偏低，中央氣象署近期僅發布大雨特報，並無海上或陸上颱風警報。"
   },
   "quick_links": [
     {
@@ -22,77 +22,77 @@
     }
   ],
   "headline": {
-    "title": "赤道罕見「雙颱共舞」締新猷 台灣本島目前無颱風威脅",
-    "dek": "南北半球氣旋伯特蘭與卡尼刷新逼近赤道紀錄，馬爾地夫宣布全國進入災難狀態；中央氣象署證實台灣目前無海上陸上颱風警報，天氣變化純屬東北季風效應。"
+    "title": "馬爾地夫150年首遭氣旋重創 台灣本周無颱風威脅",
+    "dek": "強烈氣旋卡尼（Kaani）本週在馬爾地夫掀起近一個半世紀以來最嚴重的風暴侵襲，印度洋與南太平洋熱帶氣旋活動同步升溫，而中央氣象署表示，台灣目前僅受東北季風影響，並未發布任何颱風警報。"
   },
   "headline_body": [
-    "根據中央氣象署（CWA）資料，截至12月14日，台灣並未受到任何颱風或熱帶氣旋直接威脅，島上目前也沒有任何海上或陸上颱風警報生效。這是自10月下旬颱風Champi遠離台灣以來，近兩個月來首度完全脫離颱風籠罩。",
-    "然而，在遙遠的南半球與印度洋，一場由異常強勢聖嬰現象推動的熱帶氣旋活動，正締造氣象史上罕見的紀錄，成為本週全球氣象界最受矚目的焦點——儘管這些系統全數遠在南半球與印度洋海域，對台灣沒有任何影響。",
-    "根據科技新聞網站NewsBytes 12月12日報導，熱帶氣旋「伯特蘭」（Bertrand）在西南印度洋一度逼近南緯4.8度，寫下南半球有紀錄以來最北的強烈熱帶氣旋紀錄。美國氣象媒體AccuWeather進一步指出，伯特蘭與同一時間在北半球活動的氣旋「卡尼」（Kaani）形成罕見的「雙颱」格局，卡尼逼近至北緯1.4度，追平2001年「畫眉」颱風創下的史上最接近赤道熱帶氣旋紀錄。",
-    "卡尼其後於12月11日在馬爾地夫南部環礁登陸，陣風時速達128公里，當地傳出局部淹水與屋頂損壞，但未有傷亡報告，《孟加拉金融快報》（The Financial Express）報導指出。愛爾蘭《Irish News》引述美聯社（PA/AP）報導，馬爾地夫總統穆伊祖在卡尼逼近前已宣布全國進入災難狀態，氣象單位同時對中部環礁發布紅色警戒，該警戒已在卡尼遠離後於週五下午解除為白色。",
-    "南太平洋同樣不平靜。據RUS Tourism News報導，一度減弱的氣旋「哈維爾」（Xavier）在斐濟羅圖馬島附近重新增強為一級氣旋，促使萬那杜氣象部門發布沿海強風警報。氣象業者DTN則警告，澳洲西北外海異常偏暖的海溫正助長多個熱帶低壓發展，聖誕節前澳洲周邊海域形成氣旋的風險正在升高。菲律賓氣象局PAGASA也表示，年底前菲律賓責任海域內仍可能出現一個命名為「湯瑪斯」的系統並增強為颱風，但該局引述的氣候學家也提醒，年底前也可能完全沒有新系統生成。",
-    "儘管全球熱帶氣旋動態罕見而頻繁，台灣本身天氣目前完全未受任何熱帶系統影響。中央社英文網《Focus Taiwan》12月12日報導，中央氣象署預測台灣西半部氣溫一度回升至30度，隨後東北風將減弱；本週稍早基隆、新北曾因東北季風增強發布大雨特報，但該波降雨純屬季節性冷氣團與東北季風交互作用，並非颱風所致。以台中為例，當地目前也沒有任何因颱風發布的風雨警報，更未傳出停班停課，僅呈現氣溫隨冷氣團通過而略降的典型冬季天氣型態。"
+    "強烈氣旋卡尼本週在馬爾地夫掀起約150年來首見的重大風暴侵襲，總統穆伊祖（Mohamed Muizzu）宣布全國進入災難狀態，數千名居民在風暴來臨前緊急撤離，為近期印度洋與南半球異常活躍的熱帶氣旋季揭開序幕。",
+    "從印度洋到南太平洋，多個熱帶氣旋系統本週同時活躍，唯獨西北太平洋及菲律賓周邊海域相對平靜。對台灣而言，這意味著儘管全球風暴消息不斷，本地目前並未受到任何颱風系統威脅。",
+    "據《Rust Tourism News》12月11日報導，卡尼直接登陸馬爾地夫南部與中部環礁，是該國約150年來首度遭遇重大氣旋直擊，政府隨即展開電力、供水與交通設施的搶修工作，初步評估未傳出死亡案例。《Newsofbahrain.com》報導指出，馬爾地夫國防軍在風暴來臨前自30座島嶼撤離約5000名居民。印度氣象局（IMD）透過《News On Air》表示，卡尼已於協調世界時12月11日清晨5時完成穿越馬爾地夫全境，預計12日減弱為低壓，先前因降落條件不安全而暫停運作的維蘭納國際機場也已逐步恢復航班。風暴離境後，《Gulf News》報導稱，馬爾地夫國家災害管理局表示未傳出人員傷亡，但部分島嶼出現屋頂掀飛與淹水災情，當局仍持續評估基礎設施損害。",
+    "與此同時，西南印度洋另有一強烈熱帶氣旋柏特蘭持續增強。法語媒體《NewsMada》報導，柏特蘭的持續風速已達每小時175公里、陣風可達250公里，氣象單位當時表示尚無計畫對馬達加斯加、留尼旺、模里西斯、羅德里格斯及馬約特發布警報。《Weathernews》報導則指出，柏特蘭以每小時205公里的最大持續風速逼近巔峰強度，預料將維持強烈熱帶氣旋等級至12月14日，但全程停留於開放海域。《NewsBytes》報導稱，柏特蘭因此創下南半球有紀錄以來緯度最北強烈熱帶氣旋的紀錄，對陸地暫無直接威脅。此外，全球災害預警系統（GDACS）將影響庫克群島的熱帶風暴「SEVEN-26」列為低度綠色警示，美國聯合颱風警報中心（JTWC）也持續追蹤印度洋上另一系統06B，印度氣象局同步發布公報。",
+    "至於菲律賓方面，菲律賓大氣地球物理暨天文服務署（PAGASA）氣候學家索利斯（Ana Liza Solis）日前曾表示，在強聖嬰現象影響下，年底前責任區內仍可能有一個本地命名為「多馬斯」的熱帶氣旋形成，但截至目前尚未出現相關跡象，該署持續例行監測。",
+    "對台灣而言，中央氣象署近期僅針對東北季風發布大雨特報，並未發布海上或陸上颱風警報，台中等地目前也未受任何颱風系統波及，僅因東北季風影響而氣溫偏低。隨著西北太平洋維持平靜，台灣短期內暫無颱風威脅之虞。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "熱帶氣旋「伯特蘭」創南半球最北緯度紀錄",
-      "dek": "氣旋伯特蘭在西南印度洋逼近赤道僅約4.8度，寫下南半球有紀錄以來最北的強烈熱帶氣旋紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "馬爾地夫啟動災後重建 150年來首遭強氣旋侵襲",
+      "dek": "據《Rust Tourism News》報導，氣旋卡尼侵襲馬爾地夫南部與中部環礁，政府已展開電力、供水與交通修復工作，初步評估未傳出死亡案例。",
+      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
     },
     {
       "rank": 2,
-      "title": "南北半球「雙颱」同步逼近赤道 刷新氣象紀錄",
-      "dek": "南半球氣旋伯特蘭與北半球氣旋卡尼同時逼近赤道，卡尼並追平2001年「畫眉」颱風創下的最接近赤道紀錄。",
-      "url": "https://www.accuweather.com/en/hurricane/twin-cyclones-set-new-record-spinning-unusually-close-to-the-equator/1972366"
+      "title": "卡尼減弱為低壓 馬爾地夫機場逐步恢復航班",
+      "dek": "印度氣象局（IMD）證實卡尼已於12月11日清晨完成穿越馬爾地夫全境，預計12日減弱為低壓，維蘭納國際機場陸續恢復先前暫停的航班。",
+      "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/"
     },
     {
       "rank": 3,
-      "title": "卡尼來襲前 馬爾地夫總統宣布全國進入災難狀態",
-      "dek": "馬爾地夫總統穆伊祖因氣旋卡尼逼近宣布全國災難狀態，氣象單位並對中部環礁發布紅色警戒。",
-      "url": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
+      "title": "卡尼來襲 馬爾地夫總統宣布全國進入災難狀態",
+      "dek": "據《Newsofbahrain.com》報導，總統穆伊祖（Mohamed Muizzu）宣布全國進入災難狀態，國防軍在風暴來臨前自30座島嶼撤離約5000名居民。",
+      "url": "https://www.newsofbahrain.com/en/article/maldives-declares-national-disaster-as-cyclone-hits-after-150-years"
     },
     {
       "rank": 4,
-      "title": "卡尼登陸馬爾地夫創罕例 未傳重大災情",
-      "dek": "氣旋卡尼以最高時速128公里登陸馬爾地夫南部環礁，造成局部淹水與屋頂損壞，但無人員傷亡報告。",
-      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
+      "title": "氣旋離境 馬爾地夫災管單位稱無人受傷",
+      "dek": "《Gulf News》報導，馬爾地夫國家災害管理局表示卡尼離境後未傳出人員傷亡，但部分島嶼出現屋頂掀飛與淹水災情，當局持續評估基礎設施損害。",
+      "url": "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
     },
     {
       "rank": 5,
-      "title": "「哈維爾」殘餘環流再度增強 萬那杜發布沿海警報",
-      "dek": "一度減弱的熱帶氣旋哈維爾在羅圖馬島附近重新組織成一級氣旋，促使萬那杜氣象部門對沿海水域發布強風警報。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "柏特蘭創紀錄 南半球史上緯度最北強烈氣旋",
+      "dek": "據《NewsBytes》報導，熱帶氣旋柏特蘭在赤道以南約500公里處生成，成為南半球有紀錄以來緯度最北的強烈熱帶氣旋，目前仍在開放海域、未威脅陸地。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 6,
-      "title": "聖誕節前夕 澳洲周邊海域熱帶氣旋風險升高",
-      "dek": "氣象業者DTN警告，澳洲西北外海異常偏暖的海溫正助長一群熱帶低壓發展，聖誕節前形成氣旋的機率上升。",
-      "url": "https://apac.dtn.com/mining/australias-tropical-cyclone-risk-increasing-before-christmas/"
+      "title": "柏特蘭增強為強烈熱帶氣旋 西南印度洋持續觀測",
+      "dek": "法語媒體《NewsMada》報導，柏特蘭增強為強烈熱帶氣旋，持續風速達每小時175公里、陣風250公里，氣象單位表示暫無計畫對周邊島嶼發布警報，但該系統體型小、強度易劇烈波動。",
+      "url": "https://newsmada.com/2026/12/08/cyclone-bertrand-se-mue-en-cti/"
     },
     {
       "rank": 7,
-      "title": "菲律賓氣象局：年底前責任海域內恐再增一颱",
-      "dek": "菲律賓大氣地球物理暨天文服務署表示，年底前可能有一個命名為「湯瑪斯」的系統進入責任海域並增強為颱風，但氣候學家提醒也可能完全不形成。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "柏特蘭逼近巔峰強度 預測維持強烈氣旋等級至12月14日",
+      "dek": "據《Weathernews》報導，柏特蘭在西南印度洋以每小時205公里的最大持續風速逼近巔峰，預期12日左右達到最強，並於開放海域維持強烈熱帶氣旋等級至12月14日。",
+      "url": "https://sea.weathernews.com/resources/202612/309"
     },
     {
       "rank": 8,
-      "title": "熱帶氣旋06B現蹤印度洋 位於迪亞哥加西亞島東北方",
-      "dek": "美國聯合颱風警報中心追蹤到熱帶氣旋06B在迪亞哥加西亞島東北方約777浬處移動，是印度洋近赤道異常活躍氣旋群的一員。",
-      "url": "https://www.defconlevel.com/alert/2026-12-08-joint-typhoon-warning-center-tropical-cyclone-06b"
-    },
-    {
-      "rank": 9,
-      "title": "GDACS對南太平洋氣旋「Seven-26」發布綠色警示",
-      "dek": "全球災害預警系統對庫克群島附近一個最大風速達每小時148公里的熱帶氣旋發布綠色警示，列為哈維爾之後南太平洋的另一觀察重點。",
+      "title": "南太平洋氣旋SEVEN-26 列GDACS綠色低度警示",
+      "dek": "全球災害預警系統（GDACS）將南太平洋熱帶風暴SEVEN-26列為低度綠色警示事件，最大風速每小時148公里，庫克群島被列為受影響地區、脆弱度評為中等。",
       "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
     },
     {
+      "rank": 9,
+      "title": "聯合颱風警報中心示警 06B號氣旋現蹤印度洋",
+      "dek": "美國聯合颱風警報中心（JTWC）指出，熱帶氣旋06B位於迪亞哥加西亞島東北方約777浬處，持續風速40節，並以每小時7節向西南西移動，印度氣象局同步發布追蹤公報。",
+      "url": "https://www.defconlevel.com/alert/2026-12-08-joint-typhoon-warning-center-tropical-cyclone-06b"
+    },
+    {
       "rank": 10,
-      "title": "台灣天氣展望：氣溫降雨均受東北季風主導 無颱風威脅",
-      "dek": "中央氣象署預測台灣西半部氣溫一度回升至30度後東北風將減弱，本週稍早基隆、新北曾發布大雨特報，目前無颱風警報，天氣變化皆屬季風型態。",
-      "url": "https://focustaiwan.tw/society/202612120013"
+      "title": "菲律賓氣象署：年底前仍可能有颱風「多馬斯」生成",
+      "dek": "菲律賓大氣地球物理暨天文服務署（PAGASA）氣候學家索利斯（Ana Liza Solis）表示，在強聖嬰現象下，年底前責任區內仍可能有本地命名為「多馬斯」的熱帶氣旋形成，但截至目前尚未出現相關跡象。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     }
   ]
 }
