@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:10:00+08:00",
+  "generated_at": "2026-12-15T15:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣發布海上颱風警報或陸上颱風警報，西北太平洋及台灣周邊海域並無活躍熱帶系統接近。",
+  "alert_desc": "中央氣象署目前未對台灣發布海上颱風警報或陸上颱風警報，台灣周邊海域並無活躍熱帶系統接近。",
   "region_watch": {
     "region": "台中",
-    "text": "台中目前未受任何颱風系統直接影響，僅受大陸冷氣團及東北季風影響氣溫偏低，未因熱帶氣旋發布停班停課措施。"
+    "text": "目前無直接影響：台中未受任何颱風系統直接影響，僅受大陸冷氣團及東北季風影響氣溫偏低，未因熱帶氣旋發布停班停課措施。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "印度洋雙颱破紀錄侵襲馬爾地夫 台灣目前無颱風威脅",
-    "dek": "馬爾地夫經歷逾百年來首見的氣旋直接登陸，南半球同時出現史上緯度最北的強烈熱帶氣旋，而台灣本週僅受東北季風影響，中央氣象署未發布任何颱風警報。"
+    "title": "赤道南北「雙颱共舞」 馬爾地夫近一百五十年來首遭氣旋正面侵襲",
+    "dek": "印度洋上凱安尼與伯特蘭氣旋罕見地在赤道兩側同時增強之際，台灣本週仍由大陸冷氣團主導天氣，未見任何熱帶系統威脅。"
   },
   "headline_body": [
-    "截至12月15日，西北太平洋尚無活躍的颱風或熱帶氣旋，台灣與菲律賓均未面臨任何熱帶氣旋威脅。然而在地球的另一端，南半球與北印度洋近日接連出現罕見的氣象事件，成為本週全球熱帶氣旋新聞的焦點。",
-    "根據旅遊新聞網站Rus Tourism News報導，熱帶氣旋「卡尼」（Kaani）於12月11日在馬爾地夫南部環礁登陸，是該國自1878年以來首次遭遇重大氣旋直接侵襲。馬爾地夫總統穆伊祖（Mohamed Muizzu）宣布國家進入災難狀態，約30個島嶼、超過5000名居民被疏散至避難所。印度官方廣播機構All India Radio報導指出，卡尼橫掃馬爾地夫後持續帶來強降雨，先前暫停的航班已逐步恢復，但國內航班、水上飛機與海上交通服務仍受到一定程度影響。所幸截至目前未傳出重大傷亡或嚴重災損。",
-    "與卡尼幾乎同時發展的，是南半球的強烈熱帶氣旋「伯特蘭」（Bertrand）。據科技新聞網站NewsBytes報導，伯特蘭以異常接近赤道的路徑增強，12日時距赤道僅500多公里，創下南半球有紀錄以來緯度最北強烈熱帶氣旋的紀錄。印度媒體Deccan Herald報導，氣象學家指出卡尼與伯特蘭的環流一度相互牽引、彼此增強，此一跨赤道現象極為罕見，受到科學界密切關注，但並未形成實際跨越赤道的風暴路徑。日本氣象資訊網站Weathernews的公報顯示，伯特蘭一度達到111節（時速205公里）的巔峰強度，預期自12日前後開始減弱，並持續遠離陸地、朝西南方向移動於開闊洋面，全程未對任何有人居住地區構成威脅。",
-    "在南太平洋，根據Rus Tourism News報導，熱帶氣旋「哈維爾」（Xavier）於12月4日重新增強為第一級氣旋，萬那杜氣象與地質災害部（VMGD）隨即對全國沿海水域發布海上及強風警報，該國北部托爾巴、彭納瑪與桑馬等省份一度被列為潛在淹水風險區。此外，全球災害預警與協調系統（GDACS）於12月11日對南太平洋庫克群島發布一則最高持續風速148公里的綠色（輕微）警示，但未見庫克群島氣象單位發布進一步官方公報確認。",
-    "反觀台灣，根據中央社英文新聞網Focus Taiwan報導，12日西部氣溫一度回升至攝氏30度，顯示當時影響台灣的僅是逐漸減弱的東北季風，與任何熱帶氣旋無關。NOWnews報導則指出，受大陸冷氣團南下影響，14日夜間至15日北部低溫跌破攝氏10度，中南部亦低於14度，新北富貴角15日白天最低溫錄得12.7度，但這同樣屬於典型冬季冷鋒與輻射冷卻天氣，與颱風無涉，下一波東北季風預計17、18日再度增強。台中及全台目前均無因熱帶氣旋導致的風雨或停班停課情形。另據菲律賓媒體The Tribune報導，菲律賓大氣地球物理暨天文服務署（PAGASA）氣候學家索利斯（Ana Liza Solis）曾於11月表示，年底前菲律賓責任海域仍可能迎來一個預先命名為「Tomas」的熱帶氣旋，但截至目前尚無跡象顯示其已經形成。"
+    "印度洋上演了一場氣象學家形容為數十年難得一見的奇觀：兩個熱帶氣旋在赤道兩側幾乎同步成形增強，其中一個更為馬爾地夫帶來近一個半世紀以來首次的氣旋正面侵襲。與此同時，太平洋這一端的台灣，本週的天氣劇本則單純得多——主導因素是大陸冷氣團與東北季風，而非任何逼近的颱風。",
+    "這起「雙颱」事件的焦點是氣旋凱安尼（Kaani）。根據《Khaleej Times》報導，凱安尼本月稍早直接橫掃馬爾地夫南部環礁，最大陣風達每小時一百二十八公里，並帶來豪雨與沿海淹水，當地總統穆伊祖（Mohamed Muizzu）隨即宣布全國進入災難狀態。《Irish News》援引英國新聞社（PA）報導指出，在氣旋逼近前，當局已緊急疏散約三十座小島、近五千名居民。儘管登陸規模罕見，《The Financial Express》的後續報導稱，初步勘災並未發現重大結構性損害，但評估工作仍在進行中。氣旋外圍環流加上東北季風共伴效應，也重創了鄰近的斯里蘭卡。據《The Star》與PK Revenue綜合當地災害管理中心的通報，截至本月十三日，已有逾九萬人受災、一人罹難、十人受傷，並有超過一千三百棟房屋受損，波及二十餘個行政區。",
+    "真正讓科學界矚目的，則是赤道以南的氣旋伯特蘭（Bertrand）。《NewsBytes》報導，伯特蘭在異常靠近赤道的海域生成，最終成為南半球有紀錄以來緯度最北的強烈熱帶氣旋，巔峰強度達到每小時約兩百零五公里的持續風速，陣風更攀升至每小時二百八十五公里，但幸運的是其路徑始終停留在開闊洋面，未對陸地構成威脅。《Deccan Herald》與《Down To Earth》均指出，凱安尼與伯特蘭幾乎同時在赤道兩側生成，是極為罕見的現象，而此次事件恰逢預報機構所稱自一九五零年以來最強的一次聖嬰現象，也讓氣候科學家格外關注其成因。",
+    "至於台灣與菲律賓方向，目前並無任何系統構成威脅。台灣上一次遭颱風直接侵襲，是去年十月下旬的強颱「浣熊」（Champi），據《半島電視台》報導，該颱風造成一人死亡、逾三百五十人受傷，約二十八萬戶停電，並導致大量航班取消，此後至今未再有颱風襲台。菲律賓氣象機構PAGASA則依據《Daily Tribune》與《GMA News》報導，預估在強聖嬰影響下，今年底前菲律賓責任海域內仍可能有一至兩個熱帶氣旋生成或進入，其中一個暫定命名為「Tomas」，但截至目前尚未實際形成。中央氣象署目前並未發布海上或陸上颱風警報，台中地區亦不受任何熱帶系統影響。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "馬爾地夫遭逢1878年以來首次重大氣旋登陸 展開災後復原",
-      "dek": "熱帶氣旋卡尼12月11日登陸馬爾地夫南部環礁，逾5000名居民疏散，總統宣布進入國家災難狀態，但未傳出重大傷亡。",
-      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
+      "title": "馬爾地夫遭遇近一百五十年來首個登陸氣旋",
+      "dek": "《Khaleej Times》報導，氣旋凱安尼直撲馬爾地夫南部環礁，陣風達每小時一百二十八公里，總統穆伊祖宣布全國進入災難狀態。",
+      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years?amp=1"
     },
     {
       "rank": 2,
-      "title": "卡尼橫掃馬爾地夫 強降雨恐持續",
-      "dek": "印度官方廣播機構報導卡尼已穿越馬爾地夫並持續降下豪雨，航班服務正逐步恢復正常。",
-      "url": "https://newsonair.gov.in/cyclone-kaani-crosses-maldives-heavy-rain-likely-to-continue/"
+      "title": "凱安尼登陸馬爾地夫 初步勘災未見重大損害",
+      "dek": "《The Financial Express》後續報導指出，儘管此次登陸歷史罕見，但災後初步評估並未發現明顯結構性破壞，相關勘查仍在持續進行。",
+      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
     },
     {
       "rank": 3,
-      "title": "伯特蘭創下南半球緯度最北強烈熱帶氣旋紀錄",
-      "dek": "熱帶氣旋伯特蘭在距赤道僅500餘公里處增強至強烈等級，刷新南半球觀測紀錄，但全程遠離陸地未造成災損。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "凱安尼逼近前 馬爾地夫總統宣布進入災難狀態",
+      "dek": "《Irish News》援引英國新聞社報導，當局在氣旋來襲前疏散約三十座島嶼、近五千名居民，以因應這場強烈氣旋的威脅。",
+      "url": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
     },
     {
       "rank": 4,
-      "title": "赤道兩側雙颱共轉 罕見十二月氣象奇觀",
-      "dek": "氣象學家指出卡尼與伯特蘭的環流一度相互牽動、彼此增強，形成印度洋罕見的跨赤道氣旋互動現象。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "凱安尼外圍環流重創斯里蘭卡 逾九萬人受影響",
+      "dek": "根據《The Star》與PK Revenue綜合斯里蘭卡災害管理中心資料，截至十三日已有逾九萬人受災、一人死亡、逾一千三百棟房屋受損。",
+      "url": "https://pkrevenue.com/cyclone-kaani-affects-90000-people-sri-lanka/"
     },
     {
       "rank": 5,
-      "title": "強烈熱帶氣旋伯特蘭維持接近巔峰強度 持續行經西南印度洋",
-      "dek": "氣象公報顯示伯特蘭風速一度達時速205公里，預計自12月13日起逐漸減弱，全程遠離有人居住陸地。",
-      "url": "https://sea.weathernews.com/resources/202612/307"
+      "title": "伯特蘭創紀錄 成南半球緯度最北強烈熱帶氣旋",
+      "dek": "《NewsBytes》報導，氣旋伯特蘭在異常靠近赤道處生成，巔峰風速逼近每小時二百零五公里，但始終停留於開闊洋面未侵擾陸地。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 6,
-      "title": "熱帶氣旋哈維爾重新增強 萬那杜發布新一波沿海警報",
-      "dek": "哈維爾重新增強為第一級氣旋後，萬那杜氣象單位對全國沿海水域發布海上與強風警報。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "赤道兩側雙颱同步生成 氣象界罕見一幕",
+      "dek": "《Deccan Herald》指出，凱安尼與伯特蘭分居赤道南北同時增強，適逢預報機構所稱自一九五零年以來最強聖嬰現象。",
+      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
     },
     {
       "rank": 7,
-      "title": "GDACS對庫克群島發布熱帶氣旋「Seven-26」綠色警示",
-      "dek": "全球災害預警系統對影響庫克群島的一個熱帶氣旋系統發布最低等級的綠色警示，最大風速達每小時148公里。",
-      "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
+      "title": "近赤道雙颱現象引起氣候科學家高度關注",
+      "dek": "《Down To Earth》報導，十二月出現如此接近赤道的雙氣旋同步生成極為罕見，科學家正密切研究其成因與氣候意涵。",
+      "url": "https://www.downtoearth.org.in/natural-disasters/twin-cyclones-spinning-close-to-the-equator-intrigue-climate-scientists"
     },
     {
       "rank": 8,
-      "title": "東北季風減弱 台灣氣溫回升 無颱風活動",
-      "dek": "中央社報導西部氣溫一度回升至攝氏30度，顯示近日影響台灣的天氣型態純屬季節性東北季風，與熱帶氣旋無關。",
-      "url": "https://focustaiwan.tw/society/202612120013"
+      "title": "PAGASA：年底前菲律賓海域仍可能再生颱風",
+      "dek": "《Daily Tribune》報導，菲律賓氣象機構表示責任海域內或再有一個暫定命名「Tomas」的熱帶氣旋生成，惟截至目前尚未成形。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 9,
-      "title": "大陸冷氣團來襲 北台灣低溫逼近10度 與颱風無關",
-      "dek": "中央氣象署預報員表示，14日至15日的低溫是大陸冷氣團南下及輻射冷卻所致，屬典型冬季天氣，下一波東北季風預計17、18日增強。",
-      "url": "https://www.nownews.com/news/6764942"
+      "title": "PAGASA：年底前最多四個熱帶氣旋恐進入菲律賓海域",
+      "dek": "《GMA News》報導，菲律賓氣象機構季度展望預估十二月恐有一至兩個熱帶氣旋生成或進入，強聖嬰現象預料將壓抑整體活動。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
     },
     {
       "rank": 10,
-      "title": "菲律賓氣象署：年底前菲律賓責任海域仍可能出現一個熱帶氣旋",
-      "dek": "菲律賓大氣地球物理暨天文服務署氣候學家表示，年底前責任海域可能再迎來一個預先命名為「Tomas」的熱帶氣旋，但截至目前尚未形成。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "回顧浣熊颱風襲台 一人罹難數百人受傷",
+      "dek": "《半島電視台》報導，強颱浣熊去年十月下旬襲台，造成一人死亡、逾三百五十人受傷，約二十八萬戶停電，迄今仍是台灣最近一次遭颱風直接侵襲的紀錄。",
+      "url": "https://www.aljazeera.com/amp/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     }
   ]
 }
