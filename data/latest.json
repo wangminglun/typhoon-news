@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T19:12:00+08:00",
+  "generated_at": "2026-12-15T20:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "根據中央氣象署（CWA）資料，目前並未對台灣發布海上颱風警報或陸上颱風警報；西太平洋海域目前沒有任何活躍颱風或熱帶風暴系統。",
+  "alert_desc": "根據中央氣象署（CWA）資料，目前並未對台灣發布海上颱風警報或陸上颱風警報；西北太平洋海域目前沒有任何活躍颱風或熱帶風暴系統。全球氣旋活動目前集中於南半球與印度洋海域。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無任何颱風系統直接影響台中；本週台中僅受東北季風／冷氣團影響，有零星降雨、氣溫下降，但非因颱風而停班停課。"
+    "text": "目前無任何颱風系統直接影響台中。南半球印度洋雖有氣旋活動頻繁，但距離台灣甚遠，台中本週無因颱風而起的風雨或停班停課。"
   },
   "quick_links": [
     {
@@ -22,76 +22,77 @@
     }
   ],
   "headline": {
-    "title": "颱風季趨於平靜：西太平洋目前無活躍颱風，台灣轉受東北季風冷空氣影響",
-    "dek": "中央氣象署（CWA）證實，目前並無颱風系統影響台灣，近期天氣變化主要來自兩波大陸冷氣團，而非熱帶氣旋。"
+    "title": "颱風季對台灣暫無威脅 南半球「孿生氣旋」卡尼重創馬爾地夫",
+    "dek": "西北太平洋今冬平靜無波，但印度洋上一對跨赤道生成的罕見氣旋，讓馬爾地夫遭遇近150年來首次重大氣旋直撲"
   },
   "headline_body": [
-    "截至12月15日，西太平洋及台灣周邊海域並無任何活躍颱風或熱帶風暴，今年的颱風季已進入年末最沉寂的階段。根據中央氣象署（CWA）資料，目前牽動台灣天氣的是兩波南下的大陸冷氣團，而非熱帶氣旋——根據中央社（Focus Taiwan）12月13日報導，這兩波冷空氣將為北部與中部地區帶來間歇性降雨，氣溫最低恐降至攝氏14度左右，性質上屬於冬季季風型天氣，與颱風無關。",
-    "這波平靜期，是在台灣經歷今年最後一次颱風侵襲之後出現的。根據半島電視台（Al Jazeera）及多家國際媒體報導，颱風燦樹（Typhoon Champi）於10月下旬掠過台灣東北部外海，雖未直接登陸，仍造成一人死亡、約三百五十至五百人受傷，逾十萬戶停電。《Khaleej Times》與菲律賓《Inquirer.net》報導指出，台灣政府在燦樹逼近前宣布全台停班停課，並取消數百架國內外航班；英國《IBTimes UK》則指出，隨著風勢增強，區域內取消航班總數一度突破一千架次。馬來西亞《Business Today》與Watchers.news的後續報導顯示，災後清理與復原工作在接下來數日持續進行。",
-    "燦樹之後，區域內僅有一個系統受到追蹤。根據菲律賓GMA新聞網報導，颱風珊美莉（國際命名琴佩卡，Cempaka）於11月中旬進入並隨即離開菲律賓大氣地球物理和天文服務管理局（PAGASA）責任區，全程未登陸，也未對菲律賓或台灣造成直接影響，成為燦樹之後唯一被追蹤的熱帶氣旋。",
-    "展望年底，PAGASA尚未完全排除再有颱風生成的可能。該機構曾表示，2026年結束前或許還會有一至兩個系統進入責任區，其中下一個若成形將依序命名為「陶瑪斯」（Tomas）；另有季節性展望指出，年底前最多可能有四個熱帶氣旋系統進入責任區。然而截至目前，這些僅屬機率性預測，PAGASA並未確認任何系統已經形成或逼近。氣象學界普遍認為，12月本就是西北太平洋颱風季最平靜的月份之一，當前無颱風的狀態與歷史型態相符。",
-    "對台中民眾而言，本週天氣變化同樣來自東北季風而非颱風：氣象單位預期將有零星降雨與氣溫下降，但不會有因颱風而起的停班停課。"
+    "台灣周邊海域與整個西北太平洋目前沒有任何颱風生成或逼近的跡象，中央氣象署轄區持續維持風平浪靜的冬季型態。然而在地球的另一端，南半球與印度洋海域卻正上演一場氣象學家形容為「十年罕見」的天氣奇觀。",
+    "隨著今年聖嬰現象達到自1950年以來最強程度，印度洋上出現了罕見的跨赤道「孿生氣旋」：北半球的「卡尼」（Kaani）以逆時針方向旋轉，南半球的「伯特蘭」（Bertrand）則以順時針方向旋轉，兩者相距僅約1200公里同時發展。據《德干紀事報》（Deccan Herald）報導，氣象學家指出，這種配置在十二月極為罕見，並與本季異常強勁的聖嬰狀態直接相關。",
+    "其中卡尼在12月11日清晨以最高時速128公里的強風，直撲馬爾地夫南部環礁，據《海灣時報》（Khaleej Times）報導，這是該群島自1878年以來首次遭受重大熱帶氣旋正面侵襲。馬爾地夫國防部隊事前已自30個島嶼疏散約5000名居民。據引述美聯社與法新社電訊的《Rus Tourism News》報導，馬爾地夫總統穆伊茲（Mohamed Muizzu）隨後宣布全國進入災難狀態，塔阿環礁等地多處民宅屋頂受損，但官方強調沒有人員傷亡，警報也已由紅色降為白色。《海灣新聞報》（Gulf News）的後續報導證實，目前主要困擾是島際航班與渡輪交通持續受阻，印度氣象局預期系統將在12日前減弱為低壓。",
+    "與此同時，伯特蘭在遠離陸地的開闊洋面持續增強，據《NewsBytes》報導，其在逼近赤道的異常低緯度一度達到強烈氣旋等級，成為南半球紀錄上緯度最北的重大熱帶氣旋，所幸其路徑全程未接近任何陸地。世界氣象組織（WMO）留尼旺島區域專業氣象中心先前曾預報，本季西南印度洋整體氣旋活動將因強聖嬰年而偏弱，但同時警告即使總數偏少，仍可能出現如伯特蘭這般的高強度個案。",
+    "此外，南太平洋萬那杜外海的熱帶氣旋「哈維爾」殘餘雲系重新增強，澳洲北部帝汶海與金伯利沿岸也因海溫異常偏暖而有「氣旋群」醞釀跡象，顯示南半球2026-27氣旋季正逐步進入活躍期。",
+    "反觀台灣，今年10月下旬掠過東北角的颱風燦樹仍是最近一次颱風侵襲紀錄，造成一死、逾500人受傷。據《半島電視台》報導，該颱風當時最近僅距岸約1公里但未完全登陸。目前台灣已進入冬季乾季，氣象署未發布任何颱風警報，台中地區也無任何直接風雨影響。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "中央社：兩波冷氣團南下，北部中部轉雨轉涼",
-      "dek": "根據中央社（Focus Taiwan）報導，中央氣象署預測兩波冷氣團將為台灣北部與中部地區帶來降雨與降溫，目前無熱帶氣旋威脅。",
-      "url": "https://focustaiwan.tw/society/202612130011"
+      "title": "馬爾地夫近150年來首遭氣旋直撲",
+      "dek": "卡尼氣旋以時速128公里強風登陸馬爾地夫南部環礁，當局提前疏散約5000名居民。",
+      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
       "rank": 2,
-      "title": "颱風珊美莉（國際命名琴佩卡）悄然離開菲律賓責任區，未登陸即消散",
-      "dek": "根據菲律賓GMA新聞網報導，颱風珊美莉（Cempaka）於11月中旬進出PAGASA責任區，未造成登陸或重大影響，是近期最後一個受追蹤的熱帶氣旋系統。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1008861/typhoon-samuel-exits-par-pagasa/story/"
+      "title": "馬爾地夫啟動災後復原 總統宣布全國進入災難狀態",
+      "dek": "卡尼減弱前，馬爾地夫總統穆伊茲宣布全國進入災難狀態，塔阿環礁多處民宅屋頂受損，但無人傷亡。",
+      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
     },
     {
       "rank": 3,
-      "title": "PAGASA：年底前仍可能有颱風生成，將命名為「陶瑪斯」",
-      "dek": "根據菲律賓Tribune.net.ph報導，PAGASA表示不排除在2026年底前再有一至兩個熱帶氣旋系統進入責任區，但截至目前尚無系統成形。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "罕見氣旋遠離馬爾地夫 無人傷亡但航班船運仍受阻",
+      "dek": "卡尼減弱北移後，馬爾地夫確認無人傷亡，惟島際航班與渡輪交通仍持續受到干擾。",
+      "url": "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
     },
     {
       "rank": 4,
-      "title": "PAGASA季節展望：年底前最多可能有四個熱帶氣旋進入責任區",
-      "dek": "根據GMA新聞網報導，PAGASA的季節預測顯示，2026年底前最多可能有四個熱帶氣旋系統進入菲律賓責任區，但此屬機率性展望，並非已確認的實際系統。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "伯特蘭刷新紀錄 成南半球緯度最北強烈熱帶氣旋",
+      "dek": "在留尼旺島東北方約3500公里洋面生成的伯特蘭，於罕見低緯度增強為強烈氣旋，隨後在開闊洋面減弱。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 5,
-      "title": "強颱燦樹來襲：逾千航班取消，台灣嚴防「極端降雨」",
-      "dek": "根據英國《IBTimes UK》報導，颱風燦樹增強期間，東亞地區累計取消航班超過一千架次，氣象單位並警告將出現極端降雨。",
-      "url": "https://www.ibtimes.co.uk/typhoon-champi-taiwan-east-asia-travel-disruption-1827570"
+      "title": "卡尼與伯特蘭跨赤道同生 罕見「孿生氣旋」現象引關注",
+      "dek": "氣象學家指出，兩個氣旋分別在赤道南北僅相距約1200公里同時生成，是強聖嬰年下極為罕見的十二月天氣事件。",
+      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
     },
     {
       "rank": 6,
-      "title": "颱風燦樹侵襲台灣，釀一死數百人受傷",
-      "dek": "根據半島電視台（Al Jazeera）報導，颱風燦樹掠過台灣東北部外海，造成一人死亡、約三百五十至五百人受傷，並導致逾十萬戶停電。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "「哈維爾」殘餘雲系再增強 萬那杜發布沿海警報",
+      "dek": "曾逼近五級強度的熱帶氣旋哈維爾殘餘重新增強為一級氣旋，萬那杜氣象與地質災害部門對沿岸海域發布強風警報。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
       "rank": 7,
-      "title": "燦樹來襲前夕，台灣宣布停班停課、取消669架國際航班",
-      "dek": "根據《Khaleej Times》報導，台灣在颱風燦樹逼近前宣布全台停止上班上課及部分交通運輸，並取消數百架國內外航班。",
-      "url": "https://khaleejtimes.com/world/asia/taiwan-shut-down-typhoon-champi-flights-cancelled-oct-23-2026"
+      "title": "澳洲北部外海醞釀「氣旋群」 帝汶海及金伯利沿岸受關注",
+      "dek": "澳洲氣象局警告帝汶海及金伯利海岸外海海溫異常偏高，未來一週恐有兩個熱帶低壓發展為氣旋。",
+      "url": "https://apac.dtn.com/mining/two-tropical-cyclones-could-form-near-australia-next-week/"
     },
     {
       "rank": 8,
-      "title": "燦樹逼近，台灣全面停擺",
-      "dek": "根據菲律賓《Inquirer.net》報導，台灣政府在颱風燦樹來襲前採取全面停班停課等防災措施。",
-      "url": "https://globalnation.inquirer.net/343589/taiwan-shuts-down-as-typhoon-champi-approaches"
+      "title": "強聖嬰年加持 南太平洋2026-27氣旋季看旺",
+      "dek": "斐濟氣象局預測責任海域本季將生成11至15個熱帶氣旋，紐西蘭機構並預期至少四個將達三級以上強度。",
+      "url": "https://www.noonsite.com/news/weather-2026-2027-south-pacific-cyclone-season-forecast/"
     },
     {
       "rank": 9,
-      "title": "燦樹重創台灣：500人受傷、1人罹難",
-      "dek": "根據馬來西亞《Business Today》報導，颱風燦樹在台灣造成嚴重災情，傷亡人數包括約五百人受傷、一人死亡。",
-      "url": "https://www.businesstoday.com.my/2026/10/24/typhoon-champi-caused-havoc-in-taiwan-leaving-500-injured-1-dead/"
+      "title": "WMO：強聖嬰年西南印度洋氣旋整體偏少 但不排除強烈個案",
+      "dek": "世界氣象組織留尼旺島區域專業氣象中心預報本季西南印度洋整體氣旋活動偏弱，但警告仍可能出現如伯特蘭般的高強度個案。",
+      "url": "https://wmo.int/node/39047"
     },
     {
       "rank": 10,
-      "title": "燦樹過後，台灣展開災後復原工作",
-      "dek": "根據Watchers.news報導，颱風燦樹造成一人死亡、數百人受傷後，台灣各地持續進行清理與復原作業。",
-      "url": "https://watchers.news/2026/10/25/typhoon-champi-leaves-one-dead-and-hundreds-injured-as-recovery-continues-in-taiwan/"
+      "title": "回顧：十月燦樹颱風掠過台灣東北角 一死數百傷",
+      "dek": "作為台灣今年最近一次颱風侵襲紀錄，燦樹颱風雖未完全登陸，仍造成一死、逾500人受傷及大規模航班取消。",
+      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     }
   ]
 }
