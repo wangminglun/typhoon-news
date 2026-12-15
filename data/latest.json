@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T03:10:00+08:00",
+  "generated_at": "2026-12-16T04:13:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣發布海上或陸上颱風警報，公開報導中也未發現近期有新警報生效的紀錄。",
+  "alert_desc": "中央氣象署目前未對台灣發布海上或陸上颱風警報，本週影響台灣的降雨降溫係例行性東北季風冷鋒所致，並非熱帶氣旋。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響：台中地區未受任何熱帶氣旋系統波及，無停班停課相關公告，當前全球氣旋活動集中於印度洋與南太平洋海域，距台灣仍遠。"
+    "text": "目前無直接影響：台中地區未受任何熱帶氣旋系統波及，無停班停課相關公告，本週降雨降溫屬例行性東北季風冷鋒，當前全球氣旋活動集中於印度洋海域，距台灣仍遠。"
   },
   "quick_links": [
     {
@@ -22,76 +22,77 @@
     }
   ],
   "headline": {
-    "title": "赤道兩側罕見「雙氣旋共轉」：卡尼重創馬爾地夫，柏特蘭創南半球緯度新紀錄，台灣本島目前無風暴威脅",
-    "dek": "當南半球與南亞海域接連出現罕見熱帶氣旋紀錄之際，氣象部門證實台灣目前未受任何颱風系統直接影響。"
+    "title": "印度洋罕見「雙颱共舞」轉弱消散 台灣本週無颱風威脅",
+    "dek": "重創馬爾地夫、創下南半球氣旋緯度紀錄的卡尼與博特蘭雙氣旋雙雙減弱，而台灣氣象單位證實，本週天氣仍由東北季風主導，未發布任何颱風警報。"
   },
   "headline_body": [
-    "在印度洋與南太平洋上，兩個相隔半個地球的氣旋系統正同時改寫紀錄——而在數千公里外的台灣，天空則異常平靜。根據多家媒體綜合報導，氣旋「柏特蘭」（Bertrand）於本月稍早在可可斯群島附近增強至主要氣旋強度，其所在緯度已成為南半球有紀錄以來最北的主要熱帶氣旋，而幾乎在同一時間，氣旋「卡尼」（Kaani）則在赤道以北的馬爾地夫南部地區完成登陸，造成當地數十年來罕見的直接衝擊。",
-    "這起事件之所以受到氣象界關注，不僅因為兩個系統的強度與路徑本身，更在於它們罕見地分居赤道南北、方向相反同時旋轉，形成氣象學上少見的「雙氣旋」現象——這也正是本輪全球熱帶氣旋新聞的核心看點，而非台灣周邊海域的任何新動態。",
-    "根據《Dhaka Tribune》報導，卡尼於12月11日前後在馬爾地夫南部直接登陸，促使當局撤離數千名居民，目前未傳出重大傷亡；該報指出，這是馬爾地夫「約一百至一百五十年來」首次遭遇主要熱帶氣旋直接侵襲，不同媒體對確切年份的說法略有出入。《UCA News》則採用「一百五十年來首見」的說法，顯示各方對歷史紀錄的估算仍有差異，尚待氣象單位進一步確認。與此同時，《NewsBytes》與《Britbrief》均引述氣象資料指出，柏特蘭已成為南半球觀測史上最北的主要氣旋，惟截至目前尚未見官方氣象機構正式發布確認聲明，相關數據多來自二手媒體整理。",
-    "另一方面，南太平洋的熱帶氣旋「哈維爾」（Xavier）也出現罕見的「重新增強」現象。據《Rus Tourism News》與《Archyde》報導，斐濟氣象局證實哈維爾由舊有殘餘環流重新組織增強至一級氣旋強度，促使萬那杜北部省份發布新一輪海岸警戒。由於系統並非全新生成，斐濟氣象局決定沿用原有名稱，這在氣旋命名慣例中相當少見。此外，菲律賓大氣地球物理暨天文服務署（PAGASA）先前於11月表示，年底前菲律賓責任海域仍可能迎來一個新系統，屆時將以「Tomas」命名，惟截至發稿尚無證據顯示該系統已經形成。",
-    "回到台灣，中央氣象署目前並未發布任何海上或陸上颱風警報，公開報導中也未發現11、12月有新警報生效的紀錄。回顧今年稍早，十月下旬的颱風「璨樹」（Champi）曾直撲台灣並造成一人死亡、數百人輕重傷，各地風雨警報已於十月底全數解除。截至目前，包含台中在內的全台各地均未傳出任何因新系統而停班停課或發布警戒的情形，整體氣旋威脅仍集中於印度洋與南太平洋海域。"
+    "一場在赤道兩側罕見同時形成的「雙氣旋」系統，上週為南亞島國帶來近一個半世紀以來最嚴重的風雨衝擊，如今正逐漸減弱、遠離陸地，而台灣全島則維持不受颱風影響的平靜狀態。",
+    "據印度《Deccan Herald》報導，強烈氣旋暴風「卡尼」（Kaani）在赤道以北形成的同時，南半球的氣旋「博特蘭」（Bertrand）也在赤道以南同步生成，兩者環流相互牽動，氣象學者指出，這種鏡像式的雙颱配置在印度洋史上從未被記錄過。據《NewsBytes》報導，博特蘭更被美國聯合颱風警報中心（JTWC）初步評估為南半球有紀錄以來緯度最北的強烈熱帶氣旋，巔峰風速依法國氣象局（Météo-France）數據估計約達每小時205公里。",
+    "卡尼於12月11日正面侵襲馬爾地夫，據《Africanews》與《Khaleej Times》報導，這是這個低窪島國近150年來首度遭到大型氣旋直接登陸，馬國氣象單位將上次類似事件追溯至1878年左右。據《Irish News》報導，馬爾地夫總統在風暴逼近前宣布全國進入災難狀態，當局並依《Africanews》報導自30座小島疏散約5000名居民。《Free Malaysia Today》與《Arab News》先前報導，馬國政府已下令學校停課、公務員在家工作，並暫停水上活動，以因應這場罕見風暴。",
+    "風暴已開始減弱。據《Dhaka Tribune》報導，隨著卡尼遠離馬爾地夫，當地氣象局已將最高等級的「紅色」警報降為「白色」，航班也已恢復起降；初步評估顯示南部環礁並未出現重大災損。印度氣象局並於12月13日將卡尼殘餘環流降級為「明顯低壓」。卡尼先前路經斯里蘭卡外海時，據business-news-today.com報導，該國災害管理中心統計約有23713人受強降雨與淹水影響。",
+    "南半球的博特蘭同樣轉弱。據法語媒體AllAfrica轉引法國氣象局資料報導，博特蘭已自強烈熱帶氣旋降級為熱帶氣旋，12月10日時位於留尼旺島以南約2890公里的開闊洋面，預報雖不排除未來數日重新增強的可能，但其路徑持續朝西南遠離人口聚居陸地。",
+    "至於台灣，中央氣象署本週相關報導顯示，目前並無任何海上或陸上颱風警報，西太平洋及台灣周邊海域亦無活躍颱風或熱帶風暴。本週影響台灣的降雨與降溫，係由例行性東北季風冷鋒所致，並非熱帶氣旋所引發。以台中為例，目前沒有颱風相關的風雨或停班停課疑慮，當地若有降雨亦屬冬季鋒面系統的正常現象。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "柏特蘭增強為主要氣旋 創下南半球緯度最北紀錄",
-      "dek": "多家媒體引述氣象資料指出，氣旋柏特蘭在可可斯群島附近增強至主要氣旋強度，成為南半球觀測史上最北的主要熱帶氣旋，惟尚待官方機構正式確認。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "卡尼颶風罕見登陸馬爾地夫 初步評估未見重大災損",
+      "dek": "據《Africanews》報導，卡尼氣旋12月11日橫掃馬爾地夫，為近150年來首次有大型氣旋直接登陸，當局已疏散約5000名居民並宣布全國進入災難狀態。",
+      "url": "https://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/"
     },
     {
       "rank": 2,
-      "title": "獨立報導佐證：柏特蘭刷新南半球氣旋緯度紀錄",
-      "dek": "《Britbrief》的報導與其他媒體相互印證，指柏特蘭的生成位置打破南半球主要氣旋紀錄的緯度上限。",
-      "url": "https://britbrief.co.uk/weather/records/cyclone-bertrand-sets-southern-hemisphere-record.html"
+      "title": "馬爾地夫近150年來首度遭氣旋侵襲",
+      "dek": "據《Khaleej Times》報導，馬國氣象當局指出，此次卡尼來襲是自1878年左右以來，這個低窪島國首次遭到大型氣旋直接衝擊。",
+      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
       "rank": 3,
-      "title": "氣旋卡尼重創馬爾地夫後遠離 當局撤離數千居民",
-      "dek": "《Dhaka Tribune》報導，卡尼在馬爾地夫南部完成罕見直接登陸，數千人一度撤離避難，目前未傳出人員死傷。",
-      "url": "https://www.dhakatribune.com/world/asia/427281/rare-cyclone-leaves-after-battering-maldives"
+      "title": "卡尼逼近前 馬爾地夫總統宣布全國進入災難狀態",
+      "dek": "據《Irish News》引述外電報導，馬爾地夫總統在氣旋逼近前宣布全國進入災難狀態，當地氣象單位並警告將出現強風、暴潮與豪雨。",
+      "url": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
     },
     {
       "rank": 4,
-      "title": "馬爾地夫逾百年來首遭氣旋直接侵襲",
-      "dek": "《UCA News》指出，此次卡尼來襲是馬爾地夫一百五十年來首見的熱帶氣旋直接衝擊，與其他媒體「逾百年」的估算略有落差。",
-      "url": "https://www.ucanews.com/amp/maldives-hit-by-cyclone-for-first-time-in-150-years/116650"
+      "title": "罕見氣旋重創馬爾地夫後遠離 警報降級",
+      "dek": "據《Dhaka Tribune》報導，卡尼在帶來強風豪雨後逐漸遠離馬爾地夫，當地氣象局已將最高等級「紅色」警報降為「白色」，航班也已恢復。",
+      "url": "https://www.dhakatribune.com/world/asia/427281/rare-cyclone-leaves-after-battering-maldives"
     },
     {
       "rank": 5,
-      "title": "赤道南北「雙氣旋」同轉 罕見十二月天氣現象引關注",
-      "dek": "《Deccan Herald》分析指出，卡尼與柏特蘭分居赤道兩側、方向相反同時旋轉，是十二月少見的氣象現象。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "馬爾地夫嚴陣以待 迎接近150年來首個氣旋",
+      "dek": "據《Free Malaysia Today》報導，馬爾地夫在卡尼來襲前下令學校停課、公務員在家辦公，全力備戰這場罕見風暴。",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/maldives-braces-for-first-cyclone-in-nearly-150-years"
     },
     {
       "rank": 6,
-      "title": "「雙氣旋」襲擊馬爾地夫 國際媒體持續追蹤",
-      "dek": "《Hürriyet Daily News》進一步報導卡尼與柏特蘭並存的雙氣旋現象，呼應其他媒體對這起罕見事件的關注。",
-      "url": "https://www.hurriyetdailynews.com/rare-twin-cyclone-phenomenon-batters-maldives-230433"
+      "title": "馬爾地夫暫停水上活動 嚴防罕見氣旋來襲",
+      "dek": "據《Arab News》報導，高度依賴觀光業的馬爾地夫在卡尼逼近前下令暫停水上運動與海上活動，以確保遊客與居民安全。",
+      "url": "https://www.arabnews.pk/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3009507"
     },
     {
       "rank": 7,
-      "title": "科普解析：卡尼與柏特蘭為何在赤道兩側反向旋轉",
-      "dek": "《Beyond Tomorrow》以科學解說角度，剖析卡尼與柏特蘭跨赤道反向旋轉背後的大氣機制。",
-      "url": "https://beyondtmrw.org/article/kaani-and-bertrand-two-cyclones-spin-in-opposite-directions-across-the-equator"
+      "title": "卡尼侵襲前 已致斯里蘭卡逾2.3萬人受災",
+      "dek": "據business-news-today.com報導，斯里蘭卡災害管理中心統計，卡尼行經外海期間已造成當地23713人因豪雨及淹水受到影響，隨後風暴持續增強朝馬爾地夫逼近。",
+      "url": "https://business-news-today.com/cyclone-kaani-affects-23713-people-in-sri-lanka-as-maldives-braces-for-severe-storm-with-130-kmph-gusts/"
     },
     {
       "rank": 8,
-      "title": "氣旋哈維爾重新增強 萬那杜北部發布新海岸警戒",
-      "dek": "據報導，哈維爾在南太平洋重新組織並增強至一級氣旋強度，促使萬那杜北部省份發布新一輪沿岸警戒。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "赤道兩側「雙氣旋共舞」 寫下印度洋氣象罕見一頁",
+      "dek": "據《Deccan Herald》報導，卡尼與博特蘭分別在赤道南北兩側同步生成、環流相互牽動，氣象學者指出此一鏡像雙颱現象在印度洋從未有紀錄。",
+      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
     },
     {
       "rank": 9,
-      "title": "斐濟氣象局證實哈維爾罕見「重生」現象",
-      "dek": "《Archyde》報導，斐濟氣象局確認氣旋哈維爾是由舊有殘餘環流重新增強而成，而非全新系統，此一命名安排相當少見。",
-      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
+      "title": "博特蘭創南半球氣旋緯度紀錄",
+      "dek": "據《NewsBytes》報導，美國聯合颱風警報中心初步評估，博特蘭是南半球有紀錄以來緯度最北的強烈熱帶氣旋，法國氣象局估計其巔峰風速達每小時約205公里。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 10,
-      "title": "菲律賓氣象署：年底前責任海域仍可能再迎新颱風",
-      "dek": "菲律賓大氣地球物理暨天文服務署表示，年底前不排除再有一個系統進入菲律賓責任海域，屆時將命名為「Tomas」，惟目前尚未形成。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "博特蘭強度減弱 法國氣象局稱不排除重新增強",
+      "dek": "據法語媒體AllAfrica轉引法國氣象局資料報導，博特蘭已自強烈熱帶氣旋降級，位置遠離留尼旺島，預報員表示未來數日或有重新增強可能，但路徑持續遠離陸地。",
+      "url": "https://fr.allafrica.com/stories/202612100680.html"
     }
   ]
 }
