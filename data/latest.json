@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T05:11:00+08:00",
+  "generated_at": "2026-12-17T06:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "根據中央氣象署公開資訊，台灣本島目前並未發布海上颱風警報或陸上颱風警報；全球氣象焦點轉向印度洋罕見的跨赤道雙氣旋現象。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。近期並無任何熱帶氣旋影響台中地區，僅受東北季風及大陸冷氣團影響氣溫轉涼，中央氣象署亦未對台中發布任何颱風警報。"
+    "text": "目前無直接影響。無任何熱帶氣旋或颱風警報影響台中地區，近期並無停班停課通報，天氣主要受東北季風影響，氣溫日夜溫差明顯。"
   },
   "quick_links": [
     {
@@ -22,76 +22,76 @@
     }
   ],
   "headline": {
-    "title": "赤道南北雙颱罕見同轉 「卡尼」襲馬爾地夫創148年首例",
-    "dek": "當全球氣象界聚焦印度洋罕見的跨赤道雙氣旋奇觀之際，台灣中央氣象署確認目前無颱風警報生效，台中地區亦未受直接影響。"
+    "title": "印度洋「雙颱共舞」創百年罕見紀錄，台灣目前無颱風警報",
+    "dek": "氣旋卡亞尼（Kaani）與伯特蘭（Bertrand）分別逼近赤道兩側同時增強，馬爾地夫遭逢近150年來首次颱風直撲，但中央氣象署目前未對台灣發布任何海上或陸上颱風警報，台中亦無直接衝擊。"
   },
   "headline_body": [
-    "上週五清晨，熱帶氣旋「卡尼」（Kaani）在馬爾地夫南部環礁登陸，寫下這個印度洋島國近一個半世紀以來首度遭受重大氣旋直擊的紀錄。英國ITV新聞報導，馬爾地夫國家災害管理局表示登陸後未傳出人員傷亡，但損害評估仍在進行中。Khaleej Times引述該國氣象機構指出，上一次有重大氣旋直接侵襲馬爾地夫，已是1878年的往事。",
-    "這起事件之所以引起國際氣象學界高度關注，原因不只在於其罕見性，更在於它與南半球同時發生的另一場風暴產生了奇特呼應。根據IFLScience與《德干先驅報》（Deccan Herald）報導，當卡尼在赤道以北的北印度洋增強並逼近馬爾地夫之際，南半球西南印度洋同時出現強烈熱帶氣旋「伯特蘭」（Bertrand），兩者分居赤道兩側、以相反方向旋轉同步運行，氣象學者形容這種雙颱並存的局面「異常罕見」。科技新聞網站NewsBytes進一步指出，伯特蘭在逼近赤道的異常低緯度持續增強，最終成為南半球史上緯度最北的重大熱帶氣旋紀錄保持者。法新社透過模里西斯當地媒體allAfrica轉述該國氣象部門說法，伯特蘭其後一度減弱為普通熱帶氣旋，但不排除再度增強的可能；該風暴全程距離留尼旺、模里西斯等有人居住島嶼仍有相當距離。",
-    "值得留意的是，尚無觀測紀錄顯示曾有氣旋真正跨越赤道存續，使這次「雙颱隔赤道對望」更顯特殊，而非真正意義上的越赤道現象。",
-    "馬爾地夫總統穆伊祖（Mohamed Muizzu）登陸前已宣布國家進入災害狀態，呼籲民眾儲備糧食、飲水與藥品。Africanews報導，當局已採取預防性撤離，將低窪島嶼居民轉移至緊急避難所；各媒體估計撤離人數介於約5000至5600人之間。氣象網站Skymet Weather與財經媒體Business News Today均指出，卡尼登陸後已迅速減弱為低氣壓，但旅遊業高度依賴的國內航班、水上飛機與海上交通仍持續受到干擾。",
-    "截至本報截稿的12月16日，卡尼與伯特蘭兩個系統均已大幅減弱，全球各大洋域暫無新的命名風暴接替其位置。至於台灣，中央氣象署目前並未發布海上或陸上颱風警報，過去一週的天氣主要由大陸冷氣團主導，北部氣溫降至攝氏十餘度；台中地區亦無因颱風而停班停課的消息，僅受東北季風影響氣溫轉涼。"
+    "印度洋上演了一場氣象學家形容為「罕見」甚至「離譜」的雙颱共舞。根據美國氣象媒體AccuWeather報導，北半球的氣旋卡亞尼（Kaani）與南半球的氣旋伯特蘭（Bertrand）幾乎同時在赤道兩側發展成形，由於科氏力在赤道附近急遽減弱，兩個熱帶氣旋同時維持旋轉結構的情況極為少見。科普媒體IFLScience也以「離譜」（insane）一詞形容這起大氣巧合。",
+    "這起事件之所以引發全球氣象圈關注，在於雙方都創下歷史紀錄。卡亞尼一度南移至北緯約1.4度，追平2001年「畫眉」颱風（Vamei）史上最接近赤道成形的紀錄；馬來西亞媒體《星報》與印度全國廣播電台News On Air均引述氣象單位說法，稱兩個系統分居赤道兩側同時發展，為印度洋海域前所未見。另一方面，據NewsBytes報導，伯特蘭在距赤道僅約500公里處即增強為中心風速達每小時205公里的強烈氣旋，成為南半球史上緯度最北的強烈熱帶氣旋。",
+    "卡亞尼先前重創斯里蘭卡，《星報》報導指出，豪雨與土石流風險已影響當地約2.3萬人，逾2400人被迫撤離。隨後卡亞尼於12月11日登陸馬爾地夫，據《海灣時報》（Khaleej Times）與孟加拉《金融快報》報導，這是馬爾地夫自1878年以來首度遭主要氣旋直接侵襲，當地陣風估計達每小時105至121公里；News On Air並指出，撤離至臨時避難所的民眾超過5600人。所幸《金融快報》與俄羅斯旅遊新聞網（RusTourismNews）均表示，此次登陸雖具歷史意義，但目前未傳出重大傷亡，馬爾地夫當局已展開觀光基礎設施的復原作業。",
+    "與此同時，伯特蘭持續南移，威脅模里西斯外島羅德里格斯（Rodrigues）。美國駐模里西斯路易士港大使館12月14日發布的警示顯示，當地氣象單位已發布第一級氣旋警報，呼籲居民保持警戒，政府不排除發布居家避難指引。",
+    "回到台灣，目前並無任何熱帶氣旋逼近本島或巴士海峽，中央氣象署未發布海上或陸上颱風警報，台中地區亦無停班停課等直接影響；近期天氣主要受東北季風與冷空氣南下影響，日夜溫差明顯，與上述印度洋的氣旋活動並無關聯。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "卡尼罕見登陸馬爾地夫 初步未傳重大災情",
-      "dek": "ITV新聞報導，熱帶氣旋卡尼登陸馬爾地夫南部環礁後未造成人員傷亡，但損害評估仍在進行。",
-      "url": "https://www.itv.com/news/2026-12-11/cyclone-kaani-makes-rare-landfall-in-the-maldives"
+      "title": "赤道兩側同時生成雙颱，氣象學家稱創下罕見紀錄",
+      "dek": "AccuWeather報導，氣旋卡亞尼與伯特蘭分居赤道南北兩側幾乎同步增強，寫下科氏力理論下極罕見的大氣現象。",
+      "url": "https://www.accuweather.com/en/hurricane/twin-cyclones-set-new-record-spinning-unusually-close-to-the-equator/1972366"
     },
     {
       "rank": 2,
-      "title": "馬爾地夫總統宣布國家進入災害狀態 籲民眾儲備物資",
-      "dek": "Africanews報導，總統穆伊祖在卡尼登陸後宣布災害狀態，數千名低窪島嶼居民被撤離至避難所。",
-      "url": "https://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/"
-    },
-    {
-      "rank": 3,
-      "title": "148年來首次 馬爾地夫遭重大氣旋直擊",
-      "dek": "Khaleej Times引述當地氣象機構指出，馬爾地夫上一次遭重大氣旋直接侵襲是1878年，此次約5000至5600人撤離。",
-      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
-    },
-    {
-      "rank": 4,
-      "title": "赤道兩側雙颱同轉 氣象學者直呼「瘋狂」",
-      "dek": "IFLScience報導，卡尼與伯特蘭分居赤道南北、以相反方向旋轉同時運行，被形容為極端罕見的氣象現象。",
+      "title": "雙颱緊貼赤道同時旋轉，科學媒體：這種巧合「離譜」",
+      "dek": "IFLScience解析雙颱共存現象，指出兩個熱帶氣旋能在赤道附近同時維持旋轉結構極為少見。",
       "url": "https://www.iflscience.com/twin-cyclones-are-spinning-closely-on-both-sides-of-the-equator-a-situation-meteorologists-have-called-insane-85447"
     },
     {
-      "rank": 5,
-      "title": "雙颱逼近赤道同步增強 觸發罕見十二月氣象事件",
-      "dek": "《德干先驅報》報導，卡尼與伯特蘭異常貼近赤道同時發展增強，凸顯這場十二月氣象事件的罕見性。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
-    },
-    {
-      "rank": 6,
-      "title": "伯特蘭創紀錄 成南半球緯度最北重大氣旋",
-      "dek": "NewsBytes報導，熱帶氣旋伯特蘭在西南印度洋異常貼近赤道處增強，寫下南半球史上緯度最北重大氣旋紀錄。",
+      "rank": 3,
+      "title": "伯特蘭成為南半球史上緯度最北強烈氣旋",
+      "dek": "NewsBytes報導，伯特蘭在距赤道僅約500公里處即增強至風速205公里的強烈氣旋等級，刷新南半球紀錄。",
       "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
+      "rank": 4,
+      "title": "馬爾地夫近150年來首遭颱風直撲",
+      "dek": "《海灣時報》報導，卡亞尼12月11日登陸馬爾地夫，為當地自1878年以來首次遭主要氣旋直接侵襲，陣風估計達每小時逾百公里。",
+      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years?amp=1"
+    },
+    {
+      "rank": 5,
+      "title": "卡亞尼登陸馬爾地夫創歷史，未傳重大災情",
+      "dek": "孟加拉《金融快報》報導，卡亞尼登陸馬爾地夫南部環礁雖具歷史意義，但目前未傳出重大損害或人員傷亡。",
+      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
+    },
+    {
+      "rank": 6,
+      "title": "馬爾地夫展開災後復原，觀光業受衝擊",
+      "dek": "俄羅斯旅遊新聞網報導，馬爾地夫在歷經1878年以來首次主要氣旋登陸後，啟動復原工作，島際交通與觀光設施一度受擾。",
+      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
+    },
+    {
       "rank": 7,
-      "title": "分析：伯特蘭移動路徑恐牽動卡尼逼近馬爾地夫時的強度",
-      "dek": "IBTimes新加坡版分析指出，伯特蘭跨赤道的動態互動，可能影響卡尼逼近馬爾地夫前的增強過程。",
-      "url": "https://www.ibtimes.sg/A000PIt"
+      "title": "卡亞尼重創斯里蘭卡，逾2400人撤離",
+      "dek": "馬來西亞《星報》報導，卡亞尼登陸馬爾地夫前已在斯里蘭卡引發淹水與土石流風險，影響約2.3萬人，逾2400人被迫撤離。",
+      "url": "https://www.thestar.com.my/news/world/2026/12/09/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated"
     },
     {
       "rank": 8,
-      "title": "模里西斯氣象部門：伯特蘭已減弱 但不排除再增強",
-      "dek": "法新社透過allAfrica轉述模里西斯氣象部門說法，伯特蘭已從強烈熱帶氣旋降級，但有再度增強可能，風暴仍遠離有人島嶼。",
-      "url": "https://fr.allafrica.com/stories/202612100680.html"
+      "title": "卡亞尼中心掠過馬爾地夫，豪雨仍將持續",
+      "dek": "印度全國廣播電台News On Air報導，卡亞尼中心已掠過馬爾地夫，當局警告豪雨強風將持續至當日下午，逾5600人已轉移至臨時避難所。",
+      "url": "https://newsonair.gov.in/cyclone-kaani-crosses-maldives-heavy-rain-likely-to-continue/"
     },
     {
       "rank": 9,
-      "title": "卡尼登陸後減弱 馬爾地夫觀光交通持續受擾",
-      "dek": "Business News Today報導，卡尼登陸後雖已減弱為低氣壓，但國內航班、水上飛機與海上交通仍持續中斷，衝擊觀光經濟。",
-      "url": "https://business-news-today.com/cyclone-kaani-weakens-after-historic-maldives-landfall-as-flight-disruptions-hit-island-tourism/"
+      "title": "赤道兩側同時現兩熱帶系統，印度氣象界稱罕見",
+      "dek": "News On Air報導，印度氣象專家指出卡亞尼與伯特蘭分居赤道南北同時發展，為印度洋海域罕見甚至可能史無前例的現象。",
+      "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/"
     },
     {
       "rank": 10,
-      "title": "氣象分析：卡尼登陸後可望迅速減弱",
-      "dek": "Skymet Weather分析指出，依北印度洋氣旋登陸後典型動力特性，卡尼可望迅速減弱，但其直擊馬爾地夫一事本身已屬罕見。",
-      "url": "https://skymetweather.com/content/climate-change/rare-cyclone-kaani-makes-landfall-in-maldives-rapid-weakening-likely"
+      "title": "伯特蘭來襲，模里西斯對羅德里格斯發布一級氣旋警報",
+      "dek": "美國駐路易士港大使館發布警示，模里西斯氣象單位因伯特蘭動向對外島羅德里格斯發布第一級氣旋警報，籲居民保持警戒。",
+      "url": "https://www.defconlevel.com/alert/2026-12-14-weather-alert-u-s-embassy-port-louis-mauritius-december-14-2026"
     }
   ]
 }
