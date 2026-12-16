@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T06:10:00+08:00",
+  "generated_at": "2026-12-17T07:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "根據中央氣象署公開資訊，台灣本島目前並未發布海上颱風警報或陸上颱風警報；全球氣象焦點轉向印度洋罕見的跨赤道雙氣旋現象。",
+  "alert_desc": "根據中央氣象署公開資訊，台灣本島目前並未發布海上颱風警報或陸上颱風警報；全球氣象焦點轉向南太平洋氣旋雅尼侵襲庫克群島，以及印度洋氣旋卡尼重創馬爾地夫的後續發展。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。無任何熱帶氣旋或颱風警報影響台中地區，近期並無停班停課通報，天氣主要受東北季風影響，氣溫日夜溫差明顯。"
+    "text": "目前無直接影響。無任何熱帶氣旋或颱風警報影響台中地區，近期並無停班停課通報，天氣主要受東北季風影響，日夜溫差明顯。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "印度洋「雙颱共舞」創百年罕見紀錄，台灣目前無颱風警報",
-    "dek": "氣旋卡亞尼（Kaani）與伯特蘭（Bertrand）分別逼近赤道兩側同時增強，馬爾地夫遭逢近150年來首次颱風直撲，但中央氣象署目前未對台灣發布任何海上或陸上颱風警報，台中亦無直接衝擊。"
+    "title": "全球颱風活動未歇，南太平洋「雅尼」襲庫克群島、馬爾地夫「卡尼」破百年紀錄，台灣本島目前無警戒",
+    "dek": "儘管台灣周邊海域目前並無任何颱風警報，南太平洋與印度洋近日接連出現致災性熱帶氣旋，凸顯全球風暴季仍未真正退場。"
   },
   "headline_body": [
-    "印度洋上演了一場氣象學家形容為「罕見」甚至「離譜」的雙颱共舞。根據美國氣象媒體AccuWeather報導，北半球的氣旋卡亞尼（Kaani）與南半球的氣旋伯特蘭（Bertrand）幾乎同時在赤道兩側發展成形，由於科氏力在赤道附近急遽減弱，兩個熱帶氣旋同時維持旋轉結構的情況極為少見。科普媒體IFLScience也以「離譜」（insane）一詞形容這起大氣巧合。",
-    "這起事件之所以引發全球氣象圈關注，在於雙方都創下歷史紀錄。卡亞尼一度南移至北緯約1.4度，追平2001年「畫眉」颱風（Vamei）史上最接近赤道成形的紀錄；馬來西亞媒體《星報》與印度全國廣播電台News On Air均引述氣象單位說法，稱兩個系統分居赤道兩側同時發展，為印度洋海域前所未見。另一方面，據NewsBytes報導，伯特蘭在距赤道僅約500公里處即增強為中心風速達每小時205公里的強烈氣旋，成為南半球史上緯度最北的強烈熱帶氣旋。",
-    "卡亞尼先前重創斯里蘭卡，《星報》報導指出，豪雨與土石流風險已影響當地約2.3萬人，逾2400人被迫撤離。隨後卡亞尼於12月11日登陸馬爾地夫，據《海灣時報》（Khaleej Times）與孟加拉《金融快報》報導，這是馬爾地夫自1878年以來首度遭主要氣旋直接侵襲，當地陣風估計達每小時105至121公里；News On Air並指出，撤離至臨時避難所的民眾超過5600人。所幸《金融快報》與俄羅斯旅遊新聞網（RusTourismNews）均表示，此次登陸雖具歷史意義，但目前未傳出重大傷亡，馬爾地夫當局已展開觀光基礎設施的復原作業。",
-    "與此同時，伯特蘭持續南移，威脅模里西斯外島羅德里格斯（Rodrigues）。美國駐模里西斯路易士港大使館12月14日發布的警示顯示，當地氣象單位已發布第一級氣旋警報，呼籲居民保持警戒，政府不排除發布居家避難指引。",
-    "回到台灣，目前並無任何熱帶氣旋逼近本島或巴士海峽，中央氣象署未發布海上或陸上颱風警報，台中地區亦無停班停課等直接影響；近期天氣主要受東北季風與冷空氣南下影響，日夜溫差明顯，與上述印度洋的氣旋活動並無關聯。"
+    "雖然台灣本島目前未受到任何颱風直接威脅，但全球其他角落的風暴活動並未因此停歇。根據多方氣象機構最新資料，南太平洋的熱帶氣旋「雅尼」（Yani）已於本月13日至14日增強為第三級強烈熱帶氣旋，逼近庫克群島北部的普卡普卡（Pukapuka）與納蘇（Nassau）兩座偏遠環礁；與此同時，印度洋的氣旋「卡尼」（Kaani）則在本月11日登陸馬爾地夫，寫下當地近一百五十年來首見的重大氣旋直接侵襲紀錄。",
+    "對台灣讀者而言，這類消息的重要性在於提醒外界：西太平洋目前雖處於平靜期，但「無風無雨」不代表全球颱風季已經結束，區域性風險仍可能隨時變化。中央氣象署目前並未發布任何海上或陸上颱風警報，台灣上一次受颱風影響是今年十月下旬的薔琵颱風，如今已時隔近兩個月。菲律賓大氣地球物理暨天文服務署（PAGASA）也在本月14日證實，菲律賓責任區內外目前均未監測到低壓區，近期生成新熱帶氣旋的機率偏低，顯示整個西太平洋海盆短期內仍將維持平靜。",
+    "在南太平洋，據紐西蘭電視台（1News）報導，庫克群島今年風季已連續遭遇三個氣旋侵襲：十月的「瓦蒂」（Wati）、十一月一度達到第五級強度的「札維爾」（Xavier），以及本月的「雅尼」。據太平洋島嶼新聞協會（PINA）報導，庫克群島氣象局證實雅尼已進入該國專屬經濟海域，並預估風暴路徑將更貼近普卡普卡與納蘇；法語媒體Outremers 360則指出，庫克群島總理馬克・布朗（Mark Brown）已針對這兩座環礁宣布進入緊急狀態，當地官員也憂心離島地理位置偏遠，災後救援恐怕不易。",
+    "在印度洋，據英國《海灣新聞》（Gulf News）旗下報導與旅遊業新聞網站rustourismnews.com的說法，氣旋卡尼於11日從塔阿環礁與拉姆環礁之間橫掃馬爾地夫全境，是該國自1878年以來首次遭遇重大氣旋直接登陸。另據ITIJ旅遊保險新聞網站報導，馬爾地夫總統穆伊祖（Mohamed Muizzu）已宣布全國進入災難狀態，國防軍在登陸前已完成逾五千名居民的撤離行動，目前尚無傷亡報告，航班與渡輪服務也已陸續恢復。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "赤道兩側同時生成雙颱，氣象學家稱創下罕見紀錄",
-      "dek": "AccuWeather報導，氣旋卡亞尼與伯特蘭分居赤道南北兩側幾乎同步增強，寫下科氏力理論下極罕見的大氣現象。",
-      "url": "https://www.accuweather.com/en/hurricane/twin-cyclones-set-new-record-spinning-unusually-close-to-the-equator/1972366"
+      "title": "熱帶氣旋雅尼增強至第三級　逼近庫克群島北部環礁",
+      "dek": "據Nature World News報導，斐濟區域專業氣象中心於12月13日發布警報，指氣旋雅尼中心氣壓已降至965百帕，庫克群島北部的普卡普卡與納蘇兩地已進入氣旋警戒。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
     },
     {
       "rank": 2,
-      "title": "雙颱緊貼赤道同時旋轉，科學媒體：這種巧合「離譜」",
-      "dek": "IFLScience解析雙颱共存現象，指出兩個熱帶氣旋能在赤道附近同時維持旋轉結構極為少見。",
-      "url": "https://www.iflscience.com/twin-cyclones-are-spinning-closely-on-both-sides-of-the-equator-a-situation-meteorologists-have-called-insane-85447"
+      "title": "「祈禱一切順利」：氣旋雅尼進入庫克群島海域",
+      "dek": "據太平洋島嶼新聞協會（PINA）報導，庫克群島氣象局證實雅尼已進入該國專屬經濟海域，當地官員憂心偏遠環礁災後救援不易。",
+      "url": "https://pina.com.fj/2026/12/14/pray-that-everything-turns-out-well-tropical-cyclone-yani-enters-cook-islands-waters/"
     },
     {
       "rank": 3,
-      "title": "伯特蘭成為南半球史上緯度最北強烈氣旋",
-      "dek": "NewsBytes報導，伯特蘭在距赤道僅約500公里處即增強至風速205公里的強烈氣旋等級，刷新南半球紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "繼札維爾之後　庫克群島北部再遭氣旋雅尼侵襲",
+      "dek": "法語媒體Outremers 360報導，庫克群島總理馬克・布朗已為普卡普卡與納蘇兩地宣布進入緊急狀態，這是該國今年風季第三個侵襲的氣旋。",
+      "url": "https://outremers360.com/bassin-pacifique-appli/pacifique-quelques-semaines-apres-xavier-les-cook-du-nord-balayees-par-le-cyclone-yani"
     },
     {
       "rank": 4,
-      "title": "馬爾地夫近150年來首遭颱風直撲",
-      "dek": "《海灣時報》報導，卡亞尼12月11日登陸馬爾地夫，為當地自1878年以來首次遭主要氣旋直接侵襲，陣風估計達每小時逾百公里。",
-      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years?amp=1"
+      "title": "GDACS對庫克群島海域熱帶氣旋發布綠色警示",
+      "dek": "根據全球災害預警系統（GDACS）彙整平台Defconlevel資料，一個最大風速約每小時148公里的熱帶風暴系統於12月11日在庫克群島附近觸發綠色（輕微）等級警示，該系統其後增強並命名為雅尼。",
+      "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
     },
     {
       "rank": 5,
-      "title": "卡亞尼登陸馬爾地夫創歷史，未傳重大災情",
-      "dek": "孟加拉《金融快報》報導，卡亞尼登陸馬爾地夫南部環礁雖具歷史意義，但目前未傳出重大損害或人員傷亡。",
-      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
-    },
-    {
-      "rank": 6,
-      "title": "馬爾地夫展開災後復原，觀光業受衝擊",
-      "dek": "俄羅斯旅遊新聞網報導，馬爾地夫在歷經1878年以來首次主要氣旋登陸後，啟動復原工作，島際交通與觀光設施一度受擾。",
+      "title": "氣旋卡尼歷史性登陸馬爾地夫　航班與渡輪服務逐步恢復",
+      "dek": "據《海灣新聞》（Gulf News）相關報導與rustourismnews.com報導，氣旋卡尼於12月11日橫掃馬爾地夫塔阿與拉姆兩環礁之間，為該國約一百五十年來首次遭遇重大氣旋直接登陸，目前未傳出傷亡。",
       "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
     },
     {
+      "rank": 6,
+      "title": "馬爾地夫宣布全國進入災難狀態　逾五千人完成撤離",
+      "dek": "據ITIJ旅遊保險新聞網站報導，馬爾地夫總統穆伊祖宣布全國進入災難狀態，國防軍在氣旋卡尼登陸前已撤離約三十座島嶼上逾五千名居民。",
+      "url": "https://www.itij.com/latest/news/update-maldives-declares-national-disaster-cyclone-kaani-makes-landfall"
+    },
+    {
       "rank": 7,
-      "title": "卡亞尼重創斯里蘭卡，逾2400人撤離",
-      "dek": "馬來西亞《星報》報導，卡亞尼登陸馬爾地夫前已在斯里蘭卡引發淹水與土石流風險，影響約2.3萬人，逾2400人被迫撤離。",
-      "url": "https://www.thestar.com.my/news/world/2026/12/09/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated"
+      "title": "菲律賓氣象署：責任區內外均無低壓區　12月生成新風暴機率偏低",
+      "dek": "據《馬尼拉公報》（Manila Bulletin）報導，菲律賓大氣地球物理暨天文服務署表示，目前菲律賓責任區內外均未監測到低壓區，顯示西太平洋海盆短期內仍將維持平靜。",
+      "url": "https://mb.com.ph/2025/12/14/pagasa-sees-no-lpa-inside-outside-par-storm-chances-low"
     },
     {
       "rank": 8,
-      "title": "卡亞尼中心掠過馬爾地夫，豪雨仍將持續",
-      "dek": "印度全國廣播電台News On Air報導，卡亞尼中心已掠過馬爾地夫，當局警告豪雨強風將持續至當日下午，逾5600人已轉移至臨時避難所。",
-      "url": "https://newsonair.gov.in/cyclone-kaani-crosses-maldives-heavy-rain-likely-to-continue/"
+      "title": "菲律賓氣候展望：12月恐有一至二個熱帶氣旋　下個命名風暴將為「陶瑪斯」",
+      "dek": "據GMA News與DZRH報導，菲律賓大氣地球物理暨天文服務署季節展望預估，12月最多將有一至二個熱帶氣旋進入責任區，且在強聖嬰現象影響下雨量恐偏少，下一個進入責任區的風暴將在地命名為「陶瑪斯」（Tomas）。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1007988/pagasa-sees-1-2-tropical-cyclones-in-par-in-november-2026/story/"
     },
     {
       "rank": 9,
-      "title": "赤道兩側同時現兩熱帶系統，印度氣象界稱罕見",
-      "dek": "News On Air報導，印度氣象專家指出卡亞尼與伯特蘭分居赤道南北同時發展，為印度洋海域罕見甚至可能史無前例的現象。",
-      "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/"
+      "title": "背景回顧：氣旋札維爾11月曾以第五級強度重創庫克群島北部",
+      "dek": "據紐西蘭電視台（1News）報導，氣旋札維爾去年11月18日以第五級強度侵襲庫克群島北部，是該國今年風季三個氣旋中的第二個，發生於瓦蒂之後、雅尼之前。",
+      "url": "https://1news.co.nz/2026/11/18/cyclone-xavier-at-category-5-as-it-batters-northern-cook-islands/"
     },
     {
       "rank": 10,
-      "title": "伯特蘭來襲，模里西斯對羅德里格斯發布一級氣旋警報",
-      "dek": "美國駐路易士港大使館發布警示，模里西斯氣象單位因伯特蘭動向對外島羅德里格斯發布第一級氣旋警報，籲居民保持警戒。",
-      "url": "https://www.defconlevel.com/alert/2026-12-14-weather-alert-u-s-embassy-port-louis-mauritius-december-14-2026"
+      "title": "背景回顧：台灣上一個颱風為10月下旬薔琵颱風",
+      "dek": "據中央社（CNA）報導，薔琵颱風十月下旬影響台灣東半部，當時曾發布海上及陸上颱風警報，惟該事件距今已逾一個月，非屬當前動態。",
+      "url": "https://cna.com.tw/news/ahel/202610230018.aspx"
     }
   ]
 }
