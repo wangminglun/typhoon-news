@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T14:09:00+08:00",
+  "generated_at": "2026-12-16T15:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未對台灣海域或陸地發布任何颱風警報，台灣仍處於颱風離峰季節。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無任何活躍熱帶氣旋直接影響台中；全台氣象關注焦點僅限於例行性冬季大陸冷氣團及降溫資訊，與熱帶氣旋無關，因此無停班停課情形。"
+    "text": "目前無任何活躍熱帶氣旋直接影響台中；台中僅受例行東北季風影響，氣溫轉涼、偶有降雨，未見停班停課等重大衝擊，目前無直接影響。"
   },
   "quick_links": [
     {
@@ -22,77 +22,77 @@
     }
   ],
   "headline": {
-    "title": "台灣颱風警報「掛零」　南半球雙颱風卡尼、伯特蘭寫下歷史紀錄",
-    "dek": "馬爾地夫遭遇150年來首次氣旋正面登陸，南半球同時出現史上形成緯度最北的強烈氣旋，太平洋風季依舊活躍，台灣則持續處於無颱風警報的平靜冬季。"
+    "title": "台灣本週無颱風威脅　全球風暴重心轉向南半球，馬爾地夫近150年來首遭氣旋侵襲",
+    "dek": "中央氣象署證實台灣及周邊海域目前無颱風或熱帶性低氣壓活動，反觀南半球與北印度洋風暴頻傳，氣象學者將此一反常格局歸因於今年異常強勁的聖嬰現象。"
   },
   "headline_body": [
-    "馬爾地夫這座以度假海灘聞名的島國，12月11日迎來150年來首度遭熱帶氣旋正面侵襲的紀錄。根據旅遊業新聞網站rustourismnews.com報導，氣旋卡尼（Kaani）登陸前，總統穆伊祖已於12月10日宣布全國進入災難狀態，約5000名居民自30座小島撤離，目前尚未傳出重大傷亡或災損。",
-    "這是颱風新聞台截至12月16日所能確認的全球熱帶氣旋焦點所在——而非台灣周邊。氣象機構的資料顯示，西北太平洋目前並無任何活躍的熱帶氣旋系統，台灣上一次遭颱風侵襲仍是10月下旬的颱風獅子山（Champi）。據半島電視台（Al Jazeera）報導，獅子山造成1人死亡、350至500人受傷，並導致班機大量取消及停班停課，是目前台灣最近一次遭受的風災紀錄。",
-    "登陸後，卡尼迅速減弱。綜合新聞網站Business News Today引述印度氣象局資料指出，截至12月12日，卡尼已降級為低壓系統，但馬爾地夫主要門戶維蘭納國際機場的班機取消情形仍在延燒，衝擊旺季觀光業。",
-    "與此同時，卡尼在赤道另一側的「鏡像」氣旋伯特蘭（Bertrand）則在南半球寫下自己的紀錄。科技新聞網站NewsBytes報導，伯特蘭巔峰強度達每小時約205公里、陣風上看285公里（數據引自Weathernews），並成為南半球史上形成緯度最北的強烈熱帶氣旋，所幸全程停留於開闊洋面，未對陸地造成威脅。印度《德干先驅報》（Deccan Herald）指出，卡尼與伯特蘭分居赤道兩側同時生成，屬罕見的「雙颱風」現象，氣象學家將其與今年強勁聖嬰現象及羅士比波（Rossby wave）活動連結。",
-    "南太平洋的風季同樣不平靜。新聞網站Archyde引述斐濟氣象局消息指出，11月重創北庫克群島、造成19人死亡的強烈氣旋哈維爾（Xavier）殘餘環流，罕見地在斐濟羅圖馬島附近再度組織成形，重生為一級氣旋。另據災害警示平台GDACS與DEFCON Level網站通報，一個代號「Seven-26」的新系統已在南太平洋生成，最大持續風速約每小時148公里，庫克群島面臨「中度」風險評等。美國航太總署地球觀測站（NASA Earth Observatory）分析指出，強烈聖嬰現象正使南太平洋風暴生成位置東移，逼近庫克群島與法屬玻里尼西亞；航海資訊網站Noonsite則引述斐濟氣象局季節展望，預測本季南太平洋海域將出現11至15個熱帶氣旋，活躍程度高於平均。",
-    "相較之下，台灣目前既無海上颱風警報，也無陸上颱風警報，中央氣象署亦未對任何熱帶系統發布示警。台中及全台各地氣象關注焦點，目前僅限於例行性冬季大陸冷氣團及降溫資訊，與熱帶氣旋無關，整體氣象情勢維持平靜。"
+    "隨著北半球颱風季於十一月底正式落幕，西太平洋與菲律賓海域連日未見任何熱帶性低氣壓、熱帶風暴或颱風生成的跡象，台灣已進入東北季風主導的冬季型態。然而，放眼全球，熱帶氣旋的活動重心並未因此沉寂，而是罕見地轉移至南半球及北印度洋，接連寫下紀錄。",
+    "這波反常氣候的核心，是馬爾地夫近一百五十年來首度遭受重大熱帶氣旋直接侵襲。根據《Khaleej Times》報導，氣旋「卡尼」（Kaani）於十二月十一日前後登陸馬爾地夫南部環礁，帶來強風豪雨與海水倒灌。據印度全國廣播電台（Newsonair）報導，卡尼於十一日上午橫掃馬爾地夫，當地氣象局警告豪雨與強風將持續至當日下午。《愛爾蘭新聞報》（Irish News）引述消息指出，馬爾地夫總統穆伊祖（Mohamed Muizzu）已宣布全國進入災難狀態，當局已將四千至五千六百名居民撤離至避難所。綜合新聞網站business-news-today.com報導，卡尼登陸後已逐漸減弱，截至十一日未傳出人員傷亡，但倒木、潮汐侵襲與建築損壞等災情仍在評估中，島內國內航班與水上飛機交通一度中斷。氣象單位預測，卡尼將持續減弱，最終於阿拉伯海上空消散，路徑可能延伸至索馬利亞外海。",
+    "與此同時，南印度洋的氣旋「伯特蘭」（Bertrand）同樣引發關注。據新聞彙整平台NewsBytes報導，伯特蘭已成為南半球有紀錄以來緯度最北的強烈熱帶氣旋。美國駐路易港大使館透過天氣警示平台defconlevel.com發布的通報則指出，模里西斯氣象局已針對羅德里格斯島（Rodrigues）發布一級氣旋警報，當局不排除發布居家避難指示；惟相關資料僅更新至十二月十四日，其後續強度與路徑仍有待確認。",
+    "南太平洋庫克群島同樣未能倖免。據《自然世界新聞》（Nature World News）報導，斐濟納迪區域專業氣象中心已於十二月十三日將熱帶氣旋「雅尼」（Yani）評定為中心氣壓965百帕的第三級強烈熱帶氣旋，並對北庫克群島的普卡普卡（Pukapuka）及納蘇環礁（Nassau）發布警報。太平洋島嶼新聞協會（PINA）報導指出，雅尼已是過去約三個月內第三個侵擾庫克群島的氣旋，當地居民直言「只能祈禱一切平安」。氣象學者分析，這股異常活躍的風暴潮與強勁聖嬰現象將氣旋活動東移有關。",
+    "這股趨勢也反映在跨洋對比上。美聯社（AP）與WOWT電視台綜合報導指出，慕尼黑再保險公司（Munich Re）資料顯示，二零二六年北大西洋颶風季異常平靜、全季僅一個颶風成形，太平洋海域卻明顯活躍，專家將此歸因於強勁聖嬰現象；該機構估計，截至十一月底，全球熱帶氣旋造成的損失已達約兩百五十億美元，其中侵襲中國的颱風「海豚」（Dolphin）以約四十八億美元損失，成為北半球損失最慘重的單一風暴。",
+    "相較於上述海域的動盪，台灣本身情勢平穩。《中央社》英文新聞（Focus Taiwan）十二月十三日報導，中央氣象署預測未來一週將有兩波冷氣團及東北季風增強接力南下，帶來降溫與降雨，西部地區十二日氣溫一度回升至約攝氏三十度。氣象署目前並未發布海上或陸上颱風警報，台中地區亦僅受例行東北季風影響，氣溫轉涼、偶有降雨，未見停班停課等重大衝擊，整體情勢持續平靜。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "150年來首遭正面侵襲　馬爾地夫氣旋卡尼登陸後展開復原",
-      "dek": "氣旋卡尼12月11日登陸馬爾地夫，為該國150年來首次遭熱帶氣旋直接侵襲，目前尚無重大災損或傷亡報告。",
-      "url": "https://www.rustourismnews.com/2026/12/11/maldives-begins-recovery-after-first-major-cyclone-landfall-since-1878/"
+      "title": "近150年首見　氣旋「卡尼」登陸馬爾地夫",
+      "dek": "《Khaleej Times》報導，氣旋卡尼直撲馬爾地夫南部環礁，帶來強風豪雨與海水倒灌，為該國近一個半世紀以來首次遭重大熱帶氣旋直接侵襲。",
+      "url": "https://www.khaleejtimes.com/world/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
       "rank": 2,
-      "title": "卡尼登陸後迅速減弱　馬爾地夫航班亂象未歇",
-      "dek": "印度氣象局已將卡尼降級為低壓系統，但主要機場班機取消情形持續衝擊旺季觀光業。",
-      "url": "https://business-news-today.com/cyclone-kaani-weakens-after-historic-maldives-landfall-as-flight-disruptions-hit-island-tourism/"
+      "title": "卡尼橫掃馬爾地夫　當局警告豪雨將持續",
+      "dek": "印度全國廣播電台報導，卡尼於十二月十一日上午穿越馬爾地夫，當地氣象局預告強風豪雨將持續至午後，風暴才會逐漸遠離。",
+      "url": "https://newsonair.gov.in/cyclone-kaani-crosses-maldives-heavy-rain-likely-to-continue/"
     },
     {
       "rank": 3,
-      "title": "南半球史上最北　氣旋伯特蘭創下強烈氣旋生成紀錄",
-      "dek": "伯特蘭巔峰風速逾每小時200公里，成為南半球史上形成緯度最北的強烈熱帶氣旋，但全程未登陸。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "馬爾地夫宣布全國進入災難狀態",
+      "dek": "《愛爾蘭新聞報》引述外電報導，馬爾地夫總統穆伊祖在氣旋卡尼逼近之際宣布全國進入災難狀態，受影響環礁已有四千至五千六百人撤離至避難所。",
+      "url": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
     },
     {
       "rank": 4,
-      "title": "赤道兩側罕見「雙颱風」共舞　卡尼與伯特蘭同框生成",
-      "dek": "氣象學家指出，卡尼與伯特蘭分居赤道南北同時發展，是與強烈聖嬰現象相關的罕見十二月氣象事件。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "卡尼登陸後減弱　馬爾地夫觀光航班受擾",
+      "dek": "綜合新聞網站business-news-today.com報導，卡尼登陸馬爾地夫後逐漸減弱，未傳出人員傷亡，但島內航班與水上飛機交通一度中斷，當局仍在評估倒木與建築等災損。",
+      "url": "https://business-news-today.com/cyclone-kaani-weakens-after-historic-maldives-landfall-as-flight-disruptions-hit-island-tourism/"
     },
     {
       "rank": 5,
-      "title": "氣旋逼近前夕　馬爾地夫宣布全國進入災難狀態",
-      "dek": "在卡尼橫掃各環礁前，馬爾地夫政府宣布全國災難狀態，並呼籲中南部環礁居民避免非必要海上航行。",
-      "url": "https://www.newsofbahrain.com/en/article/maldives-declares-national-disaster-as-cyclone-hits-after-150-years"
+      "title": "氣旋「伯特蘭」創南半球最北強烈氣旋紀錄",
+      "dek": "新聞彙整平台NewsBytes報導，南印度洋氣旋伯特蘭已成為南半球有紀錄以來緯度最北的強烈熱帶氣旋。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 6,
-      "title": "南太平洋新系統「Seven-26」生成　庫克群島再度拉警報",
-      "dek": "新的南太平洋熱帶氣旋系統最大持續風速估達每小時148公里，庫克群島面臨中度風險。",
-      "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
+      "title": "模里西斯對羅德里格斯島發布一級氣旋警報",
+      "dek": "美國駐路易港大使館透過天氣警示平台發布通報指出，模里西斯氣象局因伯特蘭路徑逼近，已對羅德里格斯島發布一級氣旋警報，惟相關資料僅更新至十二月十四日，後續動向尚待確認。",
+      "url": "https://www.defconlevel.com/alert/2026-12-14-weather-alert-u-s-embassy-port-louis-mauritius-december-14-2026"
     },
     {
       "rank": 7,
-      "title": "強烈氣旋哈維爾殘餘環流　斐濟外海罕見「復活」重組",
-      "dek": "斐濟氣象局證實，曾重創北庫克群島、釀19死的氣旋哈維爾殘餘環流，已在斐濟羅圖馬島附近重組為新氣旋。",
-      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
+      "title": "熱帶氣旋「雅尼」增強至第三級　逼近北庫克群島",
+      "dek": "《自然世界新聞》報導，斐濟納迪區域氣象中心已將雅尼評定為中心氣壓965百帕的第三級強烈熱帶氣旋，並對普卡普卡與納蘇環礁發布警報。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
     },
     {
       "rank": 8,
-      "title": "NASA剖析「風暴不斷的西南太平洋」反常活躍風季",
-      "dek": "美國航太總署地球觀測站指出，強烈聖嬰現象正推動南太平洋風暴生成位置東移，風季異常活躍。",
-      "url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/"
+      "title": "三個月內第三個氣旋侵擾　庫克群島居民籲「祈禱平安」",
+      "dek": "太平洋島嶼新聞協會報導，熱帶氣旋雅尼已進入庫克群島海域，是繼十月「瓦蒂」與十一月「澤維爾」之後，三個月內第三個威脅該島群的氣旋，氣象學者將此異常活躍季歸因於強勁聖嬰現象。",
+      "url": "https://pina.com.fj/2026/12/14/pray-that-everything-turns-out-well-tropical-cyclone-yani-enters-cook-islands-waters/"
     },
     {
       "rank": 9,
-      "title": "南太平洋風季展望：未來數月恐再迎11至15個熱帶氣旋",
-      "dek": "斐濟氣象局季節展望預測，南太平洋海域到明年4月前將出現11至15個熱帶氣旋，活躍度高於平均。",
-      "url": "https://www.noonsite.com/news/weather-2026-2027-south-pacific-cyclone-season-forecast/"
+      "title": "強聖嬰效應下　大西洋颶風季異常平靜、太平洋卻活躍",
+      "dek": "美聯社與WOWT電視台綜合報導，慕尼黑再保險公司指出，強勁聖嬰現象使二零二六年大西洋颶風季異常平靜、太平洋則明顯活躍，全球熱帶氣旋損失截至十一月底已達約兩百五十億美元。",
+      "url": "https://www.wowt.com/2026/12/04/very-strong-el-nio-fueled-historically-quiet-atlantic-season-opposite-pacific/?outputType=amp"
     },
     {
       "rank": 10,
-      "title": "回顧十月颱風獅子山　台灣最近一次颱風侵襲紀錄",
-      "dek": "半島電視台報導，10月下旬侵襲台灣的颱風獅子山造成1人死亡、數百人受傷，是台灣目前最近一次的颱風災情紀錄。",
-      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "無颱風威脅　台灣下週將迎兩波冷氣團",
+      "dek": "《中央社》英文新聞報導，中央氣象署預測未來一週將有兩波冷氣團及東北季風接力南下，帶來降溫與降雨，確認台灣目前僅處於例行冬季天氣型態，並無颱風威脅。",
+      "url": "https://focustaiwan.tw/society/202612130011"
     }
   ]
 }
