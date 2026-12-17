@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T16:11:00+08:00",
+  "generated_at": "2026-12-17T17:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報，台灣本週籠罩於例行東北季風之下；全球焦點轉向南太平洋熱帶氣旋雅妮，其已在庫克群島北部島嶼造成屋頂與樹木受損。",
+  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，全台天氣主要受大陸冷氣團及東北季風影響；南太平洋地區則本月已連續遭兩個熱帶氣旋侵襲，強烈熱帶氣旋「亞尼」現為全球焦點系統。",
   "region_watch": {
     "region": "台中",
-    "text": "目前並無任何活動中的颱風或熱帶氣旋直接影響台中，台中天氣目前僅受東北季風影響，氣溫略降、局部有雨，並無停班停課或颱風相關災害訊息。"
+    "text": "目前並無任何活動中的颱風或熱帶氣旋直接影響台中，台中地區天氣目前主要受大陸冷氣團及東北季風影響，氣溫明顯下降，並無颱風相關停班停課或風雨警示。"
   },
   "quick_links": [
     {
@@ -22,77 +22,75 @@
     }
   ],
   "headline": {
-    "title": "台灣颱風假期平靜 南太平洋熱帶氣旋雅妮肆虐庫克群島",
-    "dek": "中央氣象署目前未發布任何海上或陸上颱風警報，台灣籠罩於例行東北季風之下，而南太平洋熱帶氣旋雅妮已在庫克群島北部島嶼造成屋頂與樹木受損。"
+    "title": "颱風季暫歇：台灣無警報壓境，南太平洋亞尼颶風肆虐庫克群島",
+    "dek": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，但南太平洋地區本月已連續遭兩個熱帶氣旋侵襲。"
   },
   "headline_body": [
-    "台灣這個週末沒有颱風警報，只有例行的東北季風。中央氣象署證實，目前並無海上或陸上颱風警報生效，台中與全台多數地區僅受東北季風影響，氣溫略降、局部降雨，沒有停班停課，也沒有颱風相關災情傳出。距離今年十月下旬強烈颱風「摩羯」（Champi）重創台灣、造成至少一人死亡、數百人受傷、數十萬戶停電已近兩個月，如今天色恢復平靜。",
-    "然而，太平洋彼端的故事截然不同。美國聯合颱風警報中心（JTWC）編號07P的熱帶氣旋「雅妮」（Yani）本月稍早在托克勞附近生成後迅速增強，於十二月十三、十四日逼近庫克群島北部的普卡普卡（Pukapuka）與納蘇（Nassau）環礁。斐濟氣象局（RSMC Nadi）將雅妮評定為第三級強烈氣旋，中心氣壓約965百帕；太平洋島嶼新聞協會（PINA）報導，當地居民在氣旋進入庫克群島專屬經濟海域時曾祈禱「一切平安」。",
-    "法國媒體Outremers360與德國氣象網站wetter.net均證實，雅妮以每小時130至190公里的陣風掠過普卡普卡，吹翻屋頂、連根拔起樹木，但未傳出任何傷亡。紐西蘭1News十二月十六日最新報導指出，隨著風切增強、氣旋逐漸遠離島嶼，庫克群島氣象局已將雅妮降為第二級氣旋，這也是目前最新的官方狀態。",
-    "與此同時，北印度洋的熱帶氣旋「卡尼」（Kaani）也已減弱。據印度全國廣播電台（News on Air）引述印度氣象局資料，卡尼在赤道印度洋西側減弱後，馬爾地夫已著手逐步恢復先前暫停的航班。",
-    "至於菲律賓方面，菲律賓大氣地球物理暨天文服務署（PAGASA）尚未在責任海域內觀測到任何活躍命名風暴。該署十一月十日發布的展望僅預估，年底前責任海域內或仍可能有一至多個氣旋生成或進入，下一個預先保留的名稱為「多瑪斯」（Tomas），但目前仍屬預測性質，並非已確認的風暴。",
-    "綜合而言，太平洋地區本週的焦點風暴是雅妮，而非直接威脅台灣的系統；在氣象署解除警戒之前，台灣民眾仍可依一般冬季東北季風的作息規劃日常生活。"
+    "隨著耶誕節前最後一週到來，台灣本島目前未受任何颱風或熱帶氣旋影響。根據多方查證，中央氣象署截至12月17日下午仍未對台灣發布海上颱風警報或陸上颱風警報，全台天氣主要受大陸冷氣團南下影響，氣溫明顯下降，而非熱帶系統所致。台中地區的查證結果同樣顯示，目前並無颱風相關的風雨警示或停班停課消息，當地天氣報導聚焦於東北季風帶來的低溫，與颱風無涉。",
+    "台灣上一次發布颱風警報，是今年10月的薔琵颱風。中央氣象署於10月22日發布陸上警報，並於10月24日晚間解除海上警報，根據中央社報導，薔琵颱風期間宜蘭太平山累積雨量高達652毫米，新竹、桃園山區也普降超過500毫米豪雨。自薔琵之後，西北太平洋——台灣與菲律賓主要颱風威脅海域——已沉寂近兩個月。",
+    "儘管台灣周邊風平浪靜，全球熱帶氣旋活動並未停歇。目前全球最受矚目的系統，是肆虐南太平洋庫克群島的強烈熱帶氣旋「亞尼」（Yani）。根據紐西蘭媒體1News報導，亞尼已從三級降為二級，逐漸遠離庫克群島北部。德國氣象網站wetter.net與法語媒體Outremers 360指出，亞尼在掠過普卡普卡環礁（Pukapuka）與納蘇環礁（Nassau）時，曾帶來時速130至190公里的強陣風，吹翻多戶民宅屋頂、連根拔起樹木，當地幾乎所有居民一度撤往緊急避難所過夜，所幸未傳出傷亡。值得注意的是，亞尼是本月第二個侵襲庫克群島北部的熱帶氣旋，先前「哈維爾」（Xavier）已於12月初造成災情，凸顯南太平洋今年12月異常活躍。",
+    "放眼其他海域，菲律賓大氣地球物理暨天文服務署（PAGASA）先前預估，年底前菲律賓責任海域內仍可能出現一至兩個熱帶氣旋，下一個進入該海域的系統屆時將被命名為「湯瑪斯」（Tomas），但截至目前尚未有系統成形。印度洋方面，孟加拉灣一個低壓系統曾於12月初在印度東岸外海增強為低壓帶，印度氣象局一度發布漁民警示與海象不佳警告，但此後未再升級為命名風暴。整體而言，專家評估現階段沒有任何系統對台灣構成立即威脅。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "庫克群島氣象局將氣旋雅妮降為第二級",
-      "dek": "紐西蘭1News報導，隨著雅妮逐漸遠離庫克群島北部島嶼且風切增強減弱，當地氣象單位已將其降級，為目前最新官方狀態。",
+      "title": "亞尼颶風降級為二級，逐漸遠離庫克群島北部",
+      "dek": "強烈熱帶氣旋亞尼自三級降為二級，偏遠環礁普卡普卡與納蘇似已避開最嚴重衝擊。",
       "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
     },
     {
       "rank": 2,
-      "title": "「祈求一切平安」 熱帶氣旋雅妮進入庫克群島海域",
-      "dek": "太平洋島嶼新聞協會報導，雅妮以增強中的系統進入庫克群島專屬經濟海域，普卡普卡與納蘇環礁隨即發布警戒。",
-      "url": "https://pina.com.fj/2026/12/14/pray-that-everything-turns-out-well-tropical-cyclone-yani-enters-cook-islands-waters/"
-    },
-    {
-      "rank": 3,
-      "title": "氣旋雅妮增強至第三級 逼近庫克群島北部",
-      "dek": "Nature World News報導，斐濟氣象局將雅妮評定為第三級氣旋，中心氣壓約965百帕，並對普卡普卡與納蘇環礁發布氣旋警報。",
-      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
-    },
-    {
-      "rank": 4,
-      "title": "屋頂掀翻、樹木連根拔起 氣旋雅妮掃過庫克群島普卡普卡未釀傷亡",
-      "dek": "法國媒體Outremers360報導，雅妮以每小時130至190公里陣風近距離掠過普卡普卡，造成屋頂與樹木受損，但無人員傷亡。",
-      "url": "https://outremers360.com/bassin-pacifique-appli/toitures-arrachees-arbres-deracines-le-cyclone-yani-balaye-pukapuka-aux-iles-cook-sans-faire-de-victimes"
-    },
-    {
-      "rank": 5,
-      "title": "氣旋雅妮侵襲庫克群島 屋頂受損無人受傷",
-      "dek": "德國氣象網站wetter.net證實，雅妮造成當地建築與屋頂結構性損壞，但無傷亡通報，風暴持續遠離。",
+      "title": "亞尼襲庫克群島：屋頂遭掀翻，幸無人傷亡",
+      "dek": "德國氣象網站報導，普卡普卡環礁居民幾乎全數撤往緊急避難所過夜，強陣風吹翻多處屋頂，但未傳出傷亡。",
       "url": "https://www.wetter.net/wetter-news/zyklon-yani-trifft-cookinseln-daecher-abgedeckt-keine-verletzten"
     },
     {
+      "rank": 3,
+      "title": "屋頂掀翻、樹木連根拔起：亞尼橫掃普卡普卡無人傷亡",
+      "dek": "法語媒體Outremers 360報導，亞尼颶風掠過普卡普卡環礁時帶來時速130至190公里強風，造成房屋與樹木受損，但無人傷亡。",
+      "url": "https://outremers360.com/bassin-pacifique-appli/toitures-arrachees-arbres-deracines-le-cyclone-yani-balaye-pukapuka-aux-iles-cook-sans-faire-de-victimes"
+    },
+    {
+      "rank": 4,
+      "title": "繼哈維爾之後，亞尼再度橫掃庫克群島北部",
+      "dek": "報導指出，亞尼是本月第二個侵襲庫克群島北部的熱帶氣旋，顯示南太平洋今年12月異常活躍。",
+      "url": "https://outremers360.com/bassin-pacifique-appli/pacifique-quelques-semaines-apres-xavier-les-cook-du-nord-balayees-par-le-cyclone-yani"
+    },
+    {
+      "rank": 5,
+      "title": "亞尼一度增強為三級，逼近庫克群島北部",
+      "dek": "斐濟氣象局將亞尼評定為中心氣壓965百帕的三級強烈熱帶氣旋，美軍聯合颱風警報中心同步追蹤其動向。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
+    },
+    {
       "rank": 6,
-      "title": "美國聯合颱風警報中心發布熱帶氣旋雅妮警報",
-      "dek": "據報導引述JTWC資料，雅妮當時位於美屬薩摩亞帕果帕果東北方約385浬處，以每小時約4節速度向東南移動，中心氣壓970百帕。",
-      "url": "https://www.defconlevel.com/alert/2026-12-14-joint-typhoon-warning-center-tropical-cyclone-yani"
+      "title": "「祈求一切平安」：亞尼進入庫克群島海域",
+      "dek": "太平洋島嶼新聞協會報導當地居民與官員在亞尼以三級強度逼近時的備戰情況，鄰近的東加也受外圍環流影響出現強風。",
+      "url": "https://pina.com.fj/2026/12/14/pray-that-everything-turns-out-well-tropical-cyclone-yani-enters-cook-islands-waters/"
     },
     {
       "rank": 7,
-      "title": "氣旋卡尼減弱 馬爾地夫逐步恢復停飛航班",
-      "dek": "印度全國廣播電台報導，印度氣象局指出卡尼已在赤道印度洋西側減弱，馬爾地夫當局正逐步恢復先前暫停的航班。",
-      "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/"
+      "title": "美軍聯合颱風警報中心發布亞尼警報",
+      "dek": "聯合颱風警報中心將亞尼列為「升高」等級警報，正式展開軍方層級的追蹤監控。",
+      "url": "https://www.defconlevel.com/alert/2026-12-14-joint-typhoon-warning-center-tropical-cyclone-yani"
     },
     {
       "rank": 8,
-      "title": "PAGASA：今年底前菲律賓責任海域仍可能再有颱風生成",
-      "dek": "菲律賓《論壇報》報導，菲律賓大氣地球物理暨天文服務署表示年底前責任海域內或再有氣旋生成或進入，下一預留名稱為「多瑪斯」，惟目前尚無確認風暴。",
+      "title": "菲律賓氣象署：年底前不排除再有颱風生成",
+      "dek": "菲律賓大氣地球物理暨天文服務署表示，今年底前責任海域內仍可能出現一至兩個熱帶氣旋，下一個命名為「湯瑪斯」。",
       "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 9,
-      "title": "颱風摩羯侵襲台灣 釀一死數百人受傷",
-      "dek": "半島電視台報導，摩羯颱風十月下旬重創台灣，造成至少一人死亡、數百人受傷，並導致大量樹木倒塌、數十萬戶停電與航班取消。",
-      "url": "https://www.aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "孟加拉灣低壓系統觸發漁民警示與海象惡化警告",
+      "dek": "印度氣象局對孟加拉灣西南部一處低壓系統發布漁民警示，惟該系統其後未進一步增強為命名風暴。",
+      "url": "https://www.dynamitenews.com/national/cyclone-alert-bay-of-bengal-depression-may-turn-into-storm-by-december-9"
     },
     {
       "rank": 10,
-      "title": "摩羯颱風逼近 中央氣象署發布陸上颱風警報",
-      "dek": "中央社英文新聞網Focus Taiwan報導，氣象署在摩羯颱風逼近前發布陸上颱風警報，並對屏東縣及澎湖、蘭嶼、綠島發布強風特報。",
-      "url": "https://focustaiwan.tw/society/202610220006"
+      "title": "台灣上次警報：薔琵颱風10月解除後氣象署持續平靜",
+      "dek": "中央氣象署10月24日晚間解除薔琵颱風海上警報，宜蘭太平山累積雨量達652毫米，此後台灣未再發布颱風警報。",
+      "url": "https://cna.com.tw/news/ahel/202610240199.aspx"
     }
   ]
 }
