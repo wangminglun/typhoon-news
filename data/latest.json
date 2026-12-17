@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T22:09:00+08:00",
+  "generated_at": "2026-12-17T23:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署未發布任何海上或陸上颱風警報，台灣轉受季節性冷氣團影響；同一時間，印度洋上一對罕見的「雙生氣旋」柏特蘭與卡尼正逐漸減弱消散。",
+  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，全球熱帶氣旋焦點已轉向印度洋與南太平洋。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響：並無任何熱帶氣旋系統影響台中，當地僅隨季節性冷氣團南下出現氣溫下降與局部降雨，無風雨衝擊或停班停課公告。"
+    "text": "目前無直接影響：並無任何熱帶氣旋系統影響台中，當地僅隨東北季風出現氣溫下降與局部降雨，無風雨衝擊或停班停課公告。"
   },
   "quick_links": [
     {
@@ -22,76 +22,76 @@
     }
   ],
   "headline": {
-    "title": "雙颱罕見同框南北半球赤道兩側 台灣本週仍由大陸冷氣團主導、無颱風威脅",
-    "dek": "中央氣象署未發布任何海上或陸上颱風警報，台灣轉受季節性冷氣團影響；同一時間，印度洋上一對罕見的「雙生氣旋」柏特蘭與卡尼正逐漸減弱消散。"
+    "title": "台灣暫無颱風威脅，印度洋雙颱卡尼、博特蘭跨赤道互動寫下罕見紀錄",
+    "dek": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，全球熱帶氣旋焦點已轉向印度洋與南太平洋。"
   },
   "headline_body": [
-    "目前沒有任何颱風或熱帶氣旋對台灣構成威脅。中央氣象署的最新示警清單上，沒有海上颱風警報，也沒有陸上颱風警報；影響全台天氣的，是一波波由大陸南下的冷氣團，而非熱帶系統。對台中而言，情況同樣明確：「目前無直接影響」，當地僅會隨鋒面南下出現氣溫下降與局部降雨。",
-    "這是今年入秋以來，台灣罕見地連續數週不必關注颱風動態的時期。上一個實際牽動全台戒備的系統，是十月下旬侵襲的今年第29號颱風Champi。根據馬來西亞《星報》轉引外電報導，中央氣象署當時先後發布海上與陸上警報，Champi雖帶來強風豪雨，最終轉向北行，並未直撲台灣本島。此後，氣象署的關注焦點轉向大陸冷氣團。英語媒體《中央社》（Focus Taiwan）報導，將有兩波冷氣團在十二月中旬接連南下，下週起北部氣溫明顯轉涼，並伴隨零星降雨，全程與熱帶氣旋無關。",
-    "真正值得留意的，是地球另一端印度洋上演的一場氣象罕例。根據氣象觀測網站Watchers.news與新聞網站NewsBytes報導，南印度洋的氣旋柏特蘭，一度在異常貼近赤道的海域增強至相當於四級颶風的強度，寫下南半球觀測史上最北強烈熱帶氣旋的紀錄——這在氣象學上極為罕見，因為赤道附近的科氏力通常不足以維持氣旋旋轉。科學媒體《IFLScience》與《德干先驅報》均引述氣象學家說法，形容南北半球幾乎同時出現、且彼此相距不遠的柏特蘭與其北半球「雙胞胎」卡尼，是一次「瘋狂」且罕見的十二月氣象事件。",
-    "據印度氣象部門透過Skymet Weather報導，卡尼稍早已逼近並罕見登陸馬爾地夫群島；孟加拉《金融快報》報導指出，當地官方表示未傳出重大災情，隨後卡尼持續遠離孟加拉沿海，威脅解除。截至十二月十五日，柏特蘭本身也已減弱至氣旋風暴強度以下，位於羅德里格斯島東南方約460公里處，當地氣旋警報解除，僅湧浪警報持續至十六日。",
-    "展望未來，菲律賓大氣地理天文服務署（PAGASA）先前曾表示，不排除在今年底前，菲律賓責任海域內再生成一個熱帶氣旋，屆時將命名為「Tomas」，但截至目前的資料顯示，該系統尚未實際形成。對台灣而言，這仍只是遠方的觀察重點，近期實質影響仍以大陸冷氣團為主。"
+    "台灣中央氣象署目前並未對本島發布任何海上颱風警報或陸上颱風警報。根據署方資料，最近一次相關警報分別是去年八月的颱風「桑達」海上警報，以及十月的颱風「璨樺」陸上警報；本週署方發布的唯一天氣消息，是因東北季風增強而發布的低溫及豪雨特報，與熱帶氣旋無關。《中央社》（Focus Taiwan）指出，這波東北季風主要為北部與東半部帶來較低氣溫與局部降雨，台中地區並未出現颱風相關風雨或停班停課情形。",
+    "然而，放眼全球，熱帶氣旋活動的重心已移至印度洋。根據非洲新聞網站Africanews報導，氣旋「卡尼」（Kaani）於12月11日橫掃馬爾地夫南部環礁，成為近一百五十年來首個直接登陸該群島的重大氣旋，陣風達每小時128公里，儘管海空交通大受影響，初步勘災並未發現重大損害。",
+    "氣象網站Watchers.news報導，卡尼登陸之際，南半球的氣旋「博特蘭」（Bertrand）同步創下紀錄——其巔峰強度達每小時205公里（約111節），成為南半球有紀錄以來緯度最北、達到「相當於主要颶風強度」的熱帶氣旋。氣象學家指出，博特蘭與卡尼跨越赤道兩側同時活躍、彼此牽引的現象極為罕見。截至12月15日，博特蘭已開始減弱，但仍未登陸。",
+    "印度官方媒體News on AIR報導，馬爾地夫總統穆伊祖（Mohamed Muizzu）在卡尼登陸前一天（12月10日）宣布全國進入災難狀態，該國國防軍已將逾5,600名居民自脆弱島嶼撤離至避難所。西班牙媒體《Democrata》補充，塔阿環礁（Thaa Atoll）傳出屋頂受損災情，全國緊急應變中心持續協調救災。",
+    "與此同時，菲律賓大氣地球物理暨天文服務署（PAGASA）於12月16日表示，一個低壓區已在民答那峨島東南方230公里處形成，預計在12月16日至22日間可能增強為熱帶風暴，為蘇里高及達沃東方等省份帶來50至100毫米降雨，據越南《勞動報》引述該署公告。PAGASA此前已警告，年底前菲律賓責任區內仍可能出現下一個獲命名為「湯馬斯」（Tomas）的風暴。南太平洋方面，《自然世界新聞》報導，氣旋「亞尼」（Yani）12月14日增強至第三級，逼近庫克群島北部的普卡普卡及納蘇環礁，這已是三個月內第三個侵襲庫克群島的氣旋；德國氣象網站wetter.net指出，亞尼造成當地屋頂受損，但無人員傷亡。展望未來一週，各地氣象單位仍將密切監控菲律賓東側新生系統是否成形，以及印度洋雙颱的後續動向，台灣則暫時維持在東北季風主導的平靜天氣格局之下。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "破紀錄氣旋柏特蘭強度減弱　雙胞胎卡尼襲擊馬爾地夫後消退",
-      "dek": "柏特蘭減弱時位於羅德里格斯島東南方約460公里處，當地氣旋警報已解除，但湧浪警報持續至12月16日。",
+      "title": "雙颱跨赤道互動　博特蘭創南半球最北強颱紀錄",
+      "dek": "氣象網站Watchers.news報導，氣旋博特蘭達到相當於主要颶風強度、緯度刷新南半球紀錄，與馬爾地夫登陸的氣旋卡尼形成罕見跨赤道雙颱互動。",
       "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 2,
-      "title": "柏特蘭創紀錄　成南半球觀測史上最北強烈熱帶氣旋",
-      "dek": "氣象專家指出，柏特蘭罕見地在南印度洋赤道附近增強至相當於四級颶風的強度，打破南半球觀測紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "氣旋卡尼登陸馬爾地夫　近150年來首見重大氣旋直撲群島",
+      "dek": "《Africanews》報導，氣旋卡尼12月11日以每小時128公里陣風橫掃馬爾地夫南部環礁，儘管海空交通中斷，初步勘災未發現重大損害。",
+      "url": "https://www.africanews.com/amp/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/"
     },
     {
       "rank": 3,
-      "title": "雙颱罕見同框赤道兩側　觸發十二月罕見氣象事件",
-      "dek": "氣象學家指出，柏特蘭與卡尼分別在赤道南北兩側同時活動，距離赤道與彼此皆異常接近，十二月出現此景極為少見。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "菲律賓東側新生低壓區　PAGASA估最快本週增強為熱帶風暴",
+      "dek": "越南《勞動報》引述菲律賓氣象署公告，民答那峨島東南方低壓區可能於12月16日至22日間增強為熱帶風暴，為當地帶來強降雨。",
+      "url": "https://news.laodong.vn/the-gioi/du-bao-bao-moi-se-di-vao-bien-dong-1436066.ldo"
     },
     {
       "rank": 4,
-      "title": "雙颱緊貼赤道兩側旋轉　氣象學家直呼「瘋狂」",
-      "dek": "科學媒體報導指出，兩個熱帶氣旋同時在科氏力通常不足以維持旋轉的赤道附近生成並持續存在，堪稱罕見。",
-      "url": "https://www.iflscience.com/twin-cyclones-are-spinning-closely-on-both-sides-of-the-equator-a-situation-meteorologists-have-called-insane-85447"
+      "title": "卡尼來襲前　馬爾地夫緊急撤離逾5600人",
+      "dek": "印度官媒News on AIR報導，馬爾地夫總統穆伊祖宣布全國進入災難狀態，國防軍於氣旋卡尼登陸前將逾5600名居民撤至避難所。",
+      "url": "https://newsonair.gov.in/cyclone-kaani-to-weaken-by-tomorrow-over-5600-evacuated-in-maldives/"
     },
     {
       "rank": 5,
-      "title": "印度洋雙颱並起　卡尼直撲馬爾地夫",
-      "dek": "印度氣象部門指出，南印度洋柏特蘭增強的同時，卡尼逐漸逼近馬爾地夫，兩者移動恐相互牽動彼此強度變化。",
-      "url": "https://skymetweather.com/content/climate-change/pair-of-storms-in-the-indian-ocean-cyclone-kaani-heads-for-the-maldives"
+      "title": "馬爾地夫宣布國家災難狀態　塔阿環礁傳屋損",
+      "dek": "西班牙媒體《Democrata》報導，馬爾地夫在氣旋卡尼逼近之際啟動全國緊急應變中心，塔阿環礁出現屋頂受損災情。",
+      "url": "https://www.democrata.es/en/international/maldives-evacuates-more-than-5-600-people-ahead-of-the-passage-of-the-tropical-cyclone-kaani/"
     },
     {
       "rank": 6,
-      "title": "卡尼罕見登陸馬爾地夫　未傳重大災情",
-      "dek": "卡尼侵襲馬爾地夫群島，當地情況對該區域而言實屬罕見，但官方表示並未造成重大損害。",
-      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
+      "title": "氣旋亞尼增強至三級　逼近庫克群島北部環礁",
+      "dek": "《自然世界新聞》報導，氣旋亞尼12月14日增強為第三級風暴，進入庫克群島專屬經濟海域，為三個月內第三個侵襲當地的氣旋。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
     },
     {
       "rank": 7,
-      "title": "卡尼持續遠離孟加拉外海",
-      "dek": "繼先前行經馬爾地夫與北印度洋後，卡尼持續遠離孟加拉海岸，當地對沿海威脅的疑慮隨之降低。",
-      "url": "https://thefinancialexpress.com.bd/national/cyclone-kaani-moves-away-from-bangladesh"
+      "title": "亞尼襲庫克群島　屋頂受損無人傷亡",
+      "dek": "德國氣象網站wetter.net報導，氣旋亞尼直接侵襲庫克群島，造成部分屋頂被掀，但未傳出人員傷亡。",
+      "url": "https://www.wetter.net/wetter-news/zyklon-yani-trifft-cookinseln-daecher-abgedeckt-keine-verletzten"
     },
     {
       "rank": 8,
-      "title": "菲律賓氣象署：年底前不排除再有颱風生成",
-      "dek": "菲律賓大氣地理天文服務署表示，在強聖嬰現象背景下，今年底前責任海域內仍可能出現一個新系統，屆時將命名為「Tomas」。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "GDACS對南太平洋熱帶風暴發布綠色警示",
+      "dek": "全球災害預警系統（GDACS）就編號「SEVEN-26」的熱帶風暴發布綠色通報，該系統最大風速約每小時148公里，庫克群島列為可能受影響地區。",
+      "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
     },
     {
       "rank": 9,
-      "title": "強烈颱風Champi來襲前　台灣發布陸上颱風警報",
-      "dek": "中央氣象署在今年第29號颱風Champi逼近期間，先後發布海上與陸上警報，該系統為台灣今年截至目前最後一個受影響的颱風。",
-      "url": "https://www.thestar.com.my/news/world/2026/10/22/taiwan-issues-land-warning-ahead-of-arrival-of-powerful-typhoon-champi"
+      "title": "PAGASA示警：2026年底前菲律賓可能再迎一個颱風",
+      "dek": "菲律賓媒體《Tribune》報導，菲律賓氣象署表示年底前責任區內仍可能有新系統生成，強度或達颱風甚至超級颱風，屆時將獲命名為「湯馬斯」。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     },
     {
       "rank": 10,
-      "title": "兩波冷氣團接力報到　台灣下週轉涼有雨",
-      "dek": "中央氣象署預測，兩波大陸冷氣團將接力影響台灣，下週北部氣溫下探並出現零星降雨，全程與熱帶氣旋無關。",
-      "url": "https://focustaiwan.tw/society/202612130011"
+      "title": "強聖嬰壓抑風季　南海罕見平靜後現熱帶低氣壓",
+      "dek": "《VietnamNet》報導，受強烈聖嬰現象影響，南海風季活動明顯低於常態，直到12月6日才在西沙群島南側形成一個熱帶低氣壓，打破兩個半月的空窗期。",
+      "url": "https://vietnamnet.vn/en/tropical-depression-forms-in-east-sea-as-northern-vietnam-awaits-cold-front-2582606"
     }
   ]
 }
