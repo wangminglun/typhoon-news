@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T08:11:00+08:00",
+  "generated_at": "2026-12-20T09:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，台灣附近海域及陸地目前並未受到任何颱風系統影響。",
+  "alert_desc": "目前無海上或陸上颱風警報發布。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。台中未受任何現行熱帶氣旋系統直接影響；近日僅受東北季風南下的冷氣團影響，氣溫下探但與颱風無關，未見停班停課相關公告。"
+    "text": "目前無任何活動中的颱風或熱帶氣旋直接影響台中；近期（12月中旬）台中主要受大陸冷氣團南下及東北季風影響，氣溫下降並有降雨，但中央氣象署並未發布海上或陸上颱風警報，台中市亦無停班停課情形。目前無直接颱風影響。"
   },
   "quick_links": [
     {
@@ -22,77 +22,75 @@
     }
   ],
   "headline": {
-    "title": "全球颱風季轉趨平靜 台灣本週無風暴威脅，僅受東北季風冷氣團影響",
-    "dek": "中央氣象署目前未發布任何海上或陸上颱風警報，台灣轉受冬季冷氣團及東北季風影響，而南半球與南太平洋近期一連串熱帶氣旋也已陸續減弱並結束警報。"
+    "title": "台灣無颱風警報，僅受冬季東北季風影響；南半球破紀錄雙颱已減弱趨緩",
+    "dek": "中央氣象署證實目前沒有任何颱風直接威脅台灣，本週天氣型態是今年首波大陸冷氣團南下帶來的降雨降溫，而南半球印度洋創紀錄的貝特蘭（Bertrand）與卡尼（Kaani）雙颱、以及南太平洋的亞尼（Yani）颱風，則已在過去幾天相繼減弱。"
   },
   "headline_body": [
-    "截至12月20日，台灣並未面臨任何現行熱帶氣旋威脅。中央氣象署目前未發布海上或陸上颱風警報，全台改受一波冬季冷氣團及東北季風南下影響，12月19日至21日間氣溫下探，但此波降溫與熱帶系統無關，目前也未見停班停課相關公告。台中地區同樣僅受冷空氣影響，未受任何現行熱帶氣旋直接波及。",
-    "這波平靜，是在全球熱帶氣旋活動經歷一波密集高峰後出現的。根據NewsBytes報導，南印度洋的氣旋Bertrand在12月9日一度增強至相當於四級的強度，最大持續風速約每小時185公里，並寫下南半球有紀錄以來最北形成的主要熱帶氣旋紀錄，打破氣旋Fabian原先在南緯7.2度創下的紀錄。根據Watchers.news報導，Bertrand與另一個氣旋Kaani於赤道兩側以相反方向旋轉，形成罕見的「雙胞胎氣旋」現象；Kaani於12月10日至11日橫掃馬爾地夫拉姆環礁一帶，促使馬爾地夫氣象局發布全國警報，而Bertrand雖持續減弱並留在外海，仍為模里西斯羅德里格斯島帶來湧浪。兩個系統的警報中心已於12月16日前相繼發布最終公告。根據Deccan Herald報導，Kaani是北印度洋今年季後第四個氣旋，曾促使斯里蘭卡疏散逾2400人，馬爾地夫一度宣布全國進入災難狀態；該報也引述科學家預測，12月最後一週北印度洋仍可能形成第五個氣旋，但截至報導當下尚未成形。",
-    "南太平洋方面，根據Nature World News報導，氣旋Yani一度增強至三級，促使斐濟氣象局為北庫克群島偏遠環礁發布警報，成為庫克群島三個月內第三個受影響的氣旋系統，但該系統已於12月16日前結束警報。根據RUS Tourism News報導，原已減弱的氣旋Xavier在11月重創北庫克群島後，罕見地在12月初重新增強，促使萬那杜氣象局發布沿海強風警報，斐濟氣象局證實此一少見的「氣旋復生」現象。",
-    "在菲律賓方面，根據Manila Bulletin報導，菲律賓大氣地球物理暨天文服務署（PAGASA）截至12月12日並未監測到責任區內有低壓區或熱帶氣旋，降雨主要來自東北季風與東風帶。不過根據GMA News報導，PAGASA先前的季節展望仍預估12月底前責任區內可能再有一至兩個熱帶氣旋形成或進入，下一個若形成將依序命名為「Tomas」，同時該署也指出強聖嬰現象正達高峰，可能抑制氣旋生成。根據Weatherzone/DTN報導，澳洲西北外海海溫異常偏高，未來兩週氣旋風險將在西澳與北領地一帶升高，但截至報導時尚未有系統被正式命名，2026至27年澳洲氣旋季起步仍偏緩。",
-    "回顧台灣自身情勢，今年對台最具影響力的風暴仍是10月的颱風「畫眉」。根據《星報》（馬來西亞）引述路透社報導，畫眉颱風造成1死逾500傷，逾16.7萬戶停電，政府並取消近千個航班。根據NOWnews報導，中央氣象署指出今年秋季西北太平洋僅生成9個颱風，低於氣候平均值10.8個，是台灣入冬以來未遭直接颱風威脅的部分背景因素，而12月本就是台灣周邊颱風活動的低潮期。",
-    "展望後續，觀察重點包括北印度洋是否於月底前形成第五個氣旋、澳洲氣旋季是否隨聖誕節前風險升高而正式啟動，以及菲律賓責任區內「Tomas」是否成形，但目前均未對台灣構成直接威脅。"
+    "截至12月20日，台灣本島與鄰近海域均未受到任何颱風或熱帶氣旋的直接威脅。根據《Taipei Times》與《Focus Taiwan》報導，中央氣象署並未發布海上或陸上颱風警報，近期天氣系統是一波東北季風降雨，以及本季首波大陸冷氣團南下，基隆與東北角一帶將出現豪大雨，下週氣溫並將降至攝氏10度左右。換言之，這是一場典型的冬季鋒面事件，而非熱帶氣旋。",
+    "這項「無颱風」的現況，也凸顯今年12月中下旬全球熱帶氣旋活動相對沉寂的格局——尤其是在上半月南半球出現罕見活躍期之後。根據新聞網站Watchers.news報導，印度洋赤道兩側上月同時出現一對熱帶氣旋：卡尼於12月10日至11日前後登陸馬爾地夫拉姆環礁（Laamu Atoll），根據當地氣象機構說法，是自1878年以來對該國衝擊最顯著的一次；貝特蘭則在12月9日一度達到相當於四級颱風的強度。科技新聞網站NewsBytes進一步指出，根據美國聯合颱風警報中心（JTWC）評估，貝特蘭12月14日巔峰一分鐘陣風風速約為每小時185公里，創下南半球有紀錄以來最北的「主要」（三級以上）熱帶氣旋紀錄。不過兩個系統都已明顯減弱：截至12月15日，卡尼強度已降至氣旋風暴等級以下，貝特蘭風速降至約每小時120公里，並朝副熱帶轉化發展。",
+    "在南太平洋，紐西蘭媒體《1News》報導，颱風亞尼在掠過庫克群島北部偏遠環礁普卡普卡（Pukapuka）與納索（Nassau）後，已於12月16日降為二級颱風，當地未傳出人員傷亡，但這已是三個月內第三個侵襲庫克群島的颱風，此前還有10月的瓦提（Wati）與11月的札維爾（Xavier）。值得一提的是，札維爾稍早一度在斐濟羅圖馬（Rotuma）附近意外重新增強，促使萬那杜發布新的沿海警報，斐濟氣象局也證實這是一次罕見的颱風「重生」現象。",
+    "展望後市，菲律賓大氣地球物理暨天文服務署（PAGASA）仍持續觀察民答那峨島以東的低壓區發展動態，並表示在2026年結束前，仍有機會再形成一個進入菲律賓責任區的颱風，但機率不高。整體而言，在南半球雙颱與庫克群島連環風暴相繼減弱後，全球熱帶氣旋活動目前進入一段相對平靜的空檔，而台灣的天氣焦點仍將是東北季風與冷氣團帶來的降雨與降溫，而非颱風。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "南半球紀錄刷新 氣旋Bertrand成史上最北主要熱帶氣旋",
-      "dek": "根據NewsBytes報導，氣旋Bertrand於12月9日增強至四級強度，打破南半球主要熱帶氣旋形成緯度最北的紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "中央氣象署：台灣無颱風威脅，本週將迎接入冬首波大陸冷氣團",
+      "dek": "氣象署預報北部及東北部將有降雨，下週另有冷氣團南下，氣溫恐探至攝氏10度左右，但目前並無颱風警報。",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869627"
     },
     {
       "rank": 2,
-      "title": "雙胞胎氣旋橫掃赤道兩側 Bertrand隨Kaani襲馬爾地夫後減弱",
-      "dek": "根據Watchers.news報導，氣旋Bertrand與Kaani在赤道兩側反向旋轉，Kaani侵襲馬爾地夫後，兩系統已雙雙於12月中結束警報。",
-      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
+      "title": "颱風亞尼掠過庫克群島北部後降為二級，為三個月內第三個侵襲颱風",
+      "dek": "亞尼曾一度逼近三級強度，但在庫克群島偏遠環礁普卡普卡與納索附近減弱，當地未傳人員傷亡。",
+      "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
     },
     {
       "rank": 3,
-      "title": "罕見雙氣旋現象逼近赤道 北印度洋今年第四個氣旋Kaani成形",
-      "dek": "根據Deccan Herald報導，氣旋Kaani促使斯里蘭卡疏散逾2400人，科學家並預測月底前北印度洋仍可能出現第五個氣旋。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "印度洋罕見雙颱貝特蘭、卡尼襲擊馬爾地夫後雙雙減弱",
+      "dek": "卡尼造成馬爾地夫拉姆環礁自1878年以來最嚴重的颱風衝擊，貝特蘭一度達四級強度，但兩者均於12月15日明顯減弱。",
+      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 4,
-      "title": "氣旋Yani增強至三級 逼近北庫克群島",
-      "dek": "根據Nature World News報導，氣旋Yani一度增強為三級熱帶氣旋，促使北庫克群島偏遠環礁發布警報，為當地三個月內第三起氣旋事件。",
-      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
+      "title": "貝特蘭颱風創南半球「主要熱帶氣旋」最北紀錄",
+      "dek": "聯合颱風警報中心評估貝特蘭12月14日巔峰風速達每小時185公里，刷新南半球有紀錄以來最北三級以上熱帶氣旋紀錄。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 5,
-      "title": "氣旋Xavier罕見重新增強 萬那杜發布沿海警報",
-      "dek": "根據RUS Tourism News報導，原已減弱的Xavier在12月初重新增強為熱帶氣旋，促使萬那杜氣象局發布強風警報。",
+      "title": "札維爾颱風意外增強再起，萬那杜發布新沿海警報",
+      "dek": "11月曾以五級強度侵襲庫克群島北部的札維爾，12月初在斐濟羅圖馬附近重新增強，促使萬那杜當局發布新警報。",
       "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
     },
     {
       "rank": 6,
-      "title": "PAGASA：責任區內無低壓區或熱帶氣旋，但東北季風仍將帶來降雨",
-      "dek": "根據Manila Bulletin報導，菲律賓氣象署表示截至12月12日未監測到任何熱帶系統，降雨主要來自東北季風與東風帶。",
-      "url": "https://mb.com.ph/2026/12/12/amihan-easterlies-to-bring-rains-despite-absence-of-lpa-tropical-cyclonepagasa"
+      "title": "斐濟氣象局證實罕見颱風「重生」現象",
+      "dek": "斐濟氣象局確認一個減弱系統重新增強為颱風，此一與札維爾事件相關的罕見現象促使斐濟與萬那杜一帶加強監測。",
+      "url": "https://www.archyde.com/fiji-met-service-confirms-rare-cyclone-reformation/"
     },
     {
       "rank": 7,
-      "title": "聖誕節前澳洲熱帶氣旋風險升高",
-      "dek": "根據Weatherzone/DTN報導，澳洲西北外海海溫異常偏暖，未來兩週恐助長熱帶低壓發展，但目前尚無系統正式成形。",
-      "url": "https://www.weatherzone.com.au/news/australias-tropical-cyclone-risk-increasing-before-christmas/1890182"
+      "title": "全球災害預警系統對庫克群島海域熱帶氣旋發布綠色警示",
+      "dek": "GDACS針對一個最大風速達每小時148公里、影響庫克群島的熱帶風暴發布綠色（輕微）警示，該系統後續由JTWC命名為亞尼。",
+      "url": "https://www.defconlevel.com/alert/2026-12-11-gdacs-disasters-green-notification-for-tropical-cyclone-seven-26"
     },
     {
       "rank": 8,
-      "title": "PAGASA預估今年底前恐再有熱帶氣旋進入菲律賓責任區",
-      "dek": "根據GMA News報導，菲律賓氣象署預估12月底前責任區內還可能有一至兩個熱帶氣旋形成，下一個將命名為「Tomas」，同時強聖嬰現象正達高峰。",
-      "url": "https://www.gmanetwork.com/news/weather/content/1006846/pagasa-up-to-4-tropical-cyclones-may-enter-par-until-end-of-2026/story/"
+      "title": "熱帶擾動93B恐增強為氣旋風暴，馬爾地夫拉警報",
+      "dek": "氣象機構Weathernews預測位於赤道印度洋的熱帶低壓93B將於12月9日前後增強為氣旋風暴，為馬爾地夫及赤道印度洋帶來強風。",
+      "url": "https://sea.weathernews.com/resources/202612/307"
     },
     {
       "rank": 9,
-      "title": "回顧颱風畫眉：台灣今年最重大風暴，釀1死逾500傷",
-      "dek": "根據《星報》（馬來西亞）引述路透社報導，10月颱風畫眉過境台灣造成1人死亡、逾500人受傷，逾16.7萬戶停電。",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
+      "title": "民答那峨島以東形成低壓區，菲律賓氣象署評估恐發展為颱風",
+      "dek": "菲律賓大氣地球物理暨天文服務署示警，該低壓區48小時內有機會發展為熱帶氣旋，並對巴拉望、維薩亞斯及民答那峨發布豪雨警告。",
+      "url": "https://mb.com.ph/2026/12/02/lpa-forms-east-of-mindanao"
     },
     {
       "rank": 10,
-      "title": "氣象署：今年秋季西北太平洋颱風數低於氣候平均",
-      "dek": "根據NOWnews報導，中央氣象署指出今年秋季西北太平洋僅生成9個颱風，低於氣候平均值10.8個，為台灣入冬無颱風直接威脅的背景之一。",
-      "url": "https://www.nownews.com/news/6897006"
+      "title": "菲律賓氣象署：2026年結束前仍可能再有一個颱風侵襲",
+      "dek": "PAGASA表示今年已有19個熱帶氣旋進入菲律賓責任區，下一個將命名為「湯瑪斯」，氣候學家指出聖嬰現象下年底前仍有颱風侵襲的可能。",
+      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
     }
   ]
 }
