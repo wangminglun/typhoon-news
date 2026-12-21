@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T05:05:00+08:00",
+  "generated_at": "2026-12-22T06:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，菲律賓與西北太平洋海域亦無熱帶氣旋逼近，全球颱風活動集中於南半球印度洋與南太平洋海域。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。目前並無任何颱風或熱帶氣旋影響台灣，中央氣象署並未發布海上或陸上颱風警報；台中地區並無因颱風而停班停課的情形。"
+    "text": "目前無直接影響。搜尋結果顯示現階段沒有颱風或熱帶氣旋系統直接影響台中地區，查無任何停班停課公告；上一波對台灣有影響的颱風（薔琵）已於10月底遠離，台中近期天氣預報查詢亦未發現與熱帶氣旋相關的風雨警訊。"
   },
   "quick_links": [
     {
@@ -22,75 +22,75 @@
     }
   ],
   "headline": {
-    "title": "台灣持續無颱風警報　南半球「雙颱」現象成全球焦點",
-    "dek": "中央氣象署未發布任何海上或陸上警報，菲律賓大氣地球物理暨天文服務署亦證實年底前無熱帶氣旋逼近；反觀南半球夏季風暴活躍，貝特朗與卡尼雙颱雙雙寫下紀錄。"
+    "title": "台灣迎來無颱風假期　南半球雙颱破紀錄",
+    "dek": "菲律賓氣象機構預測今年底前無熱帶氣旋生成，南印度洋罕見雙颱與馬爾地夫登陸事件引發國際關注。"
   },
   "headline_body": [
-    "截至12月21日，台灣未受任何颱風威脅，中央氣象署並未對今年12月發布海上或陸上颱風警報。這是自10月下旬薔琵颱風（Champi）重創全台以來，西北太平洋持續維持的平靜態勢——當時薔琵造成1人死亡、634人受傷，並使14.6萬戶家庭一度停電，農業損失達新台幣1.93億元，政府其後已將災害應變降為第二級，顯示復原工作大致完成。",
-    "這段平靜期同樣延伸至菲律賓海域。菲律賓大氣地球物理暨天文服務署氣象專家羅瑞托（Leanne Loreto）於12月18日表示，菲律賓責任區內外目前皆未監測到低壓區或熱帶氣旋，東風氣流主導當地天氣型態，呂宋島僅出現局部多雲及零星短暫雷陣雨。此一說法推翻了該署11月10日曾提出、年底前「不排除再有颱風形成」的較早預測。",
-    "儘管台灣周邊風平浪靜，全球熱帶氣旋活動並未停歇，焦點已轉向南半球夏季風暴季。據追蹤熱帶天氣的網站Watchers.news報導，西南印度洋的氣旋貝特朗（Bertrand）在南緯4.6度處達到相當於主要颶風強度、最大風速約每小時185公里，成為南半球有紀錄以來緯度最北的強烈熱帶氣旋；聯合颱風警報中心原預估其將於12月17日減弱為副熱帶系統。與貝特朗幾乎同時，北印度洋氣旋卡尼（Kaani）則於12月11日登陸馬爾地夫南部，根據印度氣象網站Skymet Weather報導，這是近150年來首度有強烈氣旋直接侵襲該群島，馬爾地夫已宣布全國進入災難狀態，鄰近的斯里蘭卡也預防性撤離逾2,400人。",
-    "另一方面，南太平洋庫克群島北部環礁普卡普卡（Pukapuka）與納蘇（Nassau）亦接連遭氣旋亞尼（Yani）及稍早的哈維爾（Xavier）侵襲。紐西蘭媒體1News報導，亞尼已於12月16日降為二級氣旋；太平洋島嶼新聞協會（PINA）則指出，兩起風暴合計造成普卡普卡流失13.2公尺海岸線，所幸無人傷亡。世界氣象組織指出，受強烈聖嬰現象影響，西南印度洋本季氣旋活動預期將低於平均，但部分氣象機構仍預測12月最後一週北印度洋可能再生成第五個氣旋。由於相關資料多止於12月17、18日，亞尼與貝特朗是否已完全消散，目前尚無明確最新證實。"
+    "台灣今年入冬以來最平靜的一段時期仍在持續：中央氣象署目前未對台灣本島發布任何海上或陸上颱風警報，西太平洋與菲律賓周邊海域也看不到即將成形的熱帶擾動。氣象單位的最新研判顯示，這波難得的平靜期短期內不會被打破。",
+    "根據菲律賓大氣地球物理暨天文服務管理局（PAGASA）12月18日發布的最新展望，預料今年剩餘時間內將不會有任何熱帶氣旋進入菲律賓責任區，這項研判推翻了該機構稍早對12月提出的「恐有一至兩個氣旋生成」的預測，馬尼拉公報報導了這項最新消息。對台灣而言，這意味著影響本島的颱風威脅至少要等到2027年才可能再度浮現——台灣上一個直接影響本島的颱風，是去年10月下旬侵襲的薔琵颱風，造成1人死亡、約500人受傷，逾16萬7000戶一度停電，相關警報如今早已解除。",
+    "然而，北半球的平靜並不代表全球熱帶氣旋活動停歇。本月以來，國際氣象界的目光大多轉向南半球，尤其是印度洋上演的一場罕見「雙颱共舞」。據NewsBytes報導，氣旋貝特朗（Bertrand）於12月9日增強至相當於四級颶風的強度，並創下南半球有紀錄以來緯度最北強烈熱帶氣旋的紀錄；與此同時，北半球一側的氣旋卡尼（Kaani）幾乎同步生成，兩者分居赤道兩側、罕見並存，氣象網站Watchers.news稱此現象極為少見。孟加拉媒體《金融快報》報導，卡尼隨後在馬爾地夫卡杜盧（Kadhdhoo）附近罕見登陸——這個幾乎從未遭熱帶氣旋直接侵襲的島國，一度緊急疏散約5900名居民，27所學校與9處醫療設施受損，但當局其後已將全國災難宣告縮小至五個環礁的區域性範圍。",
+    "太平洋方面，氣旋亞尼（Yani）本月中在庫克群島北部一度增強至三級，紐西蘭媒體1News報導，其後在普卡普卡與納蘇環礁附近減弱為二級，法語媒體Outremers360則指出，普卡普卡當地屋頂遭掀翻、樹木連根拔起，但未傳出人員傷亡。展望未來，氣象機構Weathernews在其南半球季節展望中預測，受強勁聖嬰現象與西南印度洋偏暖海溫影響，明年1月至6月南半球三大洋域合計恐生成7至10個熱帶氣旋，高於5.9個的歷史平均；DTN則報導，澳洲西北外海異常溫暖的海溫正醞釀珊瑚海一帶熱帶低壓群，聖誕節前澳洲生成本季首個氣旋的機率正在升高。氣象單位強調，上述南半球活動目前均不構成對台灣的直接威脅。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "菲律賓氣象署：年底前菲國周邊無熱帶氣旋",
-      "dek": "氣象專家羅瑞托表示責任區內外均未監測到低壓區或颱風，呂宋島僅受東風氣流影響，天氣平穩。",
+      "title": "菲律賓氣象署：今年底前無熱帶氣旋將進入責任區",
+      "dek": "PAGASA最新展望推翻稍早預測，稱12月恐無新颱風生成，為菲律賓帶來罕見的平靜年尾。",
       "url": "https://mb.com.ph/2026/12/18/philippines-cyclone-free-until-end-2026-pagasa"
     },
     {
       "rank": 2,
-      "title": "回顧薔琵颱風：台灣今年最後一場颱風侵襲",
-      "dek": "10月下旬薔琵颱風重創台灣，造成1死634傷，14.6萬戶停電，農損逾新台幣1.9億元，目前復原工作已大致完成。",
-      "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
+      "title": "回顧：薔琵颱風10月掠台　釀1死逾500人受傷",
+      "dek": "台灣最近一次颱風警報事件仍是兩個月前的薔琵颱風，警報如今已全數解除。",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/24/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured"
     },
     {
       "rank": 3,
-      "title": "破紀錄氣旋貝特朗減弱，此前與「雙胞胎」卡尼同時生成",
-      "dek": "南半球氣旋貝特朗在南緯4.6度達到主要颶風強度，創下該半球緯度最北強烈熱帶氣旋紀錄。",
-      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
+      "title": "氣旋貝特朗創紀錄　成南半球史上最北強烈氣旋",
+      "dek": "貝特朗12月9日增強至相當四級強度，刷新南半球強烈熱帶氣旋緯度紀錄。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 4,
-      "title": "印度洋雙風暴：氣旋卡尼直撲馬爾地夫",
-      "dek": "卡尼於12月11日登陸馬爾地夫南部，據報為近150年來首次有強烈氣旋直接侵襲當地，斯里蘭卡預防性撤離逾2,400人。",
-      "url": "https://skymetweather.com/content/climate-change/pair-of-storms-in-the-indian-ocean-cyclone-kaani-heads-for-the-maldives"
+      "title": "印度洋罕見「雙颱」跨赤道並存　貝特朗、卡尼同框",
+      "dek": "南北半球各一熱帶氣旋罕見同時出現在赤道兩側，貝特朗其後減弱，卡尼已侵襲馬爾地夫。",
+      "url": "https://www.watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 5,
-      "title": "庫克群島：氣旋亞尼降為二級",
-      "dek": "緩慢移動的南太平洋氣旋亞尼在納蘇東北方約10公里處減弱，由三級降為二級。",
-      "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
+      "title": "氣旋卡尼罕見登陸馬爾地夫　近5900人緊急疏散",
+      "dek": "馬爾地夫鮮少遭熱帶氣旋直接侵襲，此次27所學校與9處醫療設施受損，但未傳重大災情。",
+      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
     },
     {
       "rank": 6,
-      "title": "普卡普卡遭兩起氣旋侵襲，流失13.2公尺海岸線",
-      "dek": "庫克群島偏遠環礁普卡普卡因氣旋哈維爾與亞尼接連侵襲，侵蝕流失逾13公尺海岸線，未傳出人員傷亡。",
-      "url": "https://pina.com.fj/2026/12/18/pukapuka-loses-13-2-metres-of-shoreline-after-two-cyclones/"
+      "title": "氣旋亞尼增強至三級　庫克群島北部一度發布警報",
+      "dek": "中心氣壓一度降至965百帕，普卡普卡與納蘇環礁曾面臨三級氣旋威脅。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
     },
     {
       "rank": 7,
-      "title": "熱帶氣旋哈維爾增強，萬那杜發布新沿岸警報",
-      "dek": "哈維爾由殘餘環流重新增強為一級氣旋，促使萬那杜北部多省發布沿岸警報。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "氣旋亞尼減弱至二級　庫克群島環礁幸未遭最嚴重衝擊",
+      "dek": "風暴緩慢移動，普卡普卡與納蘇環礁似已避開最惡劣天候。",
+      "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
     },
     {
       "rank": 8,
-      "title": "2026至27年南半球氣旋季展望：三大洋域訊號不一",
-      "dek": "Weathernews示警西南印度洋及南太平洋活動可能偏多，但官方氣象機構預測因強聖嬰現象，西南印度洋活動將偏少。",
-      "url": "https://sea.weathernews.com/resources/202612/315"
+      "title": "氣旋亞尼掃過普卡普卡環礁　屋頂遭掀翻、樹木連根拔起",
+      "dek": "當地陣風估達每小時130至190公里，所幸未傳出人員傷亡。",
+      "url": "https://outremers360.com/bassin-pacifique-appli/toitures-arrachees-arbres-deracines-le-cyclone-yani-balaye-pukapuka-aux-iles-cook-sans-faire-de-victimes"
     },
     {
       "rank": 9,
-      "title": "聖嬰現象有利西南印度洋氣旋季趨緩",
-      "dek": "世界氣象組織指出，受強烈聖嬰事件影響，本季西南印度洋氣旋活動有七成機率低於平均。",
-      "url": "https://wmo.int/es/node/39194"
+      "title": "南半球2026至27年氣旋季展望：三大洋域信號不一",
+      "dek": "受強勁聖嬰現象影響，氣象機構預測明年上半年熱帶氣旋生成數將高於歷史平均。",
+      "url": "https://sea.weathernews.com/resources/202612/315"
     },
     {
       "rank": 10,
-      "title": "菲律賓氣象署曾預測：年底前仍可能再生成颱風（已遭取代之預測）",
-      "dek": "菲律賓氣象署11月較早預測不排除年底前再有颱風進入責任區，此說法已被12月18日「無氣旋」聲明取代。",
-      "url": "https://tribune.net.ph/2026/11/10/pagasa-another-typhoon-possible-before-end-of-2026"
+      "title": "聖誕節前夕　澳洲周邊熱帶氣旋風險升高",
+      "dek": "西北外海異常溫暖海溫恐助長珊瑚海熱帶低壓群，澳洲本季首個氣旋機率上升。",
+      "url": "https://apac.dtn.com/mining/australias-tropical-cyclone-risk-increasing-before-christmas/"
     }
   ]
 }
