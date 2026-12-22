@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T11:09:00+08:00",
+  "generated_at": "2026-12-22T12:09:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣本島或離島發布海上颱風警報或陸上颱風警報，西北太平洋海域亦無熱帶氣旋發展，此一平靜狀態預期將持續到年底。",
+  "alert_desc": "中央氣象署目前未對台灣發布任何海上或陸上颱風警報，西太平洋與菲律賓海域亦無熱帶氣旋逼近；近期唯一值得留意的全球熱帶氣旋事件發生在印度洋。",
   "region_watch": {
     "region": "台中",
-    "text": "台中目前無任何颱風直接影響，風雨與停班停課皆非目前議題；上一次因颱風相關的停班停課紀錄為十月颱風樺加沙侵台期間。"
+    "text": "目前無直接影響。目前並無任何颱風或熱帶氣旋影響台灣，中央氣象署並未發布海上或陸上颱風警報；台中地區並無因颱風而停班停課的情形，近期天氣變化主要受大陸冷氣團影響。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "今冬台灣無颱風威脅　真正的風暴紀錄正在南半球上演",
-    "dek": "中央氣象署目前未發布任何海上或陸上颱風警報，但南半球近日接連出現四個熱帶氣旋，其中一個甚至刷新緯度紀錄。"
+    "title": "台灣暫無颱風威脅　冬至迎大陸冷氣團",
+    "dek": "中央氣象署未發布颱風警報，印度洋罕見雙颱事件成近期國際焦點。"
   },
   "headline_body": [
-    "台灣目前沒有颱風接近，也沒有任何海上或陸上颱風警報生效。隨著十二月進入西北太平洋颱風季尾聲，中央氣象署的預報重心已轉向大陸冷氣團與東北季風，中部地區氣溫預估僅攝氏十至十四度，與侵台風雨無關。對台灣而言，這是一段少見的平靜期。",
-    "然而，真正值得關注的熱帶氣旋新聞，這個月發生在赤道附近與南半球。根據美國媒體 Watchers.news 與 NewsBytes 報導，氣旋「柏川」（Bertrand）本月九日在西南印度洋增強至美國聯合颱風警報中心（JTWC）認定的四級強度，成為南半球有紀錄以來，在如此偏北緯度（約南緯4.6度）形成的最強熱帶氣旋之一。柏川在馬達加斯加以東海域逼近模里西斯與羅德里格斯島後轉向海上，強度逐漸減弱，預計十二月十七日前後轉為副熱帶氣旋。",
-    "印度媒體 Deccan Herald 指出，柏川與同一時間在赤道以北形成的氣旋「卡尼」（Kaani）構成罕見的「雙颱」配置，氣象學者形容這種南北半球氣旋同時逼近赤道的現象極為少見。據新聞網站 Beinsure 報導，卡尼於十二月十一日登陸馬爾地夫南部環礁，帶來豪雨、強風與海水倒灌，當地官方統計後續調查顯示有二十七所學校與九處醫療設施受損，馬爾地夫媒體稱此為當地近一百四十八年來首見的同類風暴。",
-    "與此同時，南太平洋的庫克群島本月也接連受創。根據《自然世界新聞》（Nature World News）報導，氣旋「亞尼」（Yani）十二月十四日增強至三級，中心氣壓約965百帕，促使當地對北庫克群島的普卡普卡與納蘇環礁發布警報；法語媒體《新喀里多尼亞新聞》（LNC.nc）報導，亞尼十五、十六日自普卡普卡外海數十公里處掠過，陣風時速達一百三十至一百九十公里，造成明顯損害，是庫克群島一個月內第二度遭氣旋侵襲。此外，氣旋「札維爾」（Xavier）本月三日也曾在萬那杜附近增強至一級。日本氣象企業 Weathernews 十二月十七日發布的展望指出，受正印度洋偶極與強聖嬰背景影響，西南印度洋明年上半年氣旋活動可望高於平均，南太平洋則接近正常。",
-    "回顧台灣今年風季，上一個直接侵襲本島的系統是十月的颱風「樺加沙」（Champi）。《半島電視台》報導，該颱風造成一人死亡、數百人受傷，逾十六萬七千戶一度停電，近千架班機取消。聯合新聞網的年度回顧指出，今年秋季西北太平洋僅生成九個颱風，低於氣候平均的10.8個，專家期盼明年風調雨順。"
+    "台灣在冬至前夕出現入冬以來最明顯的一波降溫，但氣象界真正的焦點，卻落在地球另一端——北印度洋與南印度洋同時現身的兩個熱帶氣旋。根據中央氣象署資料，截至12月22日，台灣本島及周邊海域並未發布任何海上或陸上颱風警報，是今年秋季以來少見的平靜局面。",
+    "這樣的平靜格外引人注意。上一次重創台灣的颱風Champi，十月間造成一人死亡、數百人受傷，全島幾乎籠罩在陸上颱風警報之下，近千航班取消；短短兩個月後，西太平洋卻風平浪靜。這也呼應了中央氣象署先前的示警——該署十一月底發布新聞稿指出，尼諾3.4指數已超過3.0，「超級聖嬰」現象確立且預料將持續到2027年春季，去年秋季西太平洋僅生成九個颱風，低於30年平均的10.8個。菲律賓大氣地理天文服務署（PAGASA）也在本月表示，目前責任海域內外均未監測到低壓區或熱帶氣旋，今年剩餘時間菲律賓料將持續無颱風。",
+    "眼下台灣面臨的，是即將到來的入冬首波大陸冷氣團。中央氣象署預報員曾昭誠向中央社表示，這波冷空氣將於週末前後抵達，部分地區氣溫恐降至攝氏10度左右，北部與東北部將有降雨，屬季節性冷鋒天氣型態，與熱帶氣旋無關。",
+    "國際間唯一稱得上「罕見」的氣象事件，發生在印度洋。報導指出，北印度洋氣旋Kaani與南印度洋氣旋Bertrand本月上旬在赤道兩側幾乎同時盤旋，寫下少見紀錄。Kaani於12月11日登陸馬爾地夫拉姆環礁，是當地近150年來首度遭主要氣旋直接侵襲，馬爾地夫總統穆伊祖因而宣布全國進入災難狀態，約5000名居民自30座島嶼撤離，27所學校與9處醫療機構受損。同一時間，Bertrand增強至相當於四級颱風強度，成為南半球有紀錄以來緯度最高的主要熱帶氣旋，但當地未傳出重大災情。兩個系統均已於12月中旬減弱或消散，不過部分科學家預測，北印度洋12月底前仍可能再生成第五個氣旋。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "柏川創緯度紀錄後減弱　雙颱「卡尼」同時襲擊馬爾地夫",
-      "dek": "西南印度洋氣旋柏川本月九日增強至四級強度，是南半球有紀錄以來最偏北的強烈熱帶氣旋之一。",
+      "title": "罕見雙颱　赤道兩側同時現身",
+      "dek": "北印度洋氣旋Kaani與南印度洋氣旋Bertrand同步生成，寫下氣象紀錄。",
       "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 2,
-      "title": "氣旋柏川緯度破紀錄　專家稱南半球罕見個案",
-      "dek": "柏川在南緯約4.6度達到主要颶風等級強度，刷新南半球熱帶氣旋緯度紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "Kaani登陸馬爾地夫　近150年首見",
+      "dek": "強烈氣旋重創馬爾地夫，逾5000人撤離，27校9處醫療機構受損。",
+      "url": "https://www.khaleejtimes.com/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
       "rank": 3,
-      "title": "赤道南北「雙颱」同框　氣象學者稱十二月罕見現象",
-      "dek": "氣旋柏川與卡尼分別在赤道南北同時活躍，被形容為歷史上少見的雙颱配置。",
-      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+      "title": "Bertrand創南半球緯度紀錄",
+      "dek": "氣旋Bertrand增強至四級強度，成南半球緯度最高主要熱帶氣旋。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 4,
-      "title": "氣旋卡尼登陸馬爾地夫　校舍與醫療設施受損",
-      "dek": "卡尼十二月十一日襲擊馬爾地夫南部環礁，當地官方統計逾二十所學校與醫療機構受創。",
-      "url": "https://beinsure.com/news/cyclone-kaani-hits-maldives-major-tropical-storm/"
+      "title": "PAGASA：菲國今年底前恐無颱風",
+      "dek": "氣象專家指菲律賓責任海域目前未監測到任何熱帶系統。",
+      "url": "https://mb.com.ph/2026/12/18/philippines-cyclone-free-until-end-2026-pagasa"
     },
     {
       "rank": 5,
-      "title": "氣旋亞尼增強至三級　逼近北庫克群島",
-      "dek": "南太平洋氣旋亞尼本月中增強至三級，促使普卡普卡與納蘇環礁發布警報。",
-      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
+      "title": "氣象署：超級聖嬰恐延續至明春",
+      "dek": "中央氣象署預測今冬台灣氣溫、雨量偏多，颱風生成數偏少。",
+      "url": "https://www.cwa.gov.tw/Data/service/Newsbb/CH/Newsbb_20261126105419.pdf"
     },
     {
       "rank": 6,
-      "title": "庫克群島一個月內二度遭氣旋侵襲　亞尼掠過釀損害",
-      "dek": "氣旋亞尼以時速逾一百八十公里陣風掠過普卡普卡環礁，為當地一個月內第二起氣旋災情。",
-      "url": "https://www.lnc.nc/article/aux-iles-cook-un-deuxieme-cyclone-en-un-mois-provoque-d-importants-degats"
-    },
-    {
-      "rank": 7,
-      "title": "氣旋札維爾逼近萬那杜　聯合颱風警報中心發布警報",
-      "dek": "本月稍早形成的氣旋札維爾在萬那杜外海增強至一級，是南半球本輪氣旋群中最早出現的系統。",
-      "url": "https://www.defconlevel.com/alert/2026-12-03-joint-typhoon-warning-center-tropical-cyclone-xavier"
-    },
-    {
-      "rank": 8,
-      "title": "Weathernews發布展望　西南印度洋明年上半年氣旋活動估偏多",
-      "dek": "氣象企業Weathernews指出，受印度洋偶極與聖嬰現象影響，明年一至六月西南印度洋氣旋活動可望高於平均。",
+      "title": "Weathernews發布南半球氣旋展望",
+      "dek": "報告指超強聖嬰效應將持續至明年3月，各海域風險不一。",
       "url": "https://sea.weathernews.com/resources/202612/315"
     },
     {
+      "rank": 7,
+      "title": "WMO：西南印度洋氣旋季恐較平靜",
+      "dek": "世界氣象組織預期聖嬰現象將壓抑西南印度洋熱帶氣旋活動。",
+      "url": "https://wmo.int/es/node/39194"
+    },
+    {
+      "rank": 8,
+      "title": "北印度洋恐再生成第五颱",
+      "dek": "科學家預測12月底前北印度洋可能形成今年第五個氣旋。",
+      "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178"
+    },
+    {
       "rank": 9,
-      "title": "回顧十月颱風「樺加沙」侵台　一死數百人輕重傷",
-      "dek": "今年秋季唯一直接侵襲台灣的颱風樺加沙造成大規模停電與班機取消。",
+      "title": "回顧：颱風Champi重創台灣",
+      "dek": "十月強颱造成一死數百傷，近千航班取消，全島發布陸上警報。",
       "url": "https://aljazeera.com/news/2026/10/23/typhoon-champi-hits-taiwan-killing-one-and-injuring-350"
     },
     {
       "rank": 10,
-      "title": "回顧2026風季　專家盼來年風調雨順",
-      "dek": "台灣氣象專家統計指出，今年秋季西北太平洋颱風生成數低於氣候平均，期盼明年侵台災情減少。",
-      "url": "https://udn.com/news/story/7266/9238371"
+      "title": "入冬首波大陸冷氣團將報到",
+      "dek": "氣象署預報冬至前後氣溫探10度，北部東北部有雨。",
+      "url": "https://focustaiwan.tw/society/202612160023"
     }
   ]
 }
