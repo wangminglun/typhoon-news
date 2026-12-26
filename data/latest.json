@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T18:09:00+08:00",
+  "generated_at": "2026-12-26T19:05:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣海域或陸地發布海上颱風警報或陸上颱風警報；西北太平洋颱風季已趨於靜止，國內天氣焦點轉為一波強烈大陸冷氣團。",
+  "alert_desc": "中央氣象署目前未對台灣海域或陸地發布海上颱風警報或陸上颱風警報；近期也無熱帶氣旋接近台灣周邊海域，國內天氣焦點為一波強烈大陸冷氣團。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響。台中市目前並未受到任何熱帶系統影響，本周天氣由一波強烈大陸冷氣團主導，27日清晨低溫探8至10度，並無颱風相關之風雨或停班停課情況。"
+    "text": "目前無直接影響。台中市目前未受任何熱帶系統影響，本周天氣由一波強烈大陸冷氣團主導，氣溫下滑、北部局部地區有零星降雨，但並無颱風相關之風雨或停班停課情況。"
   },
   "quick_links": [
     {
@@ -22,75 +22,75 @@
     }
   ],
   "headline": {
-    "title": "台灣無颱風威脅　強烈冷氣團27日清晨將襲中北部探8度　南半球則颱風活躍",
-    "dek": "中央氣象署目前未發布任何海上或陸上颱風警報，國內天氣焦點轉為一波強烈大陸冷氣團，而南半球與北印度洋海域的熱帶氣旋活動則持續牽動國際氣象觀察。"
+    "title": "無颱風逼近　台灣迎寒流　南半球颶風接力成災",
+    "dek": "中央氣象署未發布任何颱風警報，此刻真正牽動全球目光的風暴，全集中在赤道以南的太平洋與印度洋。"
   },
   "headline_body": [
-    "台灣目前並未受到任何颱風威脅。根據中央氣象署資料，截至12月26日，國內並無任何海上颱風警報或陸上颱風警報生效，上一次發布警報的薔琵颱風已於10月解除，此後再無新颱風系統逼近台灣本島，台中及中北部地區目前也未受任何熱帶氣旋直接影響。",
-    "真正牽動國內民眾生活的，是一波強烈大陸冷氣團。中央社報導，中央氣象署預報員鄭皆仁指出，冷空氣將自12月25日起南下，中部以北及宜蘭地區氣溫明顯下降，27日清晨中部以北平地低溫下探8至10度，南部及花東則約11至14度，當天北部、宜蘭、花蓮白天高溫也僅攀升至12至15度，26日夜間至27日清晨，3000公尺以上高山有零星降雪機率，北部局部地區甚至1500至2000公尺以上就可能見雪。獨立氣象觀測者吳德榮則依中央社報導評估，這是入冬以來首波強烈大陸冷氣團，乾冷特性將使冷颼颼天氣持續至28日清晨，台南以北平地恐低於10度，新竹、苗栗一帶平地甚至可能跌破6度，較官方預報更為嚴峻。這起事件純屬冬季冷氣團效應，與任何熱帶氣旋皆無關聯。",
-    "放眼全球，熱帶氣旋活動目前集中於正值旺季的南半球及北印度洋海域。法新社相關報導顯示，熱帶氣旋Zita原本直撲法屬玻里尼西亞土阿莫土群島，法國當局一度對杭吉羅亞、蒂凱豪、馬泰瓦及馬卡泰亞等島嶼發布紅色警戒，馬泰瓦島近半居民撤離；據法國媒體L'Info Durable引述法新社報導，Zita已於12月24日降級為低氣壓，但仍有四座環礁維持警戒。稍早的12月上旬，南印度洋的Bertrand與北印度洋的Kaani形成罕見的「赤道雙胞颱風」並肩現身，根據Khaleej Times引述法新社報導，Kaani更在馬爾地夫造成近150年來首次重大氣旋直接登陸，總統穆伊祖宣布全國進入緊急狀態，約5000名居民撤離；兩風暴目前皆已減弱消散。南太平洋庫克群島的普卡普卡環礁則因氣旋亞尼（Yani）與澤維爾（Xavier）接連侵襲，海岸線流失達13.2公尺。",
-    "菲律賓大氣地球物理暨天文服務署（PAGASA）則表示，截至年底前，菲律賓受新熱帶氣旋侵襲的機率偏低，目前責任區內外均未監測到低氣壓或氣旋生成。隨著西北太平洋（台灣所在海域）持續平靜，未來數週國際氣旋動態預料仍將以南半球及印度洋海域為主要觀測焦點。"
+    "聖誕節前夕，台灣的天氣話題與颱風無關。中央氣象署目前未發布海上或陸上颱風警報，近期也沒有任何熱帶氣旋接近台灣周邊海域。根據中央社報導，真正逼近的是一波強烈大陸冷氣團，預計自12月25日起影響全台，中部以北低地氣溫到27日清晨將探至攝氏9至11度，北部並有零星降雨，高海拔山區則可能降雪。換言之，這個週末台灣人要準備的是厚外套，而不是防颱用品。",
+    "台灣的平靜並非特例，而是整個西北太平洋的季節性寫照。菲律賓大氣地球物理暨天文服務署（PAGASA）在12月18日與21日接連發布的預警中明確表示，目前菲律賓責任區內外均未監測到任何低壓帶或熱帶氣旋，並研判在今年剩餘時間內，很可能不會再有新的風暴生成。南海也罕見地度過了一段異常漫長的無颱風空窗期。這也解釋了為何今年對台灣衝擊最深的風暴，早在兩個月前便已寫下句點——據印尼財經媒體CNBC Indonesia的年度回顧，10月重創台灣的超級颱風「樺帕」(Champi)，以近每小時296公里的巔峰風速，被列為2026年全年最強風暴。",
+    "然而，風暴活動並未真正停歇，只是舞台轉移到了南半球。據法新社消息來源轉載於法國媒體《L'Info Durable》，熱帶氣旋「吉塔」(Zita)在掠過大溪地後雖已減弱，但南太平洋法屬玻里尼西亞的航加羅阿（Rangiroa）、蒂凱豪（Tikehau）等四座環礁仍維持紅色警戒，馬塔伊瓦（Mataiva）環礁更有近半居民因淹沒疑慮而撤離。而在此之前，氣旋「雅尼」(Yani)已於12月中增強至第三級強度，據Nature World News報導，其掠過庫克群島北部的普卡普卡環礁時，陣風一度達每小時190公里，使該國一個月內兩度遭風暴直擊。",
+    "更引人矚目的是印度洋上演的「雙颱共舞」：據氣象媒體Watchers.News，氣旋「伯特蘭」(Bertrand)一度逼近南緯僅500公里處，打破南半球熱帶氣旋緯度紀錄，而同期北印度洋的氣旋「卡尼」(Kaani)則在馬爾地夫造成近150年來首次直接登陸，促使該國總統穆伊祖宣布全國進入災難狀態，所幸未傳重大傷亡。整體而言，在反聖嬰年景下，熱帶氣旋能量明顯南移，台灣與西太平洋近期可望持續風平浪靜。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "氣旋Zita逼近法屬玻里尼西亞　土阿莫土群島聖誕前夕拉警報",
-      "dek": "熱帶氣旋Zita逼近法屬玻里尼西亞北部土阿莫土群島，法國當局發布紅色警戒並疏散部分居民，預料將於聖誕節期間逐漸減弱。",
-      "url": "https://stephanelarue.com/zita-a-mataiva-des-habitants-sont-restes-sur-l-atoll-menace-de-submersion/"
+      "title": "寒流報到　中部以北探攝氏9度",
+      "dek": "中央社報導，強烈大陸冷氣團將於聖誕節期間南下，中部以北低地清晨低溫直探9至11度，高山並有降雪機會。",
+      "url": "https://www.cna.com.tw/news/ahel/202612210242.aspx"
     },
     {
       "rank": 2,
-      "title": "Zita降級為低氣壓　玻里尼西亞四座環礁仍維持警戒",
-      "dek": "法新社報導，氣旋Zita已減弱為低氣壓等級，但土阿莫土群島仍有四座環礁持續處於警戒狀態。",
-      "url": "https://www.linfodurable.fr/polynesie-la-depression-zita-saffaiblit-mais-quatre-atolls-restent-en-alerte-60148"
-    },
-    {
-      "rank": 3,
-      "title": "庫克群島普卡普卡環礁遭雙颱侵襲　海岸線流失13.2公尺",
-      "dek": "太平洋島嶼新聞協會報導，氣旋亞尼與澤維爾接連侵襲庫克群島普卡普卡環礁，造成房屋受損及嚴重海岸侵蝕，所幸無人傷亡。",
-      "url": "https://pina.com.fj/2026/12/18/pukapuka-loses-13-2-metres-of-shoreline-after-two-cyclones/"
-    },
-    {
-      "rank": 4,
-      "title": "史上最強赤道雙颱之一　Bertrand重創紀錄後逐漸減弱",
-      "dek": "南印度洋氣旋Bertrand曾創下南半球史上緯度最高的強烈熱帶氣旋紀錄，與北半球雙胞氣旋Kaani同時現身赤道兩側，如今雙雙減弱消散。",
-      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
-    },
-    {
-      "rank": 5,
-      "title": "馬爾地夫近150年來首遭氣旋直接登陸",
-      "dek": "法新社報導，氣旋Kaani成為馬爾地夫近150年來首個直接登陸的強烈熱帶氣旋，總統穆伊祖宣布全國進入緊急狀態，約5000名居民撤離。",
-      "url": "https://www.khaleejtimes.com/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
-    },
-    {
-      "rank": 6,
-      "title": "赤道兩側同時現身雙颱　科學家直呼罕見",
-      "dek": "南半球Bertrand與北半球Kaani罕見地在赤道兩側同步形成強烈氣旋，科學家認為強聖嬰現象可能是促成此一異常現象的因素之一。",
-      "url": "https://www.downtoearth.org.in/climate-change/twin-cyclones-spinning-close-to-the-equator-intrigue-climate-scientists"
-    },
-    {
-      "rank": 7,
-      "title": "PAGASA：菲律賓年底前不太可能再有新颱風侵襲",
-      "dek": "菲律賓大氣地球物理暨天文服務署表示，責任區內外目前皆未監測到低氣壓或熱帶氣旋，年底前菲國再遭新颱風侵襲的機率偏低。",
+      "title": "PAGASA：今年恐無新颱風生成",
+      "dek": "菲律賓氣象機關PAGASA表示，目前未監測到任何熱帶擾動，預期2026年剩餘時間內不會再有新風暴形成。",
       "url": "https://mb.com.ph/2026/12/21/no-more-tropical-cyclones-likely-until-end-of-2026pagasa"
     },
     {
+      "rank": 3,
+      "title": "菲律賓海域持續「零颱風」",
+      "dek": "PAGASA稍早預警即已指出，責任海域內外均無熱帶氣旋跡象，年底前菲律賓可望維持無風暴狀態。",
+      "url": "https://mb.com.ph/2026/12/18/philippines-cyclone-free-until-end-2026pagasa"
+    },
+    {
+      "rank": 4,
+      "title": "氣旋「賽維爾」威脅萬那杜沿岸",
+      "dek": "據RUS Tourism News報導，熱帶氣旋賽維爾（Xavier）12月初在南太平洋重新增強為一級氣旋，萬那杜發布沿岸警報並預估有大雨風險。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+    },
+    {
+      "rank": 5,
+      "title": "氣旋「雅尼」襲庫克群島　掀翻屋頂",
+      "dek": "Nature World News報導，氣旋雅尼增強至第三級並掠過北庫克群島，陣風達每小時190公里，為該國一個月內第二度遭風暴侵襲。",
+      "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
+    },
+    {
+      "rank": 6,
+      "title": "「吉塔」成形　威脅法屬玻里尼西亞聖誕假期",
+      "dek": "RUS Tourism News引述斐濟與法國氣象機構消息指出，熱帶氣旋吉塔生成，法國當局對九座北圖阿莫土群島發布旅遊警示。",
+      "url": "https://www.rustourismnews.com/2026/12/22/tropical-cyclone-zita-threatens-christmas-holidays-in-french-polynesia/"
+    },
+    {
+      "rank": 7,
+      "title": "吉塔減弱　四環礁仍處紅色警戒",
+      "dek": "法國媒體《L'Info Durable》引述法新社報導，吉塔掠過大溪地後轉弱，但多座環礁仍維持警戒，部分居民已緊急撤離。",
+      "url": "https://www.linfodurable.fr/polynesie-la-depression-zita-saffaiblit-mais-quatre-atolls-restent-en-alerte-60148"
+    },
+    {
       "rank": 8,
-      "title": "強烈大陸冷氣團南下　27日清晨中部以北低溫下探8至10度",
-      "dek": "中央氣象署預報，強烈冷氣團將自12月25日起影響台灣，27日清晨中部以北平地低溫探8至10度，高山並有零星降雪機率。",
-      "url": "https://www.cna.com.tw/news/ahel/202612240280.aspx"
+      "title": "「伯特蘭」改寫南半球颱風緯度紀錄",
+      "dek": "據Watchers.News報導，氣旋伯特蘭一度逼近赤道以南僅500公里處，寫下南半球強烈熱帶氣旋新紀錄後逐漸減弱。",
+      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 9,
-      "title": "吳德榮：明轉冷至28日清晨　竹苗平地探6度以下",
-      "dek": "氣象觀測者吳德榮指出，此波為入冬首波強烈大陸冷氣團，將使台灣轉冷至28日清晨，新竹、苗栗一帶平地氣溫恐探6度以下。",
-      "url": "https://www.cna.com.tw/news/ahel/202612240023.aspx"
+      "title": "「卡尼」登陸馬爾地夫　近150年首見",
+      "dek": "《金融快報》等多家外媒報導，氣旋卡尼罕見直接登陸馬爾地夫，總統穆伊祖宣布全國進入災難狀態，但未傳重大損害。",
+      "url": "https://thefinancialexpress.com.bd/asia/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
     },
     {
       "rank": 10,
-      "title": "2026-27南半球颱風季展望　三大洋盆信號不一",
-      "dek": "Weathernews最新季節展望指出，2026-27南半球氣旋季中西部洋盆活動可能較活躍，而東太平洋與馬達加斯加周邊海域則相對平靜。",
-      "url": "https://sea.weathernews.com/resources/202612/315"
+      "title": "回顧2026年最強風暴：超強颱風樺帕",
+      "dek": "印尼財經媒體CNBC Indonesia年度盤點指出，10月重創台灣的超級颱風樺帕以近296公里時速風速，為全年最強風暴。",
+      "url": "https://www.cnbcindonesia.com/research/20261222154447-128-796405/teror-dari-langit-10-badai-topan-paling-mengerikan-tahun-ini"
     }
   ]
 }
