@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T07:10:00+08:00",
+  "generated_at": "2026-12-27T08:10:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未對台灣周邊海域或陸地發布海上颱風警報或陸上颱風警報。一股強烈大陸冷氣團預計於12月25日南下，中部以北低溫下探攝氏11度左右，與颱風全然無關。菲律賓氣象機構PAGASA同樣表示，責任區內外目前均未監測到低壓區或熱帶氣旋。全球焦點轉向南半球：熱帶氣旋Zita掠過法屬玻里尼西亞土阿莫土群島，稍早發生的Bertrand與Kaani「雙颱」事件更是逾150年來罕見。",
+  "alert_desc": "中央氣象署目前未對台灣周邊海域或陸地發布海上颱風警報或陸上颱風警報，西北太平洋與菲律賓責任區內外均未監測到低壓區或熱帶氣旋。全球焦點轉向南半球與印度洋：熱帶氣旋季塔逼近法屬玻里尼西亞，稍早的卡尼登陸馬爾地夫，以及貝特朗刷新緯度紀錄的「雙氣旋」事件同樣受矚目。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無任何颱風或熱帶氣旋直接影響台中，中央氣象署亦未發布海上或陸上颱風警報；台中目前僅受耶誕節前後南下的強烈大陸冷氣團影響，氣溫明顯偏低，但非颱風相關停班停課情形。"
+    "text": "目前無任何颱風或熱帶氣旋直接影響台中，中央氣象署亦未發布海上或陸上颱風警報；台中現階段無因颱風系統導致的風雨或停班停課情形。"
   },
   "quick_links": [
     {
@@ -22,77 +22,75 @@
     }
   ],
   "headline": {
-    "title": "台灣颱風假期平靜　南半球風季正值高峰",
-    "dek": "中央氣象署未發布任何颱風警報，南太平洋與印度洋熱帶氣旋活動熱絡"
+    "title": "台灣今無颱風警報　南半球氣旋季正旺",
+    "dek": "中央氣象署未發布警報，南太平洋與印度洋多個強烈氣旋牽動全球氣候版圖"
   },
   "headline_body": [
-    "今年聖誕假期前後，台灣並未出現任何颱風蹤影。中央氣象署目前未發布海上或陸上颱風警報，鋒面與冷氣團才是近日預報的主角——一股強烈大陸冷氣團預計於12月25日南下，中部以北低溫下探攝氏11度左右，與颱風全然無關。",
-    "這樣的平靜，與南半球正值活躍期的熱帶氣旋季形成鮮明對比。根據JTWC（美國聯合颱風警報中心）通報，過去30天內，南太平洋與印度洋一帶已累計發布至少10次中度以上強度的熱帶氣旋警報，顯示該區域正經歷一段異常活躍的風季，也讓今年年底的全球焦點，從通常由西北太平洋主導的颱風版圖，轉移至南半球。",
-    "其中最受矚目的是熱帶氣旋麗塔（Zita）。據NatureWorldNews報導，麗塔在法屬玻里尼西亞北側一度增強，預報機構隨後指出，該系統將在向南移入開闊洋面後迅速減弱；即便如此，當局仍對土阿莫土群島西北側的蒂凱豪、朗伊羅亞、馬塔伊瓦與馬克特亞等四座環礁維持警戒，陣風預測從原先的每小時150公里下修至110至130公里，馬塔伊瓦島上約140名居民已於聖誕假期前撤往大溪地。",
-    "麗塔來襲之前，南半球才剛經歷一場逾150年來罕見的「雙颱」事件。據Watchers.News報導，熱帶氣旋伯特蘭（Bertrand）成為南半球史上緯度最北的強烈熱帶氣旋紀錄保持者，而在赤道另一側幾乎同時生成的卡尼（Kaani），則於12月11日直接登陸馬爾地夫；截至12月15日，伯特蘭強度已減弱至氣旋等級以下。",
-    "與此同時，菲律賓氣象機構PAGASA於12月21日表示，菲律賓責任區內外目前均未監測到低壓區或熱帶氣旋，且年底前形成新系統的機率偏低。這項評估與中央氣象署對台灣的研判相互呼應：西北太平洋在10月底的颱風燦樹（Champi）掠過台灣後，整個海域已轉趨沉寂。",
-    "不過，風平浪靜恐怕不會持續太久。據氣象企業Weathernews的季節展望，南半球2027年1月至6月間預計將形成7至10個熱帶風暴或氣旋，高於5.9個的歷史平均值，南太平洋海域活躍度可能偏高。換言之，台灣眼下的平靜，更像是全球熱帶氣旋版圖轉移下的暫時喘息，而非風季的終點。"
+    "截至今日（12月27日），台灣上空風平浪靜。中央氣象署並未發布海上或陸上颱風警報，距離上一個侵台警報——十月下旬的颱風「薔琵」——已超過兩個月。菲律賓大氣地球物理暨天文服務署（PAGASA）也在12月21日證實，該機構目前未監測到任何低壓區或熱帶氣旋出現在菲律賓責任區內外，預料到年底前形成新風暴的機率偏低，一週內多為東北季風與風切線主導的穩定天氣。對台灣與整個西太平洋而言，十二月向來是全年颱風活動最沉寂的月份，今年也不例外。",
+    "然而，全球熱帶氣旋舞台並未因此安靜下來，焦點已轉移至南半球與印度洋——這正是今年隨強烈聖嬰現象升溫的另一條戰線。據法屬玻里尼西亞地區媒體《RUS Tourism News》報導，熱帶氣旋「季塔」（Zita）於12月22日逼近大溪地與莫雷阿島，當局對土阿莫土群島的朗伊羅阿、蒂凱豪等環礁發布紅色警戒，約140名馬塔伊瓦島居民撤往大溪地，航空公司也取消多班航線。《Nature World News》指出，斐濟氣象局將季塔評為一級熱帶氣旋，風速約每小時120公里，原預計於聖誕夜當天減弱通過大溪地以東海域。",
+    "此前，印度洋與南太平洋更出現數起罕見天文現象。《Khaleej Times》報導，氣旋「卡尼」（Kaani）12月11日在馬爾地夫拉姆環礁登陸，是當地近150年來首次遭強烈氣旋直接侵襲，總統穆伊祖事前宣布全國進入災難狀態，約五千餘人撤離。科普媒體《IFLScience》與《NewsBytes》分別報導，卡尼與南半球氣旋「貝特朗」（Bertrand）幾乎同時在赤道兩側反向旋轉，貝特朗更以強度逼近主要颶風等級、距赤道僅約500公里，刷新南半球氣旋緯度紀錄。另有氣旋「亞尼」（Yani）接連侵擾庫克群島與斐濟，據《Les Nouvelles Calédoniennes》報導造成庫克群島一個月內第二次重大災情。",
+    "展望未來，據《Weathernews》東南亞分部12月17日發布的季節展望，西南印度洋明年上半年氣旋活動預料將高於正常水準，澳洲區域則偏低，整體氣候格局仍由這波聖嬰現象主導。台灣與西太平洋目前雖暫無風暴威脅，但南半球的活躍態勢提醒外界，全球暖化與聖嬰年份下，熱帶氣旋的生成熱點正在悄悄轉移。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "麗塔減弱　土阿莫土四環礁仍戒備",
-      "dek": "法屬玻里尼西亞撤離百餘居民，陣風預測下修至每小時110至130公里",
-      "url": "https://www.natureworldnews.com/articles/74681/20261223/cyclone-zita-strengthens-north-french-polynesia-forecasters-expect-quick-decline.htm"
+      "title": "氣旋「季塔」逼近法屬玻里尼西亞　聖誕假期土阿莫土群島拉紅色警戒",
+      "dek": "據《RUS Tourism News》報導，熱帶氣旋季塔逼近大溪地與莫雷阿島，當局對多個環礁發布紅色警戒並撤離居民",
+      "url": "https://www.rustourismnews.com/2026/12/22/tropical-cyclone-zita-threatens-christmas-holidays-in-french-polynesia/"
     },
     {
       "rank": 2,
-      "title": "赤道兩側同生雙颱　創150年罕見紀錄",
-      "dek": "伯特蘭創南半球最北紀錄，卡尼登陸馬爾地夫",
-      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
+      "title": "季塔增強為一級氣旋　預報員估將迅速減弱",
+      "dek": "《Nature World News》指出，斐濟氣象局將季塔列為一級熱帶氣旋，風速約每小時120公里，法國預報機構則認為其強度仍屬強烈熱帶低氣壓",
+      "url": "https://www.natureworldnews.com/articles/74681/20261223/cyclone-zita-strengthens-north-french-polynesia-forecasters-expect-quick-decline.htm"
     },
     {
       "rank": 3,
-      "title": "強烈冷氣團南下　取代颱風主導台灣耶誕預報",
-      "dek": "中央氣象署：無颱風警報，週五起低溫下探攝氏11度",
-      "url": "https://www.cna.com.tw/news/ahel/202612210242.aspx"
+      "title": "近150年首見　氣旋「卡尼」直撲馬爾地夫",
+      "dek": "《Khaleej Times》報導，氣旋卡尼12月11日在馬爾地夫拉姆環礁登陸，總統穆伊祖宣布全國進入災難狀態，數千人撤離",
+      "url": "https://www.khaleejtimes.com/asia/maldives-hit-by-cyclone-for-first-time-in-nearly-150-years"
     },
     {
       "rank": 4,
-      "title": "PAGASA：年底前菲律賓不太可能再現颱風",
-      "dek": "責任區內外均未監測到低壓區或熱帶氣旋",
-      "url": "https://mb.com.ph/2026/12/21/no-more-tropical-cyclones-likely-until-end-of-2026pagasa"
+      "title": "赤道兩側同時轉動　罕見「雙氣旋」卡尼與貝特朗震驚氣象學界",
+      "dek": "科普媒體《IFLScience》報導，氣旋卡尼與貝特朗分別在南北半球幾乎同時增強並反向旋轉，科學家稱此現象極為罕見",
+      "url": "https://www.iflscience.com/twin-cyclones-are-spinning-closely-on-both-sides-of-the-equator-a-situation-meteorologists-have-called-insane-85447"
     },
     {
       "rank": 5,
-      "title": "JTWC追蹤南太平洋熱帶氣旋08P逼近大溪地",
-      "dek": "系統位於帕皮提東北方，為30天內第10起中度以上警報",
-      "url": "https://www.defconlevel.com/alert/2026-12-22-joint-typhoon-warning-center-tropical-cyclone-08p"
+      "title": "氣旋「貝特朗」刷新紀錄　成南半球史上最靠近赤道的強烈氣旋",
+      "dek": "據《NewsBytes》報導，貝特朗在距赤道約500公里處增強至主要颶風等級，打破南半球氣旋緯度紀錄，並為模里西斯等地帶來湧浪",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 6,
-      "title": "氣旋札維爾重新增強　萬那杜發布沿岸警報",
-      "dek": "系統恢復一級強度，適逢聖嬰現象引發供水問題",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
-    },
-    {
-      "rank": 7,
-      "title": "氣旋雅妮增強至三級　北庫克群島發警報",
-      "dek": "中心氣壓965百帕，JTWC已於12月16日發布最終警報",
+      "title": "氣旋「亞尼」增強至三級　北庫克群島拉警報",
+      "dek": "《Nature World News》指出，氣旋亞尼於南太平洋增強為三級強烈熱帶氣旋，斐濟氣象中心對北庫克群島的普卡普卡等環礁發布警報",
       "url": "https://www.natureworldnews.com/articles/74445/20261214/cyclone-yani-strengthens-category-3-near-northern-cook-islands.htm"
     },
     {
+      "rank": 7,
+      "title": "斐濟嚴陣以待　氣旋「亞尼」增強引發區域警戒",
+      "dek": "據《The Canberra Times》報導，斐濟當局對增強中的氣旋亞尼發布警戒，連同季塔等系統促使索羅門群島、巴布亞紐幾內亞至紐西蘭一帶同步拉高警覺",
+      "url": "https://www.canberratimes.com.au/story/9215919/warnings-as-fiji-braces-for-strengthening-cyclone/"
+    },
+    {
       "rank": 8,
-      "title": "季節展望：南半球風季將呈偏強趨勢",
-      "dek": "Weathernews預測明年上半年將形成7至10個熱帶氣旋",
-      "url": "https://sea.weathernews.com/resources/202612/315"
+      "title": "一個月內二度受創　庫克群島傳出重大災情",
+      "dek": "法語太平洋媒體《Les Nouvelles Calédoniennes》報導，氣旋亞尼12月中掠過北庫克群島普卡普卡島，為當地一個月內第二個造成重大損害的氣旋",
+      "url": "https://www.lnc.nc/article/aux-iles-cook-un-deuxieme-cyclone-en-un-mois-provoque-d-importants-degats"
     },
     {
       "rank": 9,
-      "title": "澳洲氣象局預告北部季風雨量將偏多",
-      "dek": "BOM示警昆士蘭與北領地雨量高於平均，未發布氣旋警報",
-      "url": "https://www.bom.gov.au/climate/tropical-note/?cid=010tw05"
+      "title": "PAGASA：菲律賓今年底前不太可能再有颱風",
+      "dek": "《Manila Bulletin》報導，菲律賓大氣地球物理暨天文服務署表示目前未監測到低壓區或熱帶氣旋，預料年底前形成新風暴機率偏低",
+      "url": "https://mb.com.ph/2026/12/21/no-more-tropical-cyclones-likely-until-end-of-2026pagasa"
     },
     {
       "rank": 10,
-      "title": "JTWC通報印度洋熱帶氣旋06B持續西移",
-      "dek": "系統位於迪亞哥加西亞東北方，中心氣壓999百帕",
-      "url": "https://www.defconlevel.com/alert/2026-12-08-joint-typhoon-warning-center-tropical-cyclone-06b"
+      "title": "2026-27南半球氣旋展望：三大海域訊號不一",
+      "dek": "據《Weathernews》東南亞分部季節展望，受強烈聖嬰現象影響，西南印度洋明年上半年氣旋活動預料偏多，澳洲區域則偏少",
+      "url": "https://sea.weathernews.com/resources/202612/315"
     }
   ]
 }
