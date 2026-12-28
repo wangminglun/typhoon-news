@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T04:09:00+08:00",
+  "generated_at": "2026-12-29T05:05:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
   "alert_desc": "中央氣象署目前未對任何系統發布海上或陸上颱風警報；西北太平洋颱風季仍處空窗期，近期應留意的是大陸冷氣團與低溫特報，而非颱風。",
   "region_watch": {
     "region": "台中",
-    "text": "目前無直接影響：並無颱風或熱帶氣旋直接影響台中地區天氣，僅隨全台降溫受大陸冷氣團波及，無風雨警示或停班停課情形。"
+    "text": "目前無直接影響：並無活躍颱風或熱帶氣旋影響台中地區，僅隨全台受大陸冷氣團波及而降溫，無風雨警示或停班停課情形。"
   },
   "quick_links": [
     {
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "太平洋颱風季靜悄收官 全球焦點轉向印度洋「赤道雙颱」奇觀",
-    "dek": "菲律賓大氣地球物理暨天文服務署證實西北太平洋年底前無新颱風生成，台灣當前天氣的真正挑戰是強烈大陸冷氣團，而非熱帶氣旋。"
+    "title": "全球颱風季歸於平靜 菲律賓氣象署證實無風暴醞釀",
+    "dek": "從南太平洋減弱消散的熱帶低壓季塔，到印度洋罕見的赤道雙颱，今年全球最後一波熱帶氣旋已相繼落幕，台灣此刻則籠罩在入冬最強寒流之中。"
   },
   "headline_body": [
-    "截至本月稍早，西北太平洋今年颱風季最後一個系統——強烈颱風「百合」（Champi）——已於去年10月消散，此後再無新系統生成，颱風季實質上已進入空窗期。菲律賓大氣地球物理暨天文服務署（PAGASA）氣象專家巴德里納（Obet Badrina）12月21日表示，該機構目前未監測到菲律賓責任區內外有任何熱帶氣旋或低壓區，並研判年底前再有新系統生成的機率偏低；這項判斷推翻了該署11月10日曾提出、認為年底前可能再增一個颱風的預估。PAGASA此前已於12月18日發布類似聲明，指出目前主宰菲律賓天氣的是東北季風、風切線與東風帶，與熱帶氣旋無關。",
-    "對台灣而言，當前真正的天氣新聞是冷空氣，而非颱風。中央社報導，氣象專家吳德榮指出，這波鋒面與大陸冷氣團將持續影響至12月29日前後才會趨緩，北部低地已出現攝氏6到10度的低溫，中央氣象署已針對18個縣市發布低溫特報，並預告元旦前後將有更強一波寒流接力南下。台中除隨全台降溫外，並未受任何熱帶系統風雨直接影響，也無停班停課跡象。",
-    "真正牽動今年末全球氣象界目光的風暴，發生在赤道的另一側。日本氣象企業Weathernews報導，南半球氣旋「百特蘭」（Bertrand）與北印度洋氣旋「卡尼」（Kaani）在150多年的觀測紀錄中，首度於赤道兩側同時並立成形。氣象網站Watchers.news與新聞聚合平台NewsBytes皆指出，百特蘭風力一度逼近每小時185公里，並刷新南半球有紀錄以來緯度最北的主要熱帶氣旋紀錄，超越此前由氣旋「法比安」（Fabian）在南緯7.2度保持的紀錄。卡尼則已於12月10日在馬爾地夫拉姆環礁（Laamu Atoll）卡德胡（Kadhdhoo）附近登陸；Watchers.news引述馬爾地夫災害管理局資料指出，境內27所學校與9座醫療設施受損，當局已於12月15日降低警戒等級。美國海軍暨空軍聯合颱風警報中心（JTWC）約於12月16日對兩個系統發布最終警報，標誌其雙雙減弱至警報門檻以下。",
-    "南太平洋方面，瓦努阿圖氣象暨地球災害部門因重新增強的氣旋「札維爾」（Xavier）發布新一輪沿海警報；據RUS Tourism News報導，札維爾曾於11月一度達到五級強度，隨後減弱，近期在索拉（Sola）東北方約600公里處重新組織。JTWC另持續追蹤編號08P的熱帶氣旋，截至12月22日位於大溪地帕比提（Papeete）東北方約458海浬處，緩慢向南移動，強度仍屬邊緣。展望未來，Weathernews於12月17日發布的南半球氣旋季展望報告預測，受強勢發展中的聖嬰現象影響，西南印度洋明年1月至6月恐生成7至10個熱帶風暴或氣旋，高於5.9個的歷史平均值，該海域海溫預期持續偏暖。",
-    "整體而言，從菲律賓到台灣，西北太平洋今年冬天並無熱帶威脅；真正的風暴故事發生在數千公里外的南半球與印度洋，而台灣民眾此刻該留意的，仍是一波接一波南下的冷氣團。"
+    "截至12月28日，全球各大洋面上沒有任何活躍的颱風或熱帶氣旋。菲律賓大氣地球物理及天文服務署（PAGASA）12月21日表示，該署未監測到任何低壓區或熱帶氣旋，無論是在菲律賓責任區內或區外，且預料在2026年結束前，菲律賓不會再受到熱帶氣旋侵襲；該署指出，東北季風與偏東風才是目前主導的天氣系統。",
+    "這項聲明為北半球西太平洋地區畫上了一個平靜的句點，也呼應了南半球近來一連串風暴活動的收尾。斐濟氣象局曾於12月22日在法屬玻里尼西亞以北約1,000公里處，將一個新生系統命名為熱帶氣旋季塔（Zita），並將其歸類為一級氣旋；預報人員當時即預期該系統將持續停留在開闊洋面並迅速減弱。季塔其後在耶誕夜掠過大溪地附近，土阿莫土群島的馬塔伊瓦環礁（Mataiva）部分車庫屋頂與臨時建物遭強風吹毀，航加羅阿環礁（Rangiroa）則出現嚴重淹水，但當地未傳出人員傷亡。法屬玻里尼西亞當局隨後於12月25日左右解除了氣旋警報。",
+    "在此之前，南印度洋於12月10日出現了橫跨赤道、方向相反旋轉的「雙颱」現象——南印度洋的氣旋伯特蘭（Bertrand）與赤道以北的熱帶氣旋卡尼（Kaani）。據日本Weathernews氣象機構指出，這是150多年來首次記錄在案的同類事件。卡尼重創馬爾地夫，造成35座島嶼逾5,900人被迫撤離；伯特蘭則在卡尼登陸後逐漸減弱，美國聯合颱風警報中心（JTWC）於12月16日發布了針對該系統的最後一份警報。據追蹤機構估計，伯特蘭巔峰風速曾達每小時約230公里，相當於四級颱風強度，並以異常偏低的緯度打破了此前由氣旋法比安（Fabian）在南緯7.2度創下的南半球主要熱帶氣旋最北紀錄。",
+    "隨著南北半球的風暴活動雙雙告一段落，氣象機構的焦點已轉向季節性天氣。台灣部分，一股強大大陸冷氣團於耶誕假期週末將全台氣溫壓至入冬以來新低，部分地區清晨低溫觸及攝氏8度左右，據TVBS報導。預報指出低溫將持續至12月28日左右，隨後氣溫將逐漸回升，但另一波冷氣團不排除在元旦前後再度南下。展望2027年上半年，受強勁聖嬰現象影響，南半球熱帶氣旋季預估將較常年（平均5.9個）略為活躍，約有7至10個系統生成。目前，無論是海上或陸上颱風警報，均未對台灣發布。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "菲律賓氣象署：年底前恐無新颱風生成",
-      "dek": "氣象專家巴德里納表示，責任區內外均未監測到熱帶擾動，機率研判偏低，推翻此前預估。",
+      "title": "PAGASA：菲律賓今年底前不會再有颱風",
+      "dek": "菲律賓氣象署表示，其責任區內外目前均未監測到低壓區或熱帶氣旋，冬季東北季風取而代之成為主要天氣系統。",
       "url": "https://mb.com.ph/2026/12/21/no-more-tropical-cyclones-likely-until-end-of-2026pagasa"
     },
     {
       "rank": 2,
-      "title": "PAGASA再次確認：菲律賓今年無颱風侵襲風險",
-      "dek": "當前天氣由東北季風、風切線與東風帶主導，與熱帶氣旋無關。",
-      "url": "https://mb.com.ph/2026/12/18/philippines-cyclone-free-until-end-2026-pagasa"
+      "title": "氣旋季塔在法屬玻里尼西亞以北增強，預料將迅速減弱",
+      "dek": "斐濟氣象局將新系統命名為季塔並列為一級氣旋，預報指出其將停留開闊洋面並快速減弱。",
+      "url": "https://www.natureworldnews.com/articles/74681/20261223/cyclone-zita-strengthens-north-french-polynesia-forecasters-expect-quick-decline.htm"
     },
     {
       "rank": 3,
-      "title": "赤道南北同時生成雙颱 創150年來首例紀錄",
-      "dek": "Weathernews記錄下氣旋百特蘭與卡尼跨赤道並立成形的罕見氣象奇觀。",
-      "url": "https://wxtech.weathernews.com/en/news/sky20261222-01/"
+      "title": "熱帶氣旋季塔威脅法屬玻里尼西亞耶誕假期",
+      "dek": "季塔的生成引發航班受擾與多座島嶼發布旅遊警示，正值耶誕假期前夕。",
+      "url": "https://www.rustourismnews.com/2026/12/22/tropical-cyclone-zita-threatens-christmas-holidays-in-french-polynesia/"
     },
     {
       "rank": 4,
-      "title": "破紀錄氣旋百特蘭減弱 姊妹風暴卡尼重創馬爾地夫",
-      "dek": "卡尼登陸拉姆環礁，造成27所學校與9座醫療設施受損，當局已降低警戒。",
-      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
+      "title": "季塔耶誕夜掠過大溪地，一座環礁近半居民撤離",
+      "dek": "減弱後的熱帶低壓季塔耶誕夜逼近大溪地前，當局已下令土阿莫土群島九座島嶼撤離或避免前往。",
+      "url": "https://www.letribunaldunet.fr/meteo/depression-zita-tahiti-polynesie-noel.html"
     },
     {
       "rank": 5,
-      "title": "百特蘭刷新紀錄 成南半球史上緯度最北主要氣旋",
-      "dek": "報導指其打破由氣旋法比安在南緯7.2度保持的舊紀錄。",
-      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
+      "title": "土阿莫土群島傳出物資損失但無人受傷，季塔減弱後逼近大溪地",
+      "dek": "距季塔路徑最近的馬塔伊瓦環礁部分屋頂與臨時建物被吹毀，航加羅阿環礁則嚴重淹水，所幸無人傷亡。",
+      "url": "https://outremers360.com/bassin-pacifique-appli/des-degats-materiels-mais-pas-de-blesses-aux-tuamotu-la-depression-zita-affaiblie-se-rapproche-de-tahiti"
     },
     {
       "rank": 6,
-      "title": "聖嬰效應增溫 南半球氣旋季展望喜憂參半",
-      "dek": "Weathernews預測明年上半年西南印度洋恐生成7至10個風暴，高於歷史均值。",
-      "url": "https://sea.weathernews.com/resources/202612/315"
+      "title": "法屬玻里尼西亞解除氣旋警報，季塔僅造成物資損害",
+      "dek": "當局確認減弱後的熱帶低壓季塔未造成人員傷亡，法屬玻里尼西亞已解除氣旋警報。",
+      "url": "https://www.linfodurable.fr/polynesie-alerte-cyclonique-levee-face-la-depression-zita-qui-fait-des-degats-materiels-60150"
     },
     {
       "rank": 7,
-      "title": "氣旋札維爾捲土重來 瓦努阿圖再發沿海警報",
-      "dek": "這個11月曾達五級強度的風暴重新組織，促使當局升高戒備。",
-      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+      "title": "創紀錄氣旋伯特蘭減弱，雙胞胎風暴卡尼重創馬爾地夫",
+      "dek": "南印度洋的伯特蘭與赤道以北的卡尼罕見地在赤道兩側反向旋轉，卡尼登陸後造成馬爾地夫逾5,900人撤離。",
+      "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/"
     },
     {
       "rank": 8,
-      "title": "JTWC持續追蹤南太平洋熱帶氣旋08P",
-      "dek": "該系統在大溪地東北方海面緩慢南移，強度仍屬邊緣。",
-      "url": "https://www.defconlevel.com/alert/2026-12-22-joint-typhoon-warning-center-tropical-cyclone-08p"
+      "title": "150多年來首見：赤道兩側同時出現雙颱",
+      "dek": "日本氣象機構Weathernews證實，伯特蘭與卡尼構成的反向旋轉雙颱組合為百餘年來首次記錄在案的罕見現象。",
+      "url": "https://wxtech.weathernews.com/en/news/sky20261222-01/"
     },
     {
       "rank": 9,
-      "title": "氣旋亞尼與百特蘭雙雙減弱 JTWC發布最終警報",
-      "dek": "兩個系統皆曾獲評估為3級風險，12月中旬相繼跌破警報門檻。",
-      "url": "https://www.defconlevel.com/alert/2026-12-14-joint-typhoon-warning-center-tropical-cyclone-yani"
+      "title": "伯特蘭成為南半球緯度最北的主要熱帶氣旋紀錄保持者",
+      "dek": "伯特蘭巔峰時達四級颱風強度，以異常偏低緯度刷新了此前由氣旋法比安在南緯7.2度創下的紀錄。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     },
     {
       "rank": 10,
-      "title": "吳德榮示警：跨年強冷空氣將至 低溫特報涵蓋18縣市",
-      "dek": "中央社報導，本波冷氣團預計月底前趨緩，但元旦前後另一波更強寒流將接力南下。",
-      "url": "https://www.cna.com.tw/news/ahel/202612250017.aspx"
+      "title": "入冬最強寒流來襲，台灣今晨低溫探8度",
+      "dek": "大陸冷氣團於耶誕假期週末將全台氣溫壓至入冬新低，預報指出回暖前仍將持續酷寒。",
+      "url": "https://news.tvbs.com.tw/life/4070742"
     }
   ]
 }
