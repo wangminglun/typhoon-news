@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T06:11:00+08:00",
+  "generated_at": "2027-01-02T07:05:00+08:00",
   "alert_level": "none",
   "alert_text": "目前無警報",
-  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報；全球即時追蹤系統顯示當下沒有任何一個達到命名標準的熱帶氣旋，為罕見的全球性空窗期。",
+  "alert_desc": "中央氣象署目前未發布任何海上或陸上颱風警報；西太平洋與台灣周邊海域現處冬季離峰期，南半球風季則持續有多個熱帶氣旋活動。",
   "region_watch": {
     "region": "台中",
     "text": "目前無直接影響。全球目前無活躍颱風，台中地區未受任何熱帶氣旋系統影響，亦無風雨警戒或停班停課相關措施。"
@@ -22,76 +22,75 @@
     }
   ],
   "headline": {
-    "title": "澳洲「歐文」胎死腹中 全球罕見陷入無颱風空窗期 台灣暫無威脅",
-    "dek": "原本預期成為今年首個命名氣旋的昆士蘭熱帶低壓未能增強為颱風，全球追蹤系統顯示目前沒有任何有名稱的熱帶氣旋在活動，台灣中央氣象署也未發布任何警報。"
+    "title": "西太平洋冬季無颱風活動 中央氣象署：目前無海上陸上颱風警報",
+    "dek": "隨著北半球進入冬季離峰期，西太平洋與台灣周邊海域目前無熱帶氣旋發展，南半球風季則持續有多個颱風活動。"
   },
   "headline_body": [
-    "進入2027年之際，全球熱帶氣旋活動出現罕見的沉寂景象。根據UCAR與CIRA於2026年12月31日（世界協調時間上午7時53分）發布的即時追蹤資料，當下全球沒有任何一個獲得正式命名的熱帶氣旋，僅在南半球偵測到兩個尚未命名的擾動系統。這種全球同步「空窗」的情況並不常見，也意味著包括台灣在內的東亞地區，短期內無須擔憂颱風來襲。",
-    "這波平靜的背後，是一場原本備受矚目卻最終落空的風暴。澳洲氣象局原本預測，一個在昆士蘭外海形成的熱帶低壓將於去年12月28日前後增強為一級氣旋，並獲命名為「歐文」（Owen），成為2026至2027年季節澳洲第一個命名風暴。當地媒體與國際通訊社一度密集報導其可能在梅爾維爾角（Cape Melville）至崔布雷申角（Cape Tribulation）之間登陸，威脅庫克鎮（Cooktown）與伍賈爾伍賈爾（Wujal Wujal）等沿海社區，並引發遠北昆士蘭地區的防洪與撤離準備。",
-    "然而，這個系統終究未能如預期增強。氣象單位編號為04U的熱帶低壓於12月29日在弗拉特里角（Cape Flattery）附近登陸，強度始終未達氣旋標準，因此從未正式獲得「歐文」之名，相關氣旋警報隨後也已解除。儘管風暴威脅解除，其帶來的強降雨仍導致丹特里河（Daintree River）沿岸地區，包括丹特里村與莫斯曼（Mossman）等地出現中度洪水，當地洪水觀測警戒一度持續到隔日。與此同時，阿納姆地（Arnhem Land）外海另一個熱帶低壓雖被評估有中度機率發展為氣旋，但預報認為昆士蘭的約克角半島受嚴重衝擊的可能性高於北領地。",
-    "對台灣讀者而言，更直接的訊息來自菲律賓大氣地球物理暨天文服務署（PAGASA）。該署明確表示，在跨年之際，菲律賓責任海域內並無任何熱帶氣旋形成或進入的跡象，而這一帶向來是影響台灣附近海域天氣系統的重要指標。台灣中央氣象署目前同樣未對任何颱風發布警報，台中等地暫無直接影響。",
-    "展望未來，氣象機構的季節展望顯示活動分布並不均衡：西南印度洋預期將迎來偏多的氣旋活動，2027年1月至6月預估將出現7至10個系統，高於5.9個的常態值；相較之下，澳洲海域的活動則預期偏少。整體而言，西北太平洋仍處於典型的冬季平靜期，短期內無新系統成形跡象，但氣象單位仍將持續監測南半球兩個尚未命名的擾動系統後續發展。"
+    "2027年元旦，台灣及整個西太平洋海域目前並無任何活躍的熱帶氣旋，中央氣象署（CWA）也未發布任何海上或陸上颱風警報。這項平靜局面並非偶然，而是反映北半球正值颱風季節性離峰期的常態。",
+    "根據菲律賓大氣地球物理暨天文服務署（PAGASA）去年12月底發布的公告，預計在2026年剩餘時間及2027年1月第一週內，菲律賓責任區（PAR）都不會有熱帶氣旋生成或進入。該署並指出，在強烈「亞蒙風」（Amihan，東北季風）與強勁聖嬰現象的共同影響下，菲律賓1月至2月初將迎來更為寒冷、乾燥的天氣，降雨量預計低於正常水準，此一趨勢將持續至2027年5月。",
+    "台灣方面，氣象署資料庫中最近一筆颱風警報紀錄，仍停留在2026年8月27日發布的「蘇德爾颱風」警報，顯示自去夏以來台灣周邊海域已有相當長一段時間未受颱風直接威脅。目前台灣本島的天氣焦點，是一波大陸冷氣團為元旦假期帶來的低溫，中部與北部地區氣溫一度降至攝氏11度左右，但此一冷氣團純屬東北季風南下造成的典型冬季現象，與熱帶氣旋並無關聯，台中及其他縣市也未傳出停班停課消息。",
+    "儘管北半球暫時風平浪靜，地球另一端的南半球風季自去年12月以來卻相當活躍。氣旋「哈維爾」（Xavier）侵襲萬那杜，「亞尼」（Yani）衝擊庫克群島，「吉塔」（Zita）則在法屬玻里尼西亞造成災情；另一氣旋「伯特蘭」（Bertrand）更創下南半球史上觀測到緯度最北的強烈熱帶氣旋紀錄。根據氣象機構監測，這幾個系統至12月底均已減弱、消散或遠離陸地，目前未有任何南半球氣旋對陸地構成立即威脅。氣象專家提醒，由於相關觀測資料在去年12月24日至27日後逐漸減少，「目前無活躍風暴」應視為現階段最佳研判結果，而非絕對即時確認的定論。"
   ],
   "items": [
     {
       "rank": 1,
-      "title": "澳洲氣象局示警 遠北昆士蘭熱帶低壓估增強為氣旋將登陸",
-      "dek": "澳洲廣播公司報導，當地熱帶低壓原預測增強為一級氣旋並於隔週登陸遠北昆士蘭沿岸。",
-      "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
-    },
-    {
-      "rank": 2,
-      "title": "熱帶氣旋澳洲東北外海成形 估登陸昆士蘭州",
-      "dek": "中央社報導澳洲東北部外海生成的熱帶系統，當時預估將成為該季首個命名風暴「歐文」。",
-      "url": "https://www.cna.com.tw/news/aopl/202612270113.aspx"
-    },
-    {
-      "rank": 3,
-      "title": "卡達通訊社報導澳洲昆士蘭外海熱帶氣旋警報",
-      "dek": "國際通訊社轉述澳洲氣象局對遠北昆士蘭沿岸發布的熱帶氣旋警報。",
-      "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/australia-warns-of-tropical-cyclone-off-coast-of-queensland"
-    },
-    {
-      "rank": 4,
-      "title": "遠北昆士蘭嚴陣以待 防範「歐文」氣旋與致命洪水",
-      "dek": "報導指出當地居民在疑似氣旋「歐文」來襲前展開撤離與防洪準備，憂心致命性暴洪風險。",
-      "url": "https://news.ssbcrack.com/far-north-queensland-braces-for-possible-cyclone-owen-and-life-threatening-flooding/"
-    },
-    {
-      "rank": 5,
-      "title": "昆士蘭低壓登陸未成氣旋 洪水風險仍未解除",
-      "dek": "報導證實該系統登陸時未達氣旋強度，因此未正式命名為「歐文」，但北昆士蘭流域洪水風險持續。",
-      "url": "https://www.londondaily.news/queensland-low-crosses-coast-without-becoming-a-cyclone-as-flood-risk-persists/"
-    },
-    {
-      "rank": 6,
-      "title": "熱帶低壓週一登陸弗拉特里角附近 未增強為氣旋",
-      "dek": "報導確認編號04U的熱帶低壓在弗拉特里角附近登陸後氣旋警報解除，但丹特里與莫斯曼河流域洪水觀測持續。",
-      "url": "https://www.archyde.com/tropical-low-crossed-north-queensland-coast-near-cape-flattery/"
-    },
-    {
-      "rank": 7,
-      "title": "阿納姆地熱帶低壓增強機率中等 約克角恐比北領地衝擊更大",
-      "dek": "報導指出另一熱帶低壓有中度機率發展為氣旋，預報認為昆士蘭約克角受嚴重衝擊機率高於北領地。",
-      "url": "https://www.archyde.com/tropical-low-off-arnhem-land-moderate-cyclone-chance-severe/"
-    },
-    {
-      "rank": 8,
-      "title": "週日豪雨後丹特里河一帶出現洪水",
-      "dek": "報導指丹特里河沿岸多處因熱帶低壓降雨出現中度洪水，情況延續至隔日。",
-      "url": "https://www.weatherzone.com.au/news/flooding-in-the-daintree-after-sunday-morning-deluge-/1891262"
-    },
-    {
-      "rank": 9,
-      "title": "菲律賓氣象署：跨年之際菲律賓責任海域無氣旋威脅",
-      "dek": "PAGASA表示2026年底至2027年初菲律賓責任海域內並無熱帶氣旋形成或進入跡象。",
+      "title": "PAGASA：跨年期間菲律賓責任區不會有颱風生成",
+      "dek": "根據菲律賓大氣地球物理暨天文服務署公告，2026年底至2027年1月第一週內，菲律賓責任區內預計不會有熱帶氣旋生成或進入。",
       "url": "https://www.gmanetwork.com/news/weather/content/1013901/pagasa-no-cyclone-expected-in-par-as-2026-ends-2027-begins/story/"
     },
     {
-      "rank": 10,
-      "title": "2026至2027年南半球氣旋展望 三大洋域訊號不一",
-      "dek": "季節展望指出西南印度洋氣旋活動預期偏多，澳洲海域則預期偏少，凸顯當前風平浪靜的背景。",
+      "rank": 2,
+      "title": "PAGASA：2026年底前菲律賓不太可能再有颱風侵襲",
+      "dek": "菲律賓大氣地球物理暨天文服務署於12月21日表示，2026年剩餘時間內菲律賓不太可能再受熱帶氣旋影響，延續近期的平靜氣候型態。",
+      "url": "https://mb.com.ph/2026/12/21/no-more-tropical-cyclones-likely-until-end-of-2026pagasa"
+    },
+    {
+      "rank": 3,
+      "title": "強烈東北季風增強 PAGASA預告菲律賓1月起轉冷",
+      "dek": "菲律賓大氣地球物理暨天文服務署預測，受強勁東北季風與強烈聖嬰現象影響，菲律賓1月至2月初氣溫將下降，且降雨量低於正常水準至2027年5月。",
+      "url": "https://www.gmanetwork.com/news/weather/content/1013703/colder-weather-stronger-amihan-forecast-for-january-to-early-february-2027-pagasa/story/"
+    },
+    {
+      "rank": 4,
+      "title": "2026-27南半球颱風季展望：三大海域各異",
+      "dek": "Weathernews分析指出，在歷史級強烈聖嬰現象影響下，西南印度洋預計風季活動偏強，澳洲海域偏弱，南太平洋則接近正常水準。",
       "url": "https://sea.weathernews.com/resources/202612/315"
+    },
+    {
+      "rank": 5,
+      "title": "氣旋吉塔在法屬玻里尼西亞北方增強 預料將迅速減弱",
+      "dek": "氣旋吉塔於法屬玻里尼西亞北方外海增強並促使當地發布警報，斐濟氣象單位表示該國不會受到直接威脅，預計一週內減弱。",
+      "url": "https://www.natureworldnews.com/articles/74681/20261223/cyclone-zita-strengthens-north-french-polynesia-forecasters-expect-quick-decline.htm"
+    },
+    {
+      "rank": 6,
+      "title": "法屬玻里尼西亞解除颱風警報 吉塔已造成部分損害",
+      "dek": "法屬玻里尼西亞當局表示，氣旋吉塔減弱為熱帶低氣壓後已解除警報，但此前已在馬泰瓦環礁等地造成屋頂受損及朗吉羅瓦環礁淹水等災情。",
+      "url": "https://www.linfodurable.fr/polynesie-alerte-cyclonique-levee-face-la-depression-zita-qui-fait-des-degats-materiels-60150"
+    },
+    {
+      "rank": 7,
+      "title": "庫克群島氣旋亞尼降級為二級",
+      "dek": "紐西蘭媒體報導，一度增強至三級的氣旋亞尼在庫克群島北部普卡普卡及納蘇環礁附近降級為二級，斐濟區域專業氣象中心警報仍然有效。",
+      "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"
+    },
+    {
+      "rank": 8,
+      "title": "普卡普卡環礁遭兩度颱風侵襲 海岸線流失13.2公尺",
+      "dek": "庫克群島氣候變遷部門表示，普卡普卡環礁在氣旋亞尼侵襲後再流失約7公尺海岸線，加上先前哈維爾造成的損失，三個月內累計流失達13.2公尺，所幸無人員傷亡。",
+      "url": "https://pina.com.fj/2026/12/18/pukapuka-loses-13-2-metres-of-shoreline-after-two-cyclones/"
+    },
+    {
+      "rank": 9,
+      "title": "熱帶氣旋哈維爾增強 萬那杜發布新一波沿海警報",
+      "dek": "哈維爾在萬那杜索拉東北方約600公里處恢復一級颱風強度，當局因此發布新的沿海警報，惟當時預計不會登陸萬那杜。",
+      "url": "https://www.rustourismnews.com/2026/12/04/tropical-cyclone-xavier-regains-strength-as-vanuatu-issues-new-coastal-warnings/"
+    },
+    {
+      "rank": 10,
+      "title": "伯特蘭創南半球史上緯度最北強烈颱風紀錄",
+      "dek": "氣象單位確認，氣旋伯特蘭在赤道以南約500公里處達到強烈熱帶氣旋強度，創下南半球觀測史上緯度最北紀錄；同一時期氣旋卡尼也侵襲馬爾地夫，為該國近150年來首見。",
+      "url": "https://www.newsbytesapp.com/news/science/bertrand-becomes-northernmost-major-tropical-cyclone-recorded-in-southern-hemisphere/story"
     }
   ]
 }
